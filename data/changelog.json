@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-11-29",
+    "added": [
+      "gr00t-2-agentic",
+      "project-fetch-2"
+    ],
+    "updated": [],
+    "screened": 6,
+    "note": "NVIDIA's GR00T 2 whitepaper puts a frontier agent over its world action model as System 2: on real cluttered YAM assembly the agent lifts SFT + DAgger from 84/71/78 to 98/97/97 successes out of 100."
+  },
+  {
     "date": "2026-11-28",
     "added": [
       "supernav-1-5"

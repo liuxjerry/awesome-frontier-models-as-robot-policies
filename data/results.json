@@ -357,6 +357,24 @@
           "setting": "42 tasks, 50 evaluation episodes per task after 10 evolution attempts; no carryover 19.7% SR · 27.0",
           "measured_by": "Guan et al. (SEEK)",
           "source": "seek"
+        },
+        {
+          "system": "GR00T 2 SFT + RL + Agent",
+          "model": "unnamed frontier coding agent (System 2) + GR00T 2 WAM",
+          "kind": "frontier over System 1",
+          "value": "75.8% SR",
+          "setting": "layout bank 0 only, 50 held-out seeds per task; per-task default executor (ASPIRE program or GR00T 2) chosen on development seeds; SFT + Agent 72.3%",
+          "measured_by": "NVIDIA (GR00T 2)",
+          "source": "gr00t-2-agentic"
+        },
+        {
+          "system": "GR00T 2 SFT + RL (standalone)",
+          "model": "world action model",
+          "kind": "learned System 1",
+          "value": "40.8% SR",
+          "setting": "layout bank 0, same protocol as the agentic rows; SFT alone 35.2% (official three-bank 35.5%)",
+          "measured_by": "NVIDIA (GR00T 2)",
+          "source": "gr00t-2-agentic"
         }
       ],
       "note": "On the official leaderboard's agent track, Xiaomi Robotics' Mibot-RUA (GPT-6 Astra) leads at Avg. (w/o Open) 83.94 / 79.33% (added 2026-11-26), but RoboDojo stars it, like every other agent entry tested before its 2026-11-14 rules, for injecting task-specific information beyond the official Detail Description. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."

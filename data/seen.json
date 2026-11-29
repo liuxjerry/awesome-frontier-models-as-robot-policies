@@ -1822,6 +1822,11 @@
       "decision": "noted",
       "note": "AA-Robotics rows 79/78/75 added to aa-robotics"
     },
+    "url:https://berkeleyautomation.github.io/agentic-robotics/": {
+      "date": "2026-11-29",
+      "decision": "rejected",
+      "note": "borderline: overview page, no frontier model named in the loop; linked papers already seen"
+    },
     "url:https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/": {
       "date": "2026-11-22",
       "decision": "rejected",
@@ -1932,6 +1937,11 @@
       "decision": "rejected",
       "note": "single demo, no success criterion or trial count"
     },
+    "url:https://research.nvidia.com/labs/gear/gr00t-2": {
+      "date": "2026-11-29",
+      "decision": "added",
+      "note": "-> entry gr00t-2-agentic + 2 RoboDojo rows"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-11-26": {
       "date": "2026-11-26",
       "decision": "added",
@@ -2012,6 +2022,11 @@
       "decision": "rejected",
       "note": "robot-trained world action model"
     },
+    "url:https://spectrum.ieee.org/agentic-robotics": {
+      "date": "2026-11-29",
+      "decision": "rejected",
+      "note": "secondary news; primary papers already triaged"
+    },
     "url:https://theaiinsider.tech/2026/11/24/china-physical-ai-roundup-simplexity-robotics-raises-100m-pre-a-plus-x-square-model-oymotion-and-agibot-deployment/": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2037,6 +2052,11 @@
       "decision": "added",
       "note": "-> entry claude-fable-5-2"
     },
+    "url:https://www.anthropic.com/news/project-fetch-phase-two": {
+      "date": "2026-11-29",
+      "decision": "added",
+      "note": "-> entry project-fetch-2"
+    },
     "url:https://www.besthub.dev/articles/q0-preview-tops-fable-5-2-using-old-claude-opus-5-5-via-agent-not-vla-wam-925ee7b1a49e": {
       "date": "2026-11-22",
       "decision": "rejected",
@@ -2047,6 +2067,11 @@
       "decision": "rejected",
       "note": "funding news"
     },
+    "url:https://www.eesel.ai/blog/dream-labs-dream-1": {
+      "date": "2026-11-29",
+      "decision": "rejected",
+      "note": "secondary explainer of Dream-1, already a RoboDojo-RC row"
+    },
     "url:https://www.fastcompany.com/91643258/foundation-future-industries-humanoid-robot-war": {
       "date": "2026-11-22",
       "decision": "rejected",
@@ -2056,6 +2081,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "secondary coverage of already-seen paper"
+    },
+    "url:https://www.thefai.org/posts/how-frontier-ai-models-could-leapfrog-robotics-progress": {
+      "date": "2026-11-29",
+      "decision": "rejected",
+      "note": "borderline: Aug essay, frontier-models-could-control-robots argument, excerpt only, no numbers"
     },
     "url:https://www.xda-developers.com/gave-claude-code-codex-antigravity-control-of-desktop-apps-use-them-more-than-coding/": {
       "date": "2026-11-26",

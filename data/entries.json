@@ -5087,5 +5087,70 @@
     "summary": "Object-goal navigation, not manipulation: a frontier MLLM (GPT-5.6-terra) builds and reuses its own structured spatial memory and hands routes to a geometric executor. On Habitat-GS multi-object episodes it reaches 52.00 SR / 0.2494 SPL vs 34.00 / 0.1388 for SuperNav and at most 4.00 SR for learned navigators (OmniNav, NaVid, Uni-NaVid, StreamVLN); on HM3D-OVON val-unseen 80.00 SR vs 73.33 for SuperNav (3600 s group). Swapping in KIMI-k3-256k or GLM-5.3-flash gives 85.00 and 82.50 SR vs 82.50 on a 40-task ablation.",
     "caveats": "Navigation only. Authors: the occupancy map and geometric navigation depend on accurate LiDAR or depth and odometry; sensor errors or drift may distort the geometry. Real-robot results on a Unitree Go2 are demonstrations with no reported trial counts or success rates. Latency and cost not reported. Infrastructure failures are retried.",
     "added": "2026-11-28"
+  },
+  {
+    "id": "gr00t-2-agentic",
+    "name": "GR00T 2 (Agentic)",
+    "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+    "org": "NVIDIA",
+    "authors": "NVIDIA",
+    "date": "2026-11",
+    "kind": "report",
+    "status": "post-only",
+    "section": "dual-system",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "project": "https://research.nvidia.com/labs/gear/gr00t-2",
+      "paper": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf"
+    },
+    "models": [
+      "GPT-6 Astra (visual-steering agent)",
+      "unnamed 'frontier multimodal coding agent' (CaP recovery)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "A frontier agent runs as System 2 over MCP tools: it calls the GR00T 2 world action model (wam_act/stop_wam), camera and state tools and code-as-policy primitives in an observe-reason-act-verify loop; in visual steering GPT-6 Astra sends per-step language plus image-space grasp/release points that a mid-trained GR00T 2 follows",
+    "eval": "sim+real",
+    "judged_by": "benchmark success checks in sim; real-robot task success criteria (any human help counts as failure)",
+    "trials": "RoboDojo/RoboCasa365: 50 held-out seeds per task; real assembly: 100 trials per method per task; repeated insertion: 20; trash sorting: 20 episodes per setting",
+    "speed": {
+      "latency": "median agent turn 7.5 s vs about 0.6 s per unaccelerated GR00T 2 call (YAM trash sorting); robot waits for the agent during a median 38% of the episode",
+      "cost": "median $0.26 (YAM) and $0.14 (Dexter) agent cost per visually steered trash-sorting episode"
+    },
+    "summary": "NVIDIA's GR00T 2 whitepaper makes a frontier agent the System 2 over its world action model. On real YAM assembly from cluttered starts, adding the agent lifts SFT + DAgger from 84, 71 and 78 to 98, 97 and 97 successes out of 100; in simulation SFT + RL + Agent reaches 88.0% on RoboCasa365 and 75.8% on RoboDojo (layout bank 0) vs 40.8% without the agent, with RoboDojo Memory tasks rising from 36.0% to 93.7%.",
+    "caveats": "Vendor's own runs; RoboDojo results use layout bank 0 only, not the official three-bank evaluation, and each task's default executor (ASPIRE program or GR00T 2) is picked on development seeds. The CaP-recovery agent model is not named. Authors: the agent 'is slow relative to the policy'; most agentic failures need manipulation 'too precise for S2 to perform with motion-planning tools' or reach unrecoverable states; visual steering moves one arm per step and real-robot generalization to new scenes and objects is not tested. Code 'Available in December'.",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "project-fetch-2",
+    "name": "Project Fetch: Phase two",
+    "title": "Project Fetch: Phase two",
+    "org": "Anthropic (Frontier Red Team)",
+    "authors": "Michael Ilie, C. Daniel Freeman, Kevin K. Troy",
+    "date": "2026-06-18",
+    "kind": "report",
+    "status": "post-only",
+    "section": "agentic",
+    "links": {
+      "post": "https://www.anthropic.com/news/project-fetch-phase-two"
+    },
+    "models": [
+      "Claude Opus 4.7 (Claude Code, adaptive thinking, max effort)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Claude Code on a laptop plugged into an off-the-shelf robot quadruped writes and runs the code to connect sensors, detect the ball and attempt autonomous fetching; a researcher only enters the first prompt and approves commands and task transitions",
+    "eval": "real",
+    "judged_by": "researchers (timed completion, qualitative success)",
+    "trials": "3 trials per task",
+    "speed": {
+      "latency": "'Claude Opus 4.7 alone completed tasks in 9 minutes 35 seconds' (the four tasks every team completed)",
+      "cost": null
+    },
+    "summary": "Re-runs the 2025 Phase One robodog tasks (human teams with and without Claude, Opus 4.1) with Claude Opus 4.7 working alone: 'Opus 4.7 was 37.7 times faster than Team Claude-less and 18.9 times faster than Team Claude.' Its attempts at autonomous ball retrieval 'were poorly controlled and (again, like our human participants) not successful.'",
+    "caveats": "Only the tasks that needed no physical controller were run. Authors: 'None of the tasks tested low-level robotic control'; Claude 'still struggled with using the robot to precisely move the beach ball'; a researcher with more robotics experience completed autonomous fetching. Mythos Preview was excluded from the comparison. Speed-up versus human teams, not a success-rate benchmark.",
+    "added": "2026-11-29"
   }
 ]
