@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-30",
+    "added": [
+      "a2-vla",
+      "world-is-the-test-suite",
+      "robo-agent-bench"
+    ],
+    "updated": [],
+    "screened": 7,
+    "note": "A²-VLA has a GPT-6 Astra agent discover tool affordances in simulation to condition π0.5, reaching 35.3% real-robot success on unseen tools vs 25.0% for the agent alone and 4.7% for π0.5."
+  },
+  {
     "date": "2026-11-29",
     "added": [
       "gr00t-2-agentic",

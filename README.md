@@ -1,6 +1,6 @@
 # Awesome Frontier Models (LLMs / VLMs) as Robot Policies [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![entries](https://img.shields.io/badge/entries-155-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--11--26-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
+![entries](https://img.shields.io/badge/entries-158-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--11--26-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
 
 > **Can a general-purpose frontier model (GPT, Claude, Gemini, Qwen…) *be* the robot policy, and if so, what is left for the learned System 1?**
 >
@@ -28,13 +28,13 @@
 <a id="latest-updates"></a>
 ## 📰 Latest updates
 
+- **2026-11-30** · ➕ [A²-VLA](#a2-vla), [When the World Is the Test Suite](#world-is-the-test-suite), [robo-agent-bench](#robo-agent-bench) · A²-VLA has a GPT-6 Astra agent discover tool affordances in simulation to condition π0.5, reaching 35.3% real-robot success on unseen tools vs 25.0% for the agent alone and 4.7% for π0.5. · <sub>7 candidates screened</sub>
 - **2026-11-29** · ➕ [GR00T 2 (Agentic)](#gr00t-2-agentic), [Project Fetch: Phase two](#project-fetch-2) · NVIDIA's GR00T 2 whitepaper puts a frontier agent over its world action model as System 2: on real cluttered YAM assembly the agent lifts SFT + DAgger from 84/71/78 to 98/97/97 successes out of 100. · <sub>6 candidates screened</sub>
 - **2026-11-28** · ➕ [SuperNav-1.5](#supernav-1-5) · SuperNav-1.5: a GPT-5.6-terra agent that builds its own spatial memory over a geometric executor reaches 52.00 SR on Habitat-GS multi-object navigation, vs 34.00 for SuperNav and at most 4.00 for learned navigators. · <sub>8 candidates screened</sub>
 - **2026-11-27** · ➕ [SOLVE](#solve), [SEEK](#seek), [Skeptic](#skeptic), [AWAIT](#await-bench), [RoboInF](#roboinf), [DeCoNav-Act](#deconav-act), [RESET](#reset-one-demo), [Paper context for LLM quadruped navigation](#paper-context-quadruped), [RoboDojo-Mirror](#robodojo-mirror), [RoboARC](#roboarc), [MFM-VLA](#mfm-vla), [ROAM-Bench](#roam-bench) · SOLVE has GPT-6 Astra write sparse end-effector keyposes instead of dense steps, reaching 74.5% on RoboDojo and 84.5% on RoboLab at $1.7 per episode, and 75 of 85 real UR12e episodes; RoboARC finds frontier coding agents solve 86% of physical puzzles with privileged state but 43% from their own sensors, while zero-shot VLAs solve none. · <sub>28 candidates screened</sub>
 - **2026-11-26** · ➕ [RoboLiveMem](#robolivemem), [ICLWorld](#iclworld), [WorldLeague](#worldleague), [RUIBench](#ruibench), [RoboUniverse-10K](#robouniverse-10k), [X-Harness](#x-harness), [RoboHarness-Zero](#roboharness-zero), [RegHarness](#regharness), [RoboEvo²](#roboevo2), [Agent on Guard (AoG)](#agent-on-guard), [EvoMisty](#evomisty), [AA-Robotics-Sim](#aa-robotics-sim), [MARGIN](#margin), [RoboClock](#roboclock), [ReWeave](#reweave), [Next-Manip](#next-manip), [Atomic Policy](#atomic-policy), [Boundary-Aware Policy Learning](#boundary-aware-policy), [SkillHarness](#skillharness), [JiL (Judgment-in-the-Loop)](#jil-wam-calibration), [Weight-Space Programming for RFMs](#wsp-robot-repair), [Mibot-RUA](#mibot-rua), [RoboSpoof](#robospoof) · ✏️ [AA-Robotics](#aa-robotics), [RoboDojo](#robodojo) · 🏁 [RoboLiveMem](#robolivemem) (added) · RoboLiveMem runs the same robot-memory tasks with the world paused and running: 8 Claude and GPT models drop from 97% to 50% success. Artificial Analysis launched AA-Robotics-Sim (simulated Unitree G1; GPT-6.2 Astra 71.0) and reported GPT-6.2 Astra at 79 on AA-Robotics. Later run: Roboclock charges model thinking time to the task clock, and GPT-6 Astra falls from 19.0% to 3.0% while the fine-tuned π0.5 keeps 8.3%; Xiaomi Robotics' Mibot-RUA (GPT-6 Astra) now tops the RoboDojo agent track at 79.33% SR, starred for task-specific priors. · <sub>88 candidates screened</sub>
 - **2026-11-24** · ➕ [Astra on Codex (Robocurve)](#codex-vs-inspect-robots), [Embo-Harness](#embo-harness), [Contact Harness](#contact-harness), [TRIP (Tripwire)](#trip-tripwire), [ACAP](#acap), [NavRSI](#navrsi), [Embodied-Harness](#embodied-harness), [EvoTER](#evoter), [Real2Worlds2Real](#real2worlds2real), [RoboColiseum](#robocoliseum), [ROSWorld](#rosworld), [γ-Scape](#gamma-scape), [DualManip](#dualmanip) · ✏️ [RoboDojo-RC Tier 1](#robodojo-rc-tier1) · 🏁 [Astra on Codex (Robocurve)](#codex-vs-inspect-robots) (added) · Same model, new harness: GPT-6.2 Astra scores 97% on RoboDojo-RC Tier 1 through Codex vs 65.7% through Inspect Robots; Robocurve is retiring RoboDojo. From the arXiv scan: Embo-Harness, a controlled harness study, puts a directly-acting GPT-6-Astra at 83.3% on RoboLab-120 (second to AMP1's 86.0%). · <sub>61 candidates screened</sub>
 - **2026-11-23** · ➕ [Waddle-1](#waddle-1), [RoboDojo-RC Tier 1](#robodojo-rc-tier1), [HuGo](#hugo), [DiMuRe](#dimure), [SPARK](#spark-bt), [Recursia](#recursia), [SCOPE](#scope-program-edits), [UniManip](#unimanip) · Waddle-1, a robot-use agent directing local lower-level policies, tops Robocurve's RoboDojo-RC Tier 1 at 81.4% vs 65.7% for GPT-6.2 Astra (not like-for-like: no call cap). From the arXiv scan: HuGo has gpt-5.4 write closed-loop policy code over a frozen whole-body controller on a Unitree G1 (93.3% zero-shot on hardware for its best push-button policy). · <sub>62 candidates screened</sub>
-- **2026-11-22** · ➕ [Claude Fable 5.2 (RoboDojo Sim)](#claude-fable-5-2), [Mind2Act World](#mind2act-world), [UniCraft](#unicraft), [SO-101 Bench](#so101-bench), [Real2Gym](#real2gym), [BiCICLe](#bicicle), [InSight](#insight-steerable-vla), [NovaPlan](#novaplan), [STeP](#step-stl), [AquaCap](#aquacap), [ScaleVLA](#scalevla), [CoEnv / CoEx](#coenv-coex) · Anthropic reports Claude Fable 5.2 at 64.9% on RoboDojo Sim in its own runs, more than double GPT-6 Astra (29.8%). · <sub>75 candidates screened</sub>
 - <sub>Older: [data/changelog.json](data/changelog.json)</sub>
 
 ## Contents
@@ -45,13 +45,13 @@
 - [🗂️ At a glance: what sits below the frontier model?](#at-a-glance)
 - [🎯 Frontier Model as Direct Policy](#direct) (11)
 - [🧑‍💻 Agentic & Code-Writing Policies](#agentic) (23)
-- [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (21)
+- [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (22)
 - [📈 Getting Better Without Weight Updates](#self-improving) (24)
 - [⚡ Making It Fast & Cheap](#fast) (8)
 - [🧠 The Incumbent: Dual-System VLAs](#dual-system) (18)
-- [📊 Benchmarks & Evaluation Reports](#benchmarks) (29)
+- [📊 Benchmarks & Evaluation Reports](#benchmarks) (30)
 - [🔍 Analyses, Critiques & Reproducibility](#critiques) (7)
-- [🗺️ Surveys, Essays & Perspectives](#perspectives) (9)
+- [🗺️ Surveys, Essays & Perspectives](#perspectives) (10)
 - [🏛️ Foundations (pre-2025)](#foundations) (5)
 - [Legend](#legend) · [Maintenance](#how-this-list-is-maintained) · [Related lists](#related-lists) · [Contributing](#contributing) · [Citation](#citation)
 
@@ -314,6 +314,7 @@
 | [EmbodyAgent](#embodyagent) | 2026-11-19 | Astra Medium (black-box teacher), Qwen3.5-9B (student) | agentic / code | none | sim | LIBERO BDDL success predicate |
 | [RoC](#reasoning-on-call) | 2026-11-19 | GPT-6.1 Sol (xhigh), FastWAM (low-level) | orchestrator | frozen learned policy | sim+real | — |
 | [UniCraft](#unicraft) | 2026-11-19 | GPT-6 Astra, Gemini 3.8 Flash, DeepSeek-V4.1-Flash, transfer: GPT-6.1 Sol, GPT-6.1 Terra, MiniMax M3.1 Flash | self-improving | analytic (IK / waypoints / scripted) | sim | native benchmark success checks |
+| [A²-VLA](#a2-vla) | 2026-11-19 | GPT-6 Astra | orchestrator | jointly trained | sim+real | task-specific success criteria (simulated retargeting checks; real-robot judge not stated) |
 | [InteractVLA](#interactvla) | 2026-11-17 | vision-language agent | orchestrator | frozen learned policy | sim | benchmark checkers |
 | [Gemini 4 Hydrogen](#gemini-4-hydrogen) | 2026-11-17 | Gemini 4 Hydrogen (gemini-4-hydrogen) | agentic / code | — | real | — |
 | [ForceHarness](#forceharness) | 2026-11-16 | GPT-6 Astra, GPT-6.1 Sol, Claude Fable 5.2 | agentic / code | analytic (IK / waypoints / scripted) | sim+real | human operator (real); ForceBench public evaluator; HiddenPhys code check on final state |
@@ -497,7 +498,7 @@
 
 *The model acts through a harness: it writes and runs code against sensing/perception/motion APIs, observes the outcome, and repairs. Learned System 1 is absent; motion is analytic (IK, waypoints, ROS).*
 
-<details open><summary><b>23 entries</b> + 31 cross-listed</summary>
+<details open><summary><b>23 entries</b> + 33 cross-listed</summary>
 
 <a id="regharness"></a>
 - **[RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills](https://arxiv.org/abs/2611.33739)**
@@ -715,8 +716,10 @@
 - ↪ **[EmbodyAgent](#embodyagent)**: EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
 - ↪ **[UniCraft](#unicraft)**: Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[RoboTeam](#roboteam)**: RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
+- ↪ **[When the World Is the Test Suite](#world-is-the-test-suite)**: When the World Is the Test Suite: Agentic Intelligence for the Physical World <sub>(listed under [Surveys, Essays & Perspectives](#perspectives))</sub>
 - ↪ **[JustRUA](#justrua)**: JustRUA: A Controlled Study of GPT-6 Robot-Use Agents <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[uni-robot-agent](#democratizing-rua)**: Democratizing Robot-Use Agents: A Unified Harness with Open Models <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
+- ↪ **[robo-agent-bench](#robo-agent-bench)**: robo-agent-bench <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[SO-101 Bench](#so101-bench)**: SO-101 Bench: Accessible Spatial Manipulation <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[Recursia](#recursia)**: Learning to Compose: Recursive Self-Improvement of Shared Executable Stacks for Zero-Shot Long-Horizon Robot Manipulation <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[SCOPE](#scope-program-edits)**: SCOPE: Selective Certification of Program Edits for Embodied Heuristic Learning <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
@@ -736,7 +739,7 @@
 
 *The general model supervises, steers, or edits the output of a learned low-level controller (a VLA, a world-action model, or a whole-body tracker). This is where the 'is System 1 still needed?' question is decided.*
 
-<details open><summary><b>21 entries</b> + 14 cross-listed</summary>
+<details open><summary><b>22 entries</b> + 14 cross-listed</summary>
 
 <a id="x-harness"></a>
 - **[Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents](https://arxiv.org/abs/2611.34778)**
@@ -843,6 +846,15 @@
   ⚠️ <sub>Authors: failures are mostly difficult grasps that agent intervention can't rescue, 'highlighting agent capability as a remaining bottleneck'. Agent baselines use GPT-6 Astra while RoC uses GPT-6.1 Sol. The agent model on the real robot is not stated.</sub>  
   <sub>↪ also in: [Making It Fast & Cheap](#fast)</sub>
 
+<a id="a2-vla"></a>
+- **[A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery](https://arxiv.org/abs/2611.25656)**
+  Shanghai Jiao Tong University · *Paper* · 2026-11-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.25656)]  
+  'Our method achieves 86.1% success in simulated cross-tool trajectory retargeting based on affordances. On three real-robot tool-use tasks, A$^2$-VLA improves task success by 30.7 percentage points over $\pi_{0.5}$.' On unseen tools, real-robot mean success is 35.3% for A²-VLA, 25.0% for GPT-6 Astra controlling the wrist end-effector directly (Agent-Only), 4.7% for π0.5 and 47.3% for a Human Oracle.  
+  <sub>**Model:** GPT-6 Astra · **Below it:** jointly trained · **Interface:** A GPT-6 Astra agent reconstructs the scene and each new tool in simulation, writes and refines affordance-extraction skills (kept in a reusable library) through simulated retargeting tests, and passes encoded functional-region features as conditioning to a fine-tuned π0.5 VLA, which executes on the real robot · **Eval:** sim+real · **Judged by:** task-specific success criteria (simulated retargeting checks; real-robot judge not stated) · **Trials:** sim: 80 / 60 / 80 episodes per task; real: 3 tool-use tasks, 50 episodes per task for VLA methods and 20 for GPT-6 Astra direct control (Agent-Only)</sub>  
+  ⚠️ <sub>Authors: 'Our method is currently limited to tool-transfer problems that can be addressed effectively through retargeting', and 'the VLA may fail to follow correct affordance guidance, leading to task failure.' Agent-Only gets 20 real episodes per task versus 50 for VLA methods. The abstract's 30.7-point gain does not match Table 3's unseen-tool means (35.3 vs 4.7). No latency, cost or code reported.</sub>  
+  <sub>↪ also in: [Getting Better Without Weight Updates](#self-improving)</sub>
+
 <a id="interactvla"></a>
 - **[InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation](https://arxiv.org/abs/2611.22584)**
   — · *Paper* · 2026-11-17 · `📝 preprint`  
@@ -944,7 +956,7 @@
 
 *Memory, practice, skill libraries, and in-context learning: the general model improves across episodes while its weights stay frozen (or it trains a separate policy for you).*
 
-<details open><summary><b>24 entries</b> + 19 cross-listed</summary>
+<details open><summary><b>24 entries</b> + 20 cross-listed</summary>
 
 <a id="mibot-rua"></a>
 - **[Mibot-RUA (Mibot_RSI): RoboDojo agent-track entry](https://github.com/XPolicyLab/XPolicyLab/pull/204)**
@@ -1168,6 +1180,7 @@
 - ↪ **[EvoMisty](#evomisty)**: EvoMisty: Building, Optimizing, and Evolving Capabilities on a Social Robot <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[SuperNav-1.5](#supernav-1-5)**: SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[γ-Scape](#gamma-scape)**: $γ$-Scape: An Agent-Centric World for Mobile Embodied Intelligence <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
+- ↪ **[A²-VLA](#a2-vla)**: A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[InteractVLA](#interactvla)**: InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[ATLAS](#atlas)**: ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[ACE-CaP-0](#ace-cap-0)**: ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
@@ -1427,7 +1440,7 @@
 
 *Shared yardsticks where frontier models and learned policies are scored on the same tasks.*
 
-<details open><summary><b>29 entries</b> + 12 cross-listed</summary>
+<details open><summary><b>30 entries</b> + 12 cross-listed</summary>
 
 <a id="aa-robotics-sim"></a>
 - **[Can language models drive a humanoid robot? Introducing AA-Robotics-Sim v0.1](https://artificialanalysis.ai/articles/aa-robotics-sim)**
@@ -1597,6 +1610,15 @@
   <sub>**Eval:** sim · **Judged by:** RoboDojo Sim (Anthropic's internal runs)</sub>  
   ⚠️ <sub>Vendor post: 'Scores are based on our internal runs for each model using the highest available effort level'; harness, latency and trial counts not disclosed; competitor models run by Anthropic. Real-robot videos (puzzle cube, bottle cap, drawing) have no success rates.</sub>  
   <sub>↪ also in: [Frontier Model as Direct Policy](#direct)</sub>
+
+<a id="robo-agent-bench"></a>
+- **[robo-agent-bench](https://github.com/Elon-Jiang/robo-agent-bench)**
+  Independent (GitHub: Elon-Jiang) · *Benchmark* · 2026-11 · `💻 code / results`  
+  [[Code](https://github.com/Elon-Jiang/robo-agent-bench)] ![stars](https://img.shields.io/github/stars/Elon-Jiang/robo-agent-bench?style=flat-square&label=%E2%98%85)  
+  Physics-scored household tidying benchmark (suite v0.2.1) that also measures overclaiming. Overall: gpt-6-astra (Codex CLI) 71.4 with 18 / 100 strict successes and 78% overclaim; claude-fable-5-2 (Claude Code) 64.6, 5 / 100, 95% overclaim; claude-opus-5-5 62.1, 6 / 100; claude-sonnet-5-5 42.4; claude-haiku-5-5 33.1; gpt-5.6-luna 29.6. No model achieved strict success on the breakfast scene.  
+  <sub>**Eval:** sim · **Judged by:** programmatic final-state physics check (poses and contacts); the agent's self-report is scored separately against it · **Trials:** 5 household scenes × 20 seeded layouts = 100 episodes per model (19 or 20 completed per cell); caps of 30 turns and 1500 s per episode · **Speed/cost:** CLI list-price estimate $111.37 for Claude Fable 5.2's 100 leaderboard runs</sub>  
+  ⚠️ <sub>Simulation only, one embodiment, primitive-level control, so motor control is not measured. Reasoning budgets were not matched (Astra logs show high effort; Claude used the CLI default) and sandboxing differs by harness. CIs are wide with 19–20 layouts per cell. Tidy-desk scene is v4 after a contact-solver fix. Single maintainer, affiliation not stated; no VLA baseline.</sub>  
+  <sub>↪ also in: [Agentic & Code-Writing Policies](#agentic)</sub>
 
 <a id="so101-bench"></a>
 - **[SO-101 Bench: Accessible Spatial Manipulation](https://arxiv.org/abs/2610.36420)**
@@ -1790,7 +1812,15 @@
 
 *Big-picture framing: where System 2 ends, what System 1 / System 0 becomes, and what it means for the field.*
 
-<details open><summary><b>9 entries</b> + 1 cross-listed</summary>
+<details open><summary><b>10 entries</b> + 1 cross-listed</summary>
+
+<a id="world-is-the-test-suite"></a>
+- **[When the World Is the Test Suite: Agentic Intelligence for the Physical World](https://arxiv.org/abs/2611.22291)**
+  National University of Singapore et al. · *Survey* · 2026-11-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.22291)] [[Project](https://physicalworldagent.github.io)] [[Code](https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent)] ![stars](https://img.shields.io/github/stars/PhysicalWorldAgent/Awesome-PhysicalWorldAgent?style=flat-square&label=%E2%98%85)  
+  83-page survey of coding agents that write, test and repair programs for robots, labs and industrial controllers, organized around how agents write physical-world programs (including programs that act as robot policies), how those programs are tested, and how agents learn from the results. Argues that 'Writing programs is becoming cheap, while trustworthy evidence about what they do remains costly', so progress needs 'a physical counterpart of continuous integration'.  
+  ⚠️ <sub>The authors note that some compared results use different models, harnesses or protocols and are not directly comparable, and that several cited results come from single runs. Typed tool calls and skill documents are outside its definition of 'program'.</sub>  
+  <sub>↪ also in: [Agentic & Code-Writing Policies](#agentic)</sub>
 
 <a id="vla-lifecycle-survey"></a>
 - **[Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment](https://arxiv.org/abs/2611.18372)**

@@ -5152,5 +5152,105 @@
     "summary": "Re-runs the 2025 Phase One robodog tasks (human teams with and without Claude, Opus 4.1) with Claude Opus 4.7 working alone: 'Opus 4.7 was 37.7 times faster than Team Claude-less and 18.9 times faster than Team Claude.' Its attempts at autonomous ball retrieval 'were poorly controlled and (again, like our human participants) not successful.'",
     "caveats": "Only the tasks that needed no physical controller were run. Authors: 'None of the tasks tested low-level robotic control'; Claude 'still struggled with using the robot to precisely move the beach ball'; a researcher with more robotics experience completed autonomous fetching. Mythos Preview was excluded from the comparison. Speed-up versus human teams, not a success-rate benchmark.",
     "added": "2026-11-29"
+  },
+  {
+    "id": "a2-vla",
+    "name": "A²-VLA",
+    "arxiv": "2611.25656",
+    "title": "A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery",
+    "org": "Shanghai Jiao Tong University",
+    "authors": "Chenyuan Zhou et al.",
+    "date": "2026-11-19",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.25656"
+    },
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "jointly-trained",
+    "interface": "A GPT-6 Astra agent reconstructs the scene and each new tool in simulation, writes and refines affordance-extraction skills (kept in a reusable library) through simulated retargeting tests, and passes encoded functional-region features as conditioning to a fine-tuned π0.5 VLA, which executes on the real robot",
+    "eval": "sim+real",
+    "judged_by": "task-specific success criteria (simulated retargeting checks; real-robot judge not stated)",
+    "trials": "sim: 80 / 60 / 80 episodes per task; real: 3 tool-use tasks, 50 episodes per task for VLA methods and 20 for GPT-6 Astra direct control (Agent-Only)",
+    "speed": null,
+    "summary": "'Our method achieves 86.1% success in simulated cross-tool trajectory retargeting based on affordances. On three real-robot tool-use tasks, A$^2$-VLA improves task success by 30.7 percentage points over $\\pi_{0.5}$.' On unseen tools, real-robot mean success is 35.3% for A²-VLA, 25.0% for GPT-6 Astra controlling the wrist end-effector directly (Agent-Only), 4.7% for π0.5 and 47.3% for a Human Oracle.",
+    "caveats": "Authors: 'Our method is currently limited to tool-transfer problems that can be addressed effectively through retargeting', and 'the VLA may fail to follow correct affordance guidance, leading to task failure.' Agent-Only gets 20 real episodes per task versus 50 for VLA methods. The abstract's 30.7-point gain does not match Table 3's unseen-tool means (35.3 vs 4.7). No latency, cost or code reported.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "world-is-the-test-suite",
+    "name": "When the World Is the Test Suite",
+    "arxiv": "2611.22291",
+    "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
+    "org": "National University of Singapore et al.",
+    "authors": "Kaixin Li et al.",
+    "date": "2026-11-17",
+    "kind": "survey",
+    "status": "preprint",
+    "section": "perspectives",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.22291",
+      "project": "https://physicalworldagent.github.io",
+      "code": "https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent"
+    },
+    "models": [],
+    "mode": "survey",
+    "system1": "n/a",
+    "interface": null,
+    "eval": "n/a",
+    "judged_by": null,
+    "trials": null,
+    "speed": null,
+    "summary": "83-page survey of coding agents that write, test and repair programs for robots, labs and industrial controllers, organized around how agents write physical-world programs (including programs that act as robot policies), how those programs are tested, and how agents learn from the results. Argues that 'Writing programs is becoming cheap, while trustworthy evidence about what they do remains costly', so progress needs 'a physical counterpart of continuous integration'.",
+    "caveats": "The authors note that some compared results use different models, harnesses or protocols and are not directly comparable, and that several cited results come from single runs. Typed tool calls and skill documents are outside its definition of 'program'.",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "robo-agent-bench",
+    "name": "robo-agent-bench",
+    "title": "robo-agent-bench",
+    "org": "Independent (GitHub: Elon-Jiang)",
+    "authors": "Elon-Jiang",
+    "date": "2026-11",
+    "kind": "benchmark",
+    "status": "code",
+    "section": "benchmarks",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "code": "https://github.com/Elon-Jiang/robo-agent-bench"
+    },
+    "models": [
+      "GPT-6 Astra",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "GPT-5.6 Luna"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Models inside their vendor's agent CLI (Codex CLI or Claude Code) drive a simulated YAM arm in MuJoCo Playground's tabletop_v0 through tool calls (/obs, /plan, /done) over primitives (IK goto, grasp, release), then end with a SELF_REPORT success label",
+    "eval": "sim",
+    "judged_by": "programmatic final-state physics check (poses and contacts); the agent's self-report is scored separately against it",
+    "trials": "5 household scenes × 20 seeded layouts = 100 episodes per model (19 or 20 completed per cell); caps of 30 turns and 1500 s per episode",
+    "speed": {
+      "latency": null,
+      "cost": "CLI list-price estimate $111.37 for Claude Fable 5.2's 100 leaderboard runs"
+    },
+    "summary": "Physics-scored household tidying benchmark (suite v0.2.1) that also measures overclaiming. Overall: gpt-6-astra (Codex CLI) 71.4 with 18 / 100 strict successes and 78% overclaim; claude-fable-5-2 (Claude Code) 64.6, 5 / 100, 95% overclaim; claude-opus-5-5 62.1, 6 / 100; claude-sonnet-5-5 42.4; claude-haiku-5-5 33.1; gpt-5.6-luna 29.6. No model achieved strict success on the breakfast scene.",
+    "caveats": "Simulation only, one embodiment, primitive-level control, so motor control is not measured. Reasoning budgets were not matched (Astra logs show high effort; Claude used the CLI default) and sandboxing differs by harness. CIs are wide with 19–20 layouts per cell. Tidy-desk scene is v4 after a contact-solver fix. Single maintainer, affiliation not stated; no VLA baseline.",
+    "added": "2026-11-30"
   }
 ]

@@ -1247,6 +1247,11 @@
       "decision": "added",
       "note": "-> entry roboteam"
     },
+    "arxiv:2611.22291": {
+      "date": "2026-11-30",
+      "decision": "added",
+      "note": "-> entry world-is-the-test-suite"
+    },
     "arxiv:2611.23143": {
       "date": "2026-11-23",
       "decision": "rejected",
@@ -1291,6 +1296,11 @@
       "date": "2026-11-23",
       "decision": "rejected",
       "note": "borderline: checker audit incl. RoboDojo; rescoring covers only VLAs/WAMs"
+    },
+    "arxiv:2611.25656": {
+      "date": "2026-11-30",
+      "decision": "added",
+      "note": "-> entry a2-vla"
     },
     "arxiv:2611.26196": {
       "date": "2026-11-21",
@@ -1887,6 +1897,11 @@
       "decision": "rejected",
       "note": "news only, no task definition"
     },
+    "url:https://github.com/Elon-Jiang/robo-agent-bench": {
+      "date": "2026-11-30",
+      "decision": "added",
+      "note": "-> entry robo-agent-bench"
+    },
     "url:https://github.com/XPolicyLab/XPolicyLab/pull/204": {
       "date": "2026-11-26",
       "decision": "added",
@@ -1982,6 +1997,11 @@
       "decision": "added",
       "note": "-> Mibot-RUA row (new agent-track top) + entry mibot-rua"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-11-28": {
+      "date": "2026-11-30",
+      "decision": "noted",
+      "note": "agent-track rules note; starred rows stay evaluated"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#EmbodiedEvo": {
       "date": "2026-11-28",
       "decision": "rejected",
@@ -2006,6 +2026,11 @@
       "date": "2026-11-28",
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#WorldScape-Policy-2.5-Preview": {
+      "date": "2026-11-30",
+      "decision": "rejected",
+      "note": "WAM leaderboard row, no frontier model"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#WorldScape-R2SI": {
       "date": "2026-11-28",
@@ -2036,6 +2061,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "no robotics content"
+    },
+    "url:https://urgent.news/2026/11/29/engineai-just-unveiled-two-humanoid-robot-foundation-models-but-you": {
+      "date": "2026-11-30",
+      "decision": "rejected",
+      "note": "robot-trained models, no frontier-model angle"
     },
     "url:https://waddlelabs.ai/developers/waddle-stack": {
       "date": "2026-11-26",
@@ -2076,6 +2106,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "robot-trained controller, no frontier-model angle"
+    },
+    "url:https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/ff-eai-robotics-ecosystem-ffr-announces-ff-omnimind-ranks-no-1-overall-in-robocoliseum-season-ii-plans-to-hold-a-robot-delivery-and-strategic-partnership-ceremony-with-a-california-public-school-district/2479712": {
+      "date": "2026-11-30",
+      "decision": "rejected",
+      "note": "borderline: press release, no frontier model disclosed; recheck RoboColiseum S2 board"
     },
     "url:https://www.mindstudio.ai/blog/coding-agents-as-robot-brains": {
       "date": "2026-11-22",
