@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-01",
+    "added": [
+      "leaf",
+      "robomite",
+      "embodied-ai-progress-elo",
+      "predictive-code-worlds",
+      "rally",
+      "leap-lean-as-policy",
+      "compass",
+      "stage-vla-cap",
+      "saydo",
+      "hexashell"
+    ],
+    "updated": [
+      "wsp-robot-repair"
+    ],
+    "screened": 25,
+    "milestones": [
+      {
+        "id": "compass",
+        "change": "added",
+        "why": "first controlled real-robot comparison of the same frontier model in vs out of the control loop over the same frozen policy (46/60 vs 0/60)"
+      }
+    ],
+    "note": "COMPASS has GPT-6 Astra compile its decisions once into a task field that steers a frozen visuomotor policy, lifting real bimanual success from 6.7% to 76.7%, while the same model queried in the loop failed all 60 trials."
+  },
+  {
     "date": "2026-11-30",
     "added": [
       "a2-vla",

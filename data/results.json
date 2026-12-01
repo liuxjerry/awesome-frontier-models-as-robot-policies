@@ -375,9 +375,27 @@
           "setting": "layout bank 0, same protocol as the agentic rows; SFT alone 35.2% (official three-bank 35.5%)",
           "measured_by": "NVIDIA (GR00T 2)",
           "source": "gr00t-2-agentic"
+        },
+        {
+          "system": "LEAP-Harness",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: agentic",
+          "value": "73.8% SR",
+          "setting": "42 tasks, one seed, 10 episodes per task (420); leaderboard baselines not rerun",
+          "measured_by": "Fan et al. (LEAP)",
+          "source": "leap-lean-as-policy"
+        },
+        {
+          "system": "HexaShell*",
+          "model": "not stated on the board (README tests GPT-6.2 Astra and GPT-6 Astra)",
+          "kind": "frontier: agentic",
+          "value": "87.52% SR · Score 89.80",
+          "setting": "official agent track, Avg. (w/o Open); starred for evaluation-tuned thresholds",
+          "measured_by": "RoboDojo leaderboard (contributed by HexaFuture)",
+          "source": "hexashell"
         }
       ],
-      "note": "On the official leaderboard's agent track, Xiaomi Robotics' Mibot-RUA (GPT-6 Astra) leads at Avg. (w/o Open) 83.94 / 79.33% (added 2026-11-26), but RoboDojo stars it, like every other agent entry tested before its 2026-11-14 rules, for injecting task-specific information beyond the official Detail Description. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
+      "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
     },
     {
       "id": "libero-pro",
@@ -554,6 +572,33 @@
           "setting": "full LIBERO-PRO, 8,000 episodes (50 inits per task); base π0.5 54.9%; with Code Policy extension 84.4%; zero-shot GPT-6 Astra 3.5%",
           "measured_by": "Zheng et al. (MFM-VLA)",
           "source": "mfm-vla"
+        },
+        {
+          "system": "PCW",
+          "model": "Qwen3.8-Flash (open)",
+          "kind": "open model: self-improving code",
+          "value": "89.4%",
+          "setting": "80 tasks, 50 held-out seeds per task, with self-improvement; ASPIRE with the same model 63.8% (authors' run)",
+          "measured_by": "Wang et al. (PCW)",
+          "source": "predictive-code-worlds"
+        },
+        {
+          "system": "LEAP (one replan)",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: agentic",
+          "value": "95.0%",
+          "setting": "200 instances: 4 swap suites × 10 tasks × seeds 0–4; same model acting directly 48.0%",
+          "measured_by": "Fan et al. (LEAP)",
+          "source": "leap-lean-as-policy"
+        },
+        {
+          "system": "STAGE",
+          "model": "GPT-6 Astra (low) + frozen RLinf π0.5 + CaP",
+          "kind": "frontier over System 1",
+          "value": "80.00%",
+          "setting": "Long Task + Long Swap only, 10 tasks × 5 seeds each; reproduced RPent-Hybrid with the same VLM and VLA 54.00%",
+          "measured_by": "Sun et al. (STAGE)",
+          "source": "stage-vla-cap"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
@@ -1144,6 +1189,15 @@
           "setting": "11 glassware tasks, 20 trials per setting; base π0.5 0.8% / 15.3%",
           "measured_by": "Zheng et al. (MFM-VLA)",
           "source": "mfm-vla"
+        },
+        {
+          "system": "COMPASS",
+          "model": "GPT-6 Astra (compiled once) + frozen XR1 / π0.5",
+          "kind": "frontier over System 1",
+          "value": "46 / 60",
+          "setting": "4 bimanual ARX X5 tasks × 15 layouts, 1 trial each; base policy 4 / 60; same GPT-6 Astra queried online every chunk 0 / 60",
+          "measured_by": "Han et al. (COMPASS)",
+          "source": "compass"
         }
       ],
       "note": null

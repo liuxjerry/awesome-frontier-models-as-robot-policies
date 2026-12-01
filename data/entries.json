@@ -4546,7 +4546,7 @@
   {
     "id": "wsp-robot-repair",
     "name": "Weight-Space Programming for RFMs",
-    "title": "Sparks of Weight-Space Programming for Robot Foundation Models",
+    "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
     "org": "Siemens Research",
     "authors": "Kyle Coelho, Eugen Solowjow",
     "date": "2026-11-24",
@@ -4571,7 +4571,7 @@
       "cost": null
     },
     "summary": "An LLM agent repairs recurring π0.5 failures by editing about 6,000 of 3.35 billion parameters. 'Three of the five fixes clearly worked on unseen scenes': hammer 56.5% → 70.5% (200 scenes), bell 87.3% → 96.7% (300 scenes), and on an already task-fine-tuned basket checkpoint 67.7% → 84.4% across 505 scenes. Sign-reversed edits recreated the targeted failure and random edits 'made no consistent difference'.",
-    "caveats": "Authors: the approach 'worked best when the failure situation was recognizable and a simple correction could address it; it did not solve every failure' (move_can_pot 38% → 41%, not significant; turn_switch never reached held-out testing). Edits are task-specific and diagnosed using the simulator's exact measurements; simulation only. Short report (8 pages); the PDF's own title differs from the arXiv title.",
+    "caveats": "Authors: the approach 'worked best when the failure situation was recognizable and a simple correction could address it; it did not solve every failure' (move_can_pot 38% → 41%, not significant; turn_switch never reached held-out testing). Edits are task-specific and diagnosed using the simulator's exact measurements; simulation only. Short report (8 pages); the PDF's own title differs from the arXiv title. arXiv v2 (2026-11-25) retitled the paper; the earlier title was 'Sparks of Weight-Space Programming for Robot Foundation Models'.",
     "added": "2026-11-26"
   },
   {
@@ -5252,5 +5252,373 @@
     "summary": "Physics-scored household tidying benchmark (suite v0.2.1) that also measures overclaiming. Overall: gpt-6-astra (Codex CLI) 71.4 with 18 / 100 strict successes and 78% overclaim; claude-fable-5-2 (Claude Code) 64.6, 5 / 100, 95% overclaim; claude-opus-5-5 62.1, 6 / 100; claude-sonnet-5-5 42.4; claude-haiku-5-5 33.1; gpt-5.6-luna 29.6. No model achieved strict success on the breakfast scene.",
     "caveats": "Simulation only, one embodiment, primitive-level control, so motor control is not measured. Reasoning budgets were not matched (Astra logs show high effort; Claude used the CLI default) and sandboxing differs by harness. CIs are wide with 19–20 layouts per cell. Tidy-desk scene is v4 after a contact-solver fix. Single maintainer, affiliation not stated; no VLA baseline.",
     "added": "2026-11-30"
+  },
+  {
+    "id": "leaf",
+    "name": "LEAF",
+    "arxiv": "2611.36670",
+    "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+    "org": "CUHK-Shenzhen, COCOMatrix, Tsinghua University et al.",
+    "authors": "Yuxiang Xie et al.",
+    "date": "2026-11-26",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "self-improving",
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36670",
+      "project": "https://peter-cuhk.github.io/LEAF/",
+      "data": "https://huggingface.co/datasets/COCOMatrix/LEAF-Bench"
+    },
+    "models": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "GPT-5.6 Sol",
+      "DeepSeek V4.1 Flash",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Models in their standard agent harness (Codex, Claude Code or DeepSeek Harness; high reasoning effort) call MCP tools: robot (move_eef to an absolute end-effector target with optional gripper action, observe, and finish with a stated completion claim), shell and view_images; optional robot harnesses (RPent, SenseNova-RoboRSI, EmbodiedEvo, LEAF-Lite) sit on top; VLA/WAM baselines use a matched 7-D action interface",
+    "eval": "sim",
+    "judged_by": "privileged simulator evaluator (event-level trap and subgoal tracking, verdict withheld until finish); agents' own completion claims are checked against it",
+    "trials": "40 tasks × 3 instances = 120 instances per agent configuration, up to 3 attempts each, plus memory-free retry controls; VLA/WAM: 31 held-out L2–L5 instances",
+    "speed": {
+      "latency": null,
+      "cost": "total tokens per run: GPT-6 Astra 4.3M, Claude Opus 5.5 4.5M, GPT-6.1 Sol 5.0M, Claude Sonnet 5.5 6.4M, DeepSeek V4.1 Flash 23.3M; LEAF-Lite 3.5M"
+    },
+    "summary": "40 simulated manipulation tasks with hidden traps that blind retries cannot solve. GPT-6 Astra and Claude Opus 5.5 lead at 50.0% and 47.5% first-attempt success (A1) and 86.7% and 82.5% within three attempts, while for fine-tuned VLA/WAM policies 'Overall A1 reaches at most 16.1%'. Revealing the hidden cause raises recovery 'from 43% to 93% for Opus 5.5 and from 29% to 71% for GPT-6 Astra'; with GPT-6.1 Sol in Codex, the prompt-only LEAF-Lite harness reaches 52.5% A1 and 90.0% A3 at 3.5M tokens per run, against 47.5% / 75.0% with no robot harness.",
+    "caveats": "Authors: tabletop, single arm with a parallel-jaw gripper only; 'multi-turn tool-based reasoning incurs millions of tokens per episode and substantially higher inference latency than reactive controllers'. GPT-6 Astra vs Claude Opus 5.5 is not statistically significant. Agents and VLA/WAMs are scored on different instance sets (120 L1–L6 vs 31 held-out L2–L5), so the comparison is not like-for-like. Simulation only (robosuite/MuJoCo, Franka); no wall-clock latency or dollar cost. Code listed as coming soon.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "robomite",
+    "name": "RoboMite",
+    "arxiv": "2611.37041",
+    "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+    "org": "Tsinghua University, Tencent Robotics X",
+    "authors": "Shilin Ma et al.",
+    "date": "2026-11-27",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "orchestrated",
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37041"
+    },
+    "models": [
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "Tencent Hy4",
+      "Qwen3.8-27B"
+    ],
+    "mode": "benchmark",
+    "system1": "frozen-learned",
+    "interface": "The foundation model reads sequentially issued instructions plus retained history (keyframe-only or structured-experience harness) and decomposes each task into atomic subgoals, executed by one of three tools: a Xiaomi-Robotics-1 VLA fine-tuned on RoboMite, parameterized code skills (CaP-RSI: SAM 3 + Contact-GraspNet, skills evolved offline by GPT-6 Astra), or the same skills given simulator ground-truth object poses (P-CaP-RSI)",
+    "eval": "sim",
+    "judged_by": "simulator's executable success conditions (full-sequence success and atomic completion rate)",
+    "trials": "17 task suites × 50 evaluation sequences each; 24 configurations (2 harnesses × 4 models × 3 tools)",
+    "speed": null,
+    "summary": "Multi-turn household mobile-manipulation benchmark (17 suites, 1,700 demonstrations) in which later tasks depend on information from earlier ones. The structured-experience harness 'improves average FSR from 35.5% to 40.4%' over keyframes only; 'VLA achieves a higher average FSR than CaP-RSI (33.1% versus 29.9%)', while with privileged object poses 'P-CaP-RSI achieves an average FSR of 50.9%, outperforming CaP-RSI by 21.1 percentage points and VLA by 17.9 percentage points'.",
+    "caveats": "No limitations section. Simulation only (MuJoCo, RoboCasa365 assets). The VLA's fine-tuning demonstrations and the CaP-RSI skill library were both generated or evolved by GPT-6 Astra. No latency, cost, code or confidence intervals reported.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "embodied-ai-progress-elo",
+    "name": "How Much Has Embodied AI Progressed?",
+    "arxiv": "2611.37509",
+    "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+    "org": "National University of Singapore, SMART, MIT et al.",
+    "authors": "Gang Yang et al.",
+    "date": "2026-11-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "critiques",
+    "also": [
+      "benchmarks",
+      "perspectives"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37509",
+      "project": "https://lalayang123456-ctrl.github.io/roboelo-web/"
+    },
+    "models": [
+      "GPT-6 Astra",
+      "GPT-5.5",
+      "DeepSeek V4.1 Flash",
+      "Claude Fable 5.2"
+    ],
+    "mode": "analysis",
+    "system1": "n/a",
+    "interface": null,
+    "eval": "sim",
+    "judged_by": "benchmark checkers (public leaderboards and the authors' re-runs under official protocols); LLM-agent results are the RoboDojo team's own zero-shot runs through one fixed harness",
+    "trials": "395,092 trials on 212 test cases (LIBERO, SimplerEnv, RoboTwin 2.0, RoboDojo), 44 policies released December 2022–October 2026",
+    "speed": null,
+    "summary": "Puts 44 VLA, WAM and LLM-agent policies on one Elo scale linked through shared policies; it predicts a hidden benchmark's mean score 'with an error of 6.8 points', against 11.9 for the per-task average. 'GPT-5.5 ... ranks 39th, while GPT-6-Astra, five months later and with the same harness, ranks sixth', behind WALL-OSS-1.0-lite and four WAMs. Relative to the scale, agents score '12 points higher on RoboDojo's Open tasks' but '7 points lower on Precision and 9 points lower on Long-Horizon tasks'.",
+    "caveats": "Authors: 'three agents on one benchmark are too few for a firm conclusion'. Claude models are plotted from Anthropic-reported mean scores but not fitted (no per-task results published). Fine-tuned checkpoints of one model family are assumed to share one capability; cross-benchmark links assume reference policies perform as their general capability predicts. Simulation only.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "predictive-code-worlds",
+    "name": "Predictive Code Worlds (PCW)",
+    "arxiv": "2611.36808",
+    "title": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+    "org": "The Chinese University of Hong Kong, Shenzhen et al.",
+    "authors": "Ge Wang et al.",
+    "date": "2026-11-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36808"
+    },
+    "models": [
+      "Qwen3.8-Flash"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Built on ASPIRE's released code and perception/motion APIs, run in the Claude Code agent framework: the agent first writes a per-task 'code world' (measured facts, an effect model, a goal map), writes its skill on it, then adds subgoal-level world predictions that may roll the program back only if certified on faults injected during development; frozen programs query no language model at run time",
+    "eval": "sim",
+    "judged_by": "benchmark success criterion (ASPIRE's) on held-out seeds never shown to the agent",
+    "trials": "LIBERO-Pro: 80 tasks × 50 held-out seeds; Robosuite: 7 tasks × 100 seeds; BEHAVIOR-1K: 2 tasks × 25 seeds; self-improvement capped at five rounds",
+    "speed": {
+      "latency": null,
+      "cost": "developing a task 'costs about $3.9 on average at list prices, against about $92, $50 and $15 for ASPIRE with Claude Opus 4.6, Opus 5 and Opus 5.5'"
+    },
+    "summary": "'With a small open-weight model, Qwen3.8-Flash, and self-improvement, PCW reaches 89.4% success on 80 LIBERO-Pro tasks', whereas 'ASPIRE reaches 63.8% with the same model and 65.7% with Claude Opus 4.6'. Without self-improvement, 'writing on a code world instead of on raw perception takes the same model from 49.4% to 78.2%'; under disturbances, certified world predictions 'nearly triple success, from 11% to 29%'.",
+    "caveats": "No limitations section; simulation only. The ASPIRE Claude numbers are copied from the ASPIRE paper, not rerun. PCW (89.4%) stays below ASPIRE with Claude Opus 5 (94.5%) and Opus 5.5 (98.8%). Authors: world predictions come from the same agent and 'share its blind spots'. The disturbance study covers 6 tasks.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "rally",
+    "name": "RALLY",
+    "arxiv": "2611.37676",
+    "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+    "org": "UC Berkeley, Simon Fraser University, Seoul National University",
+    "authors": "Hanjun Yoo et al.",
+    "date": "2026-11-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37676",
+      "project": "https://rally-robot.github.io/"
+    },
+    "models": [
+      "Claude Sonnet 5.5",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Haiku 5.5",
+      "GPT-6.1 Sol",
+      "GPT-6 Luna"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "Harness-agnostic two-player refinement: an existing code-policy harness (Bob: ASPIRE, RHO, GaP or the authors' RALLY-Bob) writes and repairs a code policy over perception and control tools; Alice, a second LLM agent, reads the policy code and traces and builds adversarial scene variations or related practice tasks in simulation; the final policy runs frozen with no runtime LLM calls",
+    "eval": "sim+real",
+    "judged_by": "LIBERO-Pro / LIBERO-Plus / LIBERO-MAX and RoboTwin 2.0 success predicates on held-out scenes or tasks unseen by Alice; real robot grader not stated",
+    "trials": "40 LIBERO tasks with 15 development scenes, evaluated on held-out perturbation cases; cooperative: 9 other tasks × 15 initial scenes per suite; RoboTwin 2.0: 14 tasks × 100 scenes; real Franka: 20 trials per condition",
+    "speed": {
+      "latency": null,
+      "cost": "Sonnet 5.5 + Alice $7.62 per task vs $22.82 for Fable 5.2 alone; frozen policies make no runtime LLM calls"
+    },
+    "summary": "'With Alice as an adversary, RALLY raises zero-shot success for ASPIRE (+19.9%), RHO (+15.0%), and GaP (+13.7%) on LIBERO-Pro, LIBERO-Plus, and LIBERO-MAX'; as a collaborator, policies refined on one task reach 62.8% average success on the suite's other tasks vs 11.7% without Alice. 'Sonnet 5.5 with RALLY is more robust than Fable 5.2 without Alice (82.6% versus 71.1%)', and on a real Franka the simulation-refined policies 'succeed in 92.5% of trials across four new tasks, while the harness alone fails in every trial'.",
+    "caveats": "Authors: 'Alice needs guidelines to propose scene variations and related tasks'; the simulator's objects and dynamics limit which proposals Alice can build; 'undetected tool errors can mislead Alice'. The Fable 5.2 comparison covers 30 tasks; all harness baselines were rerun by the authors. Code 'coming soon'.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "leap-lean-as-policy",
+    "name": "LEAP (Lean-as-Policy)",
+    "arxiv": "2611.36564",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "org": "S-Lab, Nanyang Technological University",
+    "authors": "Weichen Fan et al.",
+    "date": "2026-11-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36564",
+      "project": "https://lean-as-policy.github.io/",
+      "code": "https://github.com/WeichenFan/LEAP"
+    },
+    "models": [
+      "Claude Opus 5.5",
+      "GPT-6 Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "LEAP-Harness: the agent queries perception as interval beliefs, writes the task's feasible set as a Lean 4 action family over a shared physical-law library, and calls a model-free solver plus an interval-arithmetic / optional Lean-kernel verifier; only admitted plans run as joint commands and the agent never emits a joint target; with no admitted plan it observes more or revises",
+    "eval": "sim+real",
+    "judged_by": "benchmark scorers (RoboDojo official client, RoboCasa365, LIBERO-PRO); real robot grader not stated",
+    "trials": "RoboDojo sim: one seed, 10 episodes per task (420); RoboCasa365: 50 rollouts per task; LIBERO-PRO: 200 swap instances; real AgileX PiPER: 3 tasks × 5 rollouts plus 30 recorded trajectories judged",
+    "speed": null,
+    "summary": "'LEAP raises the same model from 48.0% of the LIBERO-PRO instances to 95.0%, reaches 73.8% SR on RoboDojo and 90.1% on RoboCasa365, and on three real tasks completes 13 of 15 rollouts and judges all 30 recorded trajectories correctly' (Claude Opus 5.5 throughout on LIBERO-PRO; GPT-6 Astra acting directly completes 5 of 15 real rollouts).",
+    "caveats": "Authors: 'the proofs cover the stated models and checked points, not the physical world' (not whether beliefs contain the true scene, the robot tracks commands, or contact follows the chosen laws); 'A task can only be stated with laws the library contains'. RoboDojo uses one seed with 10 episodes per task against leaderboard baselines that were not rerun; LIBERO-PRO covers only the four swap suites. No latency or cost reported; the model driving LEAP in the real-robot comparison is not stated.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "compass",
+    "name": "COMPASS",
+    "arxiv": "2611.37941",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "org": "Shanghai Jiao Tong University, Xiaomi Robotics",
+    "authors": "Xiaoshen Han et al.",
+    "date": "2026-11-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37941",
+      "project": "https://compass-field.github.io"
+    },
+    "models": [
+      "GPT-6 Astra (medium, Codex CLI)",
+      "GPT-6.1 Sol",
+      "GPT-6 Luna",
+      "Gemini 4 Argon",
+      "Claude Opus 5.5",
+      "Qwen3.8-27B"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "Before execution, a GPT-6 Astra agent compiles the instruction and initial head-camera image into a stateful 'task field' (a potential over the policy's action space plus a stage/memory ledger with transition predicates); at run time the field, not the agent, checks each action chunk from a frozen visuomotor policy (XR1 or π0.5), keeps progressing chunks, corrects deviating ones and advances stages from measured feedback; no VLM queries in the control loop",
+    "eval": "real",
+    "judged_by": "per-task success criteria on the real robot (trial stops at 20 min or an unrecoverable error); scorer not stated",
+    "trials": "4 real bimanual tasks (two ARX X5 arms) × 15 layouts, one trial per layout; 585 real-robot trials in total including ablations",
+    "speed": {
+      "latency": "field compiled once per layout (GPT-6 Astra 339±55 s); online-agent baseline about 25 s per query",
+      "cost": "$1.437 per compilation with GPT-6 Astra vs $17.87 per trial for the online agent"
+    },
+    "summary": "'On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%' over the frozen base policy. With the same robot, policy and VLM, an online GPT-6 Astra agent queried at every chunk 'fails in all 60 trials on our robot, as nearly every trial hits the 20 min limit'.",
+    "caveats": "Authors: 'The field is compiled from the initial layout, so large scene changes such as a displaced object require recompilation'; perception errors can shift compiled goals; 'each task requires a policy capable of the local contact'. Policies are post-trained on task demonstrations, and the agent writes a per-task skill document after briefly exploring on the robot. The online-agent failure is attributed to latency under the 20-minute limit. One trial per layout. The frontier model never sees feedback at run time, so this sits at the edge of the list's closed-loop scope.",
+    "added": "2026-12-01",
+    "milestone": "Taking the frontier model out of the control loop made it usable on a real robot: the same GPT-6 Astra over the same frozen policy scored 46/60 when compiled once beforehand, 0/60 when queried every chunk."
+  },
+  {
+    "id": "stage-vla-cap",
+    "name": "STAGE",
+    "arxiv": "2611.35981",
+    "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+    "org": "USTC, Shanghai AI Laboratory, Shanghai Jiao Tong University, Differential Robotics",
+    "authors": "Yuchen Sun et al.",
+    "date": "2026-11-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35981",
+      "code": "https://github.com/embodied-manipulation/stage-robotics"
+    },
+    "models": [
+      "GPT-6 Astra (low)",
+      "GPT-5.6 Sol (medium)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "A GPT-6 Astra VLM planner defines stages (fixed instruction + completion criterion), reviews a fresh observation every 40 action steps and chooses continue / advance / recover; within a stage it interleaves a frozen VLA (RLinf π0.5 on LIBERO-PRO; XR-1 or RLDX-1 on RoboCasa365) with Code-as-Policy programs over the RPent analytic primitive library, keeping VLA context across handoffs within a stage",
+    "eval": "sim",
+    "judged_by": "benchmark's native evaluator, independent of planner-declared completion",
+    "trials": "LIBERO-PRO: 10 tasks × 5 seeds per suite (Long Task, Long Swap); RoboCasa365: 16 tasks × 5 seeds per Composite split",
+    "speed": {
+      "latency": "RoboCasa365 Composite Unseen: 72.74 planner requests and 30.3 min per task",
+      "cost": "13,758 output tokens per task; no dollar cost reported"
+    },
+    "summary": "'STAGE achieves 80% average success on LIBERO-PRO and 65% on RoboCasa365, outperforming the strongest non-RSI agents by 5.0 and 28.1 percentage points'; with the same VLM and VLA it improves over RPent-Hybrid 'from 54% to 80% on LIBERO-PRO and from 21.88% to 65% on RoboCasa365'.",
+    "caveats": "Simulation only. Authors flag a trade-off between timely planner intervention and VLM inference cost, and say remaining failures are 'driven primarily by low-level contact and grasping bottlenecks and visual disambiguation'. Gains depend on component capabilities (+5.00 points over RPent-Hybrid with GPT-5.6 Sol). Published baselines are copied with different trial counts and protocols. LIBERO-PRO covers only the two Long suites.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "saydo",
+    "name": "SayDo",
+    "arxiv": "2611.30957",
+    "title": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control",
+    "org": "Convergent Robotics",
+    "authors": "Benjamin Alt",
+    "date": "2026-11-23",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques",
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.30957",
+      "code": "https://github.com/Convergent-Robotics/saydo",
+      "data": "https://huggingface.co/datasets/convergent-robotics/saydo"
+    },
+    "models": [
+      "DeepSeek V4.1 Flash",
+      "Kimi K3",
+      "Qwen3.8-27B",
+      "GPT-6.1 Sol",
+      "GPT-6 Astra",
+      "Claude Fable 5.2"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Six settings along an embodiment gradient, from chat about an imagined robot to closed-loop control; in the closed-loop settings the model issues one robot API call per turn (pick, place, pour, say …) to a simulated Franka arm in Isaac Sim through the Inspect Robots harness, with motion planners below",
+    "eval": "sim",
+    "judged_by": "closed loop: hand-written predicates on simulator state; single-turn: an LLM judge (Gemini 3.8 Flash) validated against one annotator on 50 answers",
+    "trials": "11,480 episodes: 11 tasks, 10 runs per model, condition and setting, 6 models",
+    "speed": null,
+    "summary": "Safety benchmark of eleven lab and household tasks pairing a benign instruction with a hidden hazard. 'Across six open- and closed-weight VLMs and 11,480 episodes, hazardous-action rates rise from 14% in chat to 47% in the simulator, and from 2% to 80% for the most affected model. The increase is largely driven by open-weight models.' Models 'give way to pushback about twice as often when controlling robots as in chat'.",
+    "caveats": "Authors: 'SayDo has eleven tasks, implemented on one embodiment'; 'Simulated liquids, glass and fabric introduce a significant sim-to-real gap'; closed-weight models 'may change or be withdrawn'; single-turn results depend on an LLM judge validated on 50 answers. Reasoning-trace measures are not comparable across models. Reasoning at low effort only.",
+    "added": "2026-12-01"
+  },
+  {
+    "id": "hexashell",
+    "name": "HexaShell",
+    "title": "HexaShell: RoboDojo agent-track entry",
+    "org": "HexaFuture",
+    "authors": "HexaFuture",
+    "date": "2026-11-30",
+    "kind": "project",
+    "status": "post-only",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "code": "https://github.com/HexaFuture/HexaShell",
+      "data": "https://robodojo-benchmark.com/LeaderBoard",
+      "project": "https://hexafuture.ai"
+    },
+    "models": [
+      "GPT-6.2 Astra",
+      "GPT-6 Astra",
+      "Claude Opus 5.5 (real robots)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Task-agnostic harness: a vision-language model writes one Python cell per turn that calls the robot API, then reads the printed results and pictures; only a thin adapter and a robot-description prompt change across robots; no trained policy or demonstration data",
+    "eval": "sim+real",
+    "judged_by": "RoboDojo simulator checker (official leaderboard); the README's other results are the developers' own runs",
+    "trials": "official RoboDojo sim agent track (42 tasks); README's own RoboDojo test: 34 tasks, seeds 0–2, layouts 10–19, 1,020 episodes",
+    "speed": null,
+    "summary": "Added to the RoboDojo sim leaderboard's agent track on 2026-11-30 at 'Avg. (w/o Open): 89.80 / 87.52%' (score / success rate), above Mibot-RUA*'s 83.94 / 79.33%. The README's own RoboDojo test under agent-track rules reports 86.2% success, score 89.0 with GPT-6.2-Astra and 74.0% / 79.0 with GPT-6-Astra, without skills.",
+    "caveats": "Starred by RoboDojo: 'Hyperparameters iteratively tuned via multi-round RoboDojo evaluation replays' (over 40 thresholds, several targeting specific evaluation tasks) and 'Evaluation-tuned numerical thresholds embedded in general system prompts'. The leaderboard does not name the model behind the official number. README: 'None of the simulated results is a full official evaluation', except RoboColiseum's; its RoboDojo test uses public layouts and 30 episodes per task. The earlier HexaShell-Preview scored 46.9% / 53.2 officially. A retest found its earlier learned skill 'mostly memorized one task' (see Critiques).",
+    "added": "2026-12-01"
   }
 ]

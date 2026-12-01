@@ -992,6 +992,11 @@
       "decision": "rejected",
       "note": "hardware attestation for manipulation"
     },
+    "arxiv:2610.27690": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "real-to-sim scene reconstruction, not a policy"
+    },
     "arxiv:2610.28109": {
       "date": "2026-11-22",
       "decision": "rejected",
@@ -1522,6 +1527,11 @@
       "decision": "rejected",
       "note": "robot VLA/WAM, no frontier-model angle"
     },
+    "arxiv:2611.30957": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry saydo"
+    },
     "arxiv:2611.30989": {
       "date": "2026-11-26",
       "decision": "added",
@@ -1802,6 +1812,91 @@
       "decision": "added",
       "note": "-> entry x-harness"
     },
+    "arxiv:2611.35684": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "VLA action-chunking analysis, no frontier-model angle"
+    },
+    "arxiv:2611.35690": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "world action model memory, no frontier-model angle"
+    },
+    "arxiv:2611.35981": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry stage-vla-cap"
+    },
+    "arxiv:2611.36464": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "borderline: game-engine character navigation and NPC dialogue, no robot control"
+    },
+    "arxiv:2611.36564": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry leap-lean-as-policy"
+    },
+    "arxiv:2611.36670": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry leaf"
+    },
+    "arxiv:2611.36676": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "weight-space programming benchmark, not embodied"
+    },
+    "arxiv:2611.36808": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry predictive-code-worlds"
+    },
+    "arxiv:2611.37013": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "borderline: VLM stage verifier over VLAs, not framed against frontier-model control"
+    },
+    "arxiv:2611.37041": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry robomite"
+    },
+    "arxiv:2611.37509": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry embodied-ai-progress-elo"
+    },
+    "arxiv:2611.37676": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry rally"
+    },
+    "arxiv:2611.37700": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "sim data generation; coding agent writes expert programs with privileged state, not a policy"
+    },
+    "arxiv:2611.37841": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "weight-space programming benchmark, not embodied"
+    },
+    "arxiv:2611.37936": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "weight-space debugging benchmark, not embodied"
+    },
+    "arxiv:2611.37941": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry compass"
+    },
+    "arxiv:2611.37948": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "robot VLA, no frontier-model angle"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -1816,6 +1911,11 @@
       "date": "2026-11-21",
       "decision": "noted",
       "note": "venue recorded (IROS 2026)"
+    },
+    "update:2611.31715:v2": {
+      "date": "2026-12-01",
+      "decision": "noted",
+      "note": "title changed in v2, title updated"
     },
     "url:https://aiweekly.co/alerts/robotworld-frontier-vlms-leave-63-of-84-robot-tasks-unsolved": {
       "date": "2026-11-26",
@@ -1841,6 +1941,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "no robotics content"
+    },
+    "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "borderline: outside window (2026-07-30), needs human review"
     },
     "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/": {
       "date": "2026-11-22",
@@ -1881,6 +1986,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "borderline: trained VLA, no System1/System2 framing"
+    },
+    "url:https://developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation/": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "agents build sim assets, RL policy, no frontier model at runtime"
     },
     "url:https://developers.googleblog.com/gemini-hydrogen-for-robotics/": {
       "date": "2026-11-21",
@@ -2007,10 +2117,20 @@
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#Era0": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "learned policy, no frontier-model angle"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#GO-3-Nano-Preview": {
       "date": "2026-11-28",
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#HexaShell": {
+      "date": "2026-12-01",
+      "decision": "added",
+      "note": "-> entry hexashell"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#HexaShell-Preview": {
       "date": "2026-11-28",
@@ -2052,6 +2172,11 @@
       "decision": "rejected",
       "note": "secondary news; primary papers already triaged"
     },
+    "url:https://tech.yahoo.com/ai/articles/teslas-optimus-robot-grok-shown-091954420.html": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "voice assistant demo, no task definition"
+    },
     "url:https://theaiinsider.tech/2026/11/24/china-physical-ai-roundup-simplexity-robotics-raises-100m-pre-a-plus-x-square-model-oymotion-and-agibot-deployment/": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2076,6 +2201,11 @@
       "date": "2026-11-23",
       "decision": "added",
       "note": "-> entry waddle-1"
+    },
+    "url:https://www.alibabacloud.com/blog/qwen-robot-suite-a-foundation-model-suite-for-physical-world-intelligence_603262": {
+      "date": "2026-12-01",
+      "decision": "rejected",
+      "note": "borderline: outside window (2026-06-17), planner over robot models, needs human review"
     },
     "url:https://www.anthropic.com/claude-fable-and-mythos-5-2": {
       "date": "2026-11-22",
