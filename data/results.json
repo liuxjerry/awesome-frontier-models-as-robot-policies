@@ -599,6 +599,24 @@
           "setting": "Long Task + Long Swap only, 10 tasks × 5 seeds each; reproduced RPent-Hybrid with the same VLM and VLA 54.00%",
           "measured_by": "Sun et al. (STAGE)",
           "source": "stage-vla-cap"
+        },
+        {
+          "system": "CaAP",
+          "model": "DeepSeek-V4.1-Flash-1017",
+          "kind": "frontier: self-improving code",
+          "value": "73.1%",
+          "setting": "60 tasks × 50 seeds, ever-success; frozen program after 15 online adaptation trials (~34 rollouts/task); zero-shot 53.9% ever / 49.6% final",
+          "measured_by": "Huang et al. (CaAP)",
+          "source": "caap"
+        },
+        {
+          "system": "ASPIRE (reproduction)",
+          "model": "DeepSeek-V4.1-Flash-1017",
+          "kind": "frontier: self-improving code",
+          "value": "45.2%",
+          "setting": "same 60 tasks, ever-success, ~34-rollout cap",
+          "measured_by": "Huang et al. (CaAP)",
+          "source": "caap"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."

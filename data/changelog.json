@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-02",
+    "added": [
+      "roboverify",
+      "robomatch",
+      "pixel-code-policy",
+      "ra-rt",
+      "caap",
+      "labapprentice",
+      "cats",
+      "dex-s0",
+      "string",
+      "roboagentlab",
+      "lbj-bench",
+      "hardware-rsi"
+    ],
+    "updated": [
+      "atlas",
+      "aa-robotics-sim"
+    ],
+    "screened": 48,
+    "milestones": [
+      {
+        "id": "dex-s0",
+        "change": "added",
+        "why": "first controlled same-model ablation showing dexterous multi-finger tasks need a learned System 0 (3% to 63% on precision and tool-use tasks)"
+      }
+    ],
+    "note": "Dex-S0 shows GPT-6 Astra and Claude Opus 5.5 need a learned hand controller for dexterous work: precision and tool-use success rose from 3% to 63% when they steered it instead of acting directly."
+  },
+  {
     "date": "2026-12-01",
     "added": [
       "leaf",

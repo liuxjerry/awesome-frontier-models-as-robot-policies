@@ -857,6 +857,11 @@
       "decision": "rejected",
       "note": "WAM instruction sensitivity"
     },
+    "arxiv:2610.16443": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "world-action model training, no frontier-model angle"
+    },
     "arxiv:2610.17746": {
       "date": "2026-11-23",
       "decision": "rejected",
@@ -1897,6 +1902,161 @@
       "decision": "rejected",
       "note": "robot VLA, no frontier-model angle"
     },
+    "arxiv:2611.38097": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "weight-space programming on LLM math, not embodied"
+    },
+    "arxiv:2611.38281": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry dex-s0"
+    },
+    "arxiv:2611.38350": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "weight-space programming security, not embodied"
+    },
+    "arxiv:2611.38632": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry cats"
+    },
+    "arxiv:2611.38804": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "progress reward model for VLA post-training, no frontier angle"
+    },
+    "arxiv:2611.39194": {
+      "date": "2026-12-02",
+      "decision": "noted",
+      "note": "-> arXiv report of existing entry atlas, entry updated"
+    },
+    "arxiv:2611.39249": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "steering generalist VLA sampler, no frontier angle"
+    },
+    "arxiv:2611.39251": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry string"
+    },
+    "arxiv:2611.39431": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry roboagentlab"
+    },
+    "arxiv:2611.39453": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: real2sim data pipeline for VLA; agent model unnamed, one small Qwen 27B test"
+    },
+    "arxiv:2611.39458": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "lifelong VLA mixture-of-experts, no frontier angle"
+    },
+    "arxiv:2611.39515": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "VLA post-training for intent grounding, no frontier angle"
+    },
+    "arxiv:2611.39553": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: trained dual-brain agentic WAM, no frontier-model or System 1/2 comparison in abstract"
+    },
+    "arxiv:2611.39572": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: broad agentic-robotics survey, not squarely frontier-as-policy"
+    },
+    "arxiv:2611.39740": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "VLM spatial reasoning probe, not embodied control"
+    },
+    "arxiv:2611.39816": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry hardware-rsi"
+    },
+    "arxiv:2611.39858": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "weight-space programming on VLM OCR, not embodied"
+    },
+    "arxiv:2611.40030": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "weight editing for visual token compression, not embodied"
+    },
+    "arxiv:2611.40282": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "demonstration augmentation, no frontier angle"
+    },
+    "arxiv:2611.40331": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry pixel-code-policy"
+    },
+    "arxiv:2611.40428": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry robomatch"
+    },
+    "arxiv:2611.40433": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "memory for world-action models, no frontier angle"
+    },
+    "arxiv:2611.40563": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry caap"
+    },
+    "arxiv:2611.40568": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry labapprentice"
+    },
+    "arxiv:2611.40739": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "dexterous WAM from human video, no frontier angle"
+    },
+    "arxiv:2611.40769": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry roboverify"
+    },
+    "arxiv:2611.40847": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "failure-detection model, not frontier-as-policy"
+    },
+    "arxiv:2611.40946": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry ra-rt"
+    },
+    "arxiv:2611.41264": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "weight repair for simulation-based inference, not embodied"
+    },
+    "arxiv:2611.41406": {
+      "date": "2026-12-02",
+      "decision": "added",
+      "note": "-> entry lbj-bench"
+    },
+    "arxiv:2611.41428": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "agents editing climate emulator weights, not embodied"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -1927,6 +2087,11 @@
       "decision": "added",
       "note": "-> entry aa-robotics-sim"
     },
+    "url:https://artificialanalysis.ai/articles/aa-robotics-sim#2026-12-01": {
+      "date": "2026-12-02",
+      "decision": "noted",
+      "note": "-> entry aa-robotics-sim updated"
+    },
     "url:https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol": {
       "date": "2026-11-26",
       "decision": "noted",
@@ -1951,6 +2116,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "world model, not robot control"
+    },
+    "url:https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "agents build simulations, not closed-loop policy evaluation"
     },
     "url:https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/": {
       "date": "2026-11-22",
@@ -1997,10 +2167,20 @@
       "decision": "added",
       "note": "-> entry gemini-4-hydrogen (added by hand, outside first scan window)"
     },
+    "url:https://discourse.openrobotics.org/t/gpt-6-astra-meets-the-real-world/59268": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "demo post, no task definition or numbers"
+    },
     "url:https://emergent.sh/news/llm-direct-robot-control-system-released-2026": {
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "secondary, no org, model or source named"
+    },
+    "url:https://en.sedaily.com/business/2026/12/01/lg-electronics-to-unveil-walking-humanoid-robot-at-ces-2027": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "humanoid news, no frontier-model policy"
     },
     "url:https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/": {
       "date": "2026-11-22",
@@ -2032,6 +2212,11 @@
       "decision": "rejected",
       "note": "business news"
     },
+    "url:https://huggingface.co/blog/lerobot-release-v060": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "learned policies release, no frontier-model control"
+    },
     "url:https://itcanthink.substack.com/p/what-do-robotics-leaderboards-tell": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2051,6 +2236,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "navigation model trained for robotics"
+    },
+    "url:https://neuraplus-ai.github.io/blog/claude-ai-robot-automation-2026.html": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "unsourced blog"
     },
     "url:https://papers.robocurve.org/robospoof": {
       "date": "2026-11-26",
@@ -2112,6 +2302,11 @@
       "decision": "noted",
       "note": "agent-track rules note; starred rows stay evaluated"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#BennuFork": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#EmbodiedEvo": {
       "date": "2026-11-28",
       "decision": "rejected",
@@ -2142,6 +2337,11 @@
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#ME_Brain_RSI": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#PhysicalRSI": {
       "date": "2026-11-28",
       "decision": "rejected",
@@ -2162,10 +2362,20 @@
       "decision": "rejected",
       "note": "robot-trained VLA"
     },
+    "url:https://runtimewire.com/article/waddle-labs-ai-agents-write-robot-control-code": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "secondary coverage of existing entry"
+    },
     "url:https://runway.com/news/company-news/praxis-1-is-now-available": {
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "robot-trained world action model"
+    },
+    "url:https://scmp.com/tech/tech-trends/article/3373423/powered-gpt-6-unitree-humanoid-robots-master-painting-chess-without-training-says-ceo": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "secondary news, CEO claim, no numbers"
     },
     "url:https://spectrum.ieee.org/agentic-robotics": {
       "date": "2026-11-29",
@@ -2181,6 +2391,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "news roundup, robot VLAs and funding"
+    },
+    "url:https://thenextweb.com/news/unitree-rehearsal-self-improving-robots-2028-breakthrough": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "secondary news, no method or numbers"
     },
     "url:https://thinkingmachines.ai/news/inkling-2-mini/": {
       "date": "2026-11-22",
@@ -2237,6 +2452,16 @@
       "decision": "rejected",
       "note": "robot-trained controller, no frontier-model angle"
     },
+    "url:https://www.hackster.io/Elephant-Robotics-Official/build-robot-skills-with-claude-on-mypalletizer-260-m5-92e007": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "vendor tutorial, no evaluation"
+    },
+    "url:https://www.layerthelatestinalattice.com/robotics/topics/rob-embodied-learning/week-of-2026-11-25": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "aggregator roundup, secondary"
+    },
     "url:https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/ff-eai-robotics-ecosystem-ffr-announces-ff-omnimind-ranks-no-1-overall-in-robocoliseum-season-ii-plans-to-hold-a-robot-delivery-and-strategic-partnership-ceremony-with-a-california-public-school-district/2479712": {
       "date": "2026-11-30",
       "decision": "rejected",
@@ -2246,6 +2471,16 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "secondary coverage of already-seen paper"
+    },
+    "url:https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "robot-trained models, no frontier angle"
+    },
+    "url:https://www.skild.ai/blogs/openshell": {
+      "date": "2026-12-02",
+      "decision": "rejected",
+      "note": "borderline: Skild coding-agent robot sandbox post, model unnamed, no success numbers"
     },
     "url:https://www.thefai.org/posts/how-frontier-ai-models-could-leapfrog-robotics-progress": {
       "date": "2026-11-29",
