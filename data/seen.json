@@ -1992,6 +1992,11 @@
       "decision": "rejected",
       "note": "weight editing for visual token compression, not embodied"
     },
+    "arxiv:2611.40251": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
     "arxiv:2611.40282": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -2057,6 +2062,156 @@
       "decision": "rejected",
       "note": "agents editing climate emulator weights, not embodied"
     },
+    "arxiv:2611.41449": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "disassembly dataset, no frontier policy"
+    },
+    "arxiv:2611.41455": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: agent-assisted VLA data collection"
+    },
+    "arxiv:2611.41560": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2611.41642": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2611.41658": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2611.41697": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry wb-rsi"
+    },
+    "arxiv:2611.41757": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "world-model evaluation harness, not a robot policy"
+    },
+    "arxiv:2611.41797": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: VLM post-trained for robotics (RoMA-27B), no frontier model"
+    },
+    "arxiv:2611.41846": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry harness-squared + RoboDojo row"
+    },
+    "arxiv:2612.00289": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.00846": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: coding agents generate demos, not the policy"
+    },
+    "arxiv:2612.00969": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.01109": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry touchmem"
+    },
+    "arxiv:2612.01138": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.01168": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
+    "arxiv:2612.01180": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.01225": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry scar + RoboDojo row"
+    },
+    "arxiv:2612.01281": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: Qwen 3.6 navigation agent; human performed interactions"
+    },
+    "arxiv:2612.01333": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: benchmark-design review, not about frontier models"
+    },
+    "arxiv:2612.01475": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "borderline: personalization benchmark, frontier-model policy not scored"
+    },
+    "arxiv:2612.01730": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.01746": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry agentic-ai-long-horizon-review"
+    },
+    "arxiv:2612.01879": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.01893": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry kard + RoboDojo row"
+    },
+    "arxiv:2612.01958": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.02012": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry roboescape"
+    },
+    "arxiv:2612.02100": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "truck-unloading benchmark, no frontier policy"
+    },
+    "arxiv:2612.02179": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.02196": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot learning/VLA work, no frontier-model policy"
+    },
+    "arxiv:2612.02446": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry wasd"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -2081,6 +2236,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "secondary; RobotWorld arXiv 2610.10409 already seen"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-03": {
+      "date": "2026-12-03",
+      "decision": "noted",
+      "note": "leaderboard unchanged"
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics-sim": {
       "date": "2026-11-26",
@@ -2262,10 +2422,20 @@
       "decision": "added",
       "note": "frontier rows unchanged; Lakeside best learned row added"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-03": {
+      "date": "2026-12-03",
+      "decision": "noted",
+      "note": "frontier rows unchanged"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
       "note": "row added via Embo-Harness (GPT-6-Astra, SenseNova team); no standalone entry"
+    },
+    "url:https://robocolosseum.ai/leaderboard": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry robocolosseum (paper 2611.02497 + live board)"
     },
     "url:https://robocurve.org/": {
       "date": "2026-11-23",
@@ -2276,6 +2446,11 @@
       "date": "2026-11-25",
       "decision": "noted",
       "note": "leaderboard rows: Neon/Antigravity 89.7, Fable 5.2/Claude Code 89.0, Codex 97.3 + 5.6 min"
+    },
+    "url:https://robocurve.org/#2026-12-03": {
+      "date": "2026-12-03",
+      "decision": "noted",
+      "note": "leaderboard unchanged"
     },
     "url:https://robocurve.org/blog/codex-vs-inspect-robots/": {
       "date": "2026-11-24",
@@ -2346,6 +2521,11 @@
       "date": "2026-11-28",
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#ResWAM": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "WAM leaderboard row, no frontier model"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#WorldScape-Policy-2.5-Preview": {
       "date": "2026-11-30",
@@ -2452,6 +2632,11 @@
       "decision": "rejected",
       "note": "robot-trained controller, no frontier-model angle"
     },
+    "url:https://www.globenewswire.com/news-release/2026/12/02/3413819/0/en/serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks.html": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "robot-trained navigation model, no frontier angle"
+    },
     "url:https://www.hackster.io/Elephant-Robotics-Official/build-robot-skills-with-claude-on-mypalletizer-260-m5-92e007": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -2472,6 +2657,11 @@
       "decision": "rejected",
       "note": "secondary coverage of already-seen paper"
     },
+    "url:https://www.orcarouter.ai/blog/gpt-6-2-astra-so101-robotics-leaderboard": {
+      "date": "2026-12-03",
+      "decision": "rejected",
+      "note": "secondary write-up of RoboColosseum board"
+    },
     "url:https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -2486,6 +2676,11 @@
       "date": "2026-11-29",
       "decision": "rejected",
       "note": "borderline: Aug essay, frontier-models-could-control-robots argument, excerpt only, no numbers"
+    },
+    "url:https://www.vals.ai/benchmarks/robo_bench": {
+      "date": "2026-12-03",
+      "decision": "added",
+      "note": "-> entry vals-robo-bench"
     },
     "url:https://www.xda-developers.com/gave-claude-code-codex-antigravity-control-of-desktop-apps-use-them-more-than-coding/": {
       "date": "2026-11-26",

@@ -393,6 +393,33 @@
           "setting": "official agent track, Avg. (w/o Open); starred for evaluation-tuned thresholds",
           "measured_by": "RoboDojo leaderboard (contributed by HexaFuture)",
           "source": "hexashell"
+        },
+        {
+          "system": "KARD (RSI)",
+          "model": "GPT-6 Astra (xhigh)",
+          "kind": "frontier: self-improving",
+          "value": "82.8% SR · Score 87.60",
+          "setting": "authors' local evaluation, 54 task variants × 5 layouts (270 episodes), five-dimension mean incl. Open; predates the 14 Nov agent-track rules; median two practice episodes",
+          "measured_by": "KnowinAgent team (KARD)",
+          "source": "kard"
+        },
+        {
+          "system": "SCAR (failure restart)",
+          "model": "strategy agent (model not named in sim)",
+          "kind": "frontier: agentic",
+          "value": "36.12% macro SR",
+          "setting": "54 task configurations, seeds 0–2; before failure restart 34.37%",
+          "measured_by": "Rao et al. (SCAR)",
+          "source": "scar"
+        },
+        {
+          "system": "Harness²",
+          "model": "GPT-6 Astra (xhigh) + agent-trained skills (built by Claude Opus 5.5)",
+          "kind": "frontier: self-improving",
+          "value": "69.0% SR",
+          "setting": "8 fine-grained tasks only, 165 episodes per task (seeds 0–2); best previous per-task leaderboard result 38.5%; Astra direct control 0%",
+          "measured_by": "Li et al. (Harness²)",
+          "source": "harness-squared"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."

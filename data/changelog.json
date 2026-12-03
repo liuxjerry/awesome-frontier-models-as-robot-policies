@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "added": [
+      "robocolosseum",
+      "vals-robo-bench",
+      "harness-squared",
+      "kard",
+      "wasd",
+      "touchmem",
+      "roboescape",
+      "wb-rsi",
+      "scar",
+      "agentic-ai-long-horizon-review"
+    ],
+    "updated": [],
+    "screened": 36,
+    "note": "RoboColosseum's live real-world board, judged blind, now has a frontier model on top of all three rated embodiments; on SO-ARM101 GPT-6.2 Astra leads clear of the error bars, with the best VLA (π0.5) fifth."
+  },
+  {
     "date": "2026-12-02",
     "added": [
       "roboverify",

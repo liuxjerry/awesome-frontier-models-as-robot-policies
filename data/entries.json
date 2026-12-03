@@ -6056,5 +6056,362 @@
     "summary": "A closed-loop manipulation agent that redesigns its own hardware as well as its control code. 'Within a budget of 30 attempts per task, the agent completes 33 of 36 tasks. It completes 3 with its original hardware and 30 after redesign', and 'more efficient designs and practice cut the control steps a task takes by a median of 22%'. On a physical arm it designed printed gripper sleeves after a failed box lift and then lifted the box.",
     "caveats": "Benchmark and tasks are the authors' own and simulated; the real-robot result is a single box-lift demonstration. The success checker and a limitations section are not given in the paper's text.",
     "added": "2026-12-02"
+  },
+  {
+    "id": "harness-squared",
+    "name": "Harness²",
+    "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "org": "Tsinghua, PKU, Beihang, SJTU, Nankai, Galbot",
+    "authors": "Zekai Li et al.",
+    "date": "2026-11-30",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic",
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41846",
+      "project": "https://galaxygeneralrobotics.github.io/Harness-2/"
+    },
+    "arxiv": "2611.41846",
+    "models": [
+      "GPT-6 Astra (xhigh) deploys the harness",
+      "Claude Opus 5.5 (high) builds it"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A coding agent, guided by one task-independent method note, trains per-stage visuomotor skills (from RL experts) and visual localizers in simulation; the VLM calls them as tools and judges stage progress from camera images",
+    "eval": "sim+real",
+    "judged_by": "RoboDojo's official success checks (sim); real-robot judge not stated",
+    "trials": "8 RoboDojo tasks × 165 episodes (188 for fill_egg_holder); real: 10 trials per task on 3 tasks",
+    "speed": {
+      "latency": "about 25 s per VLM call; plug_in_charger median 31 calls and 1,049 s (direct control: 80 calls, 1,956 s); real trials 100–219 s"
+    },
+    "summary": "On eight fine-grained RoboDojo tasks, Harness² 'raises average success to 69.0% from 38.5% for the best previous performance per task'; GPT-6 Astra alone in direct control scored 0% on all eight. On a real bimanual ARX X5 with no real demonstrations it succeeds 9/10, 9/10 and 5/10 on plug_in_charger, insert_key and fill_egg_holder, vs 2/10, 0/10 and 5/10 for π0.5 post-trained on 100 teleoperated demos per task.",
+    "caveats": "Authors: needs a task simulator and object CAD models to train object-specific localizers, so it is limited to known geometry; asynchronous reasoning is open; not validated across embodiments. Eight-task subset only, and the baseline table caption says 150 episodes per task vs 165 for Harness².",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "kard",
+    "name": "KARD (KnowinAgent-for-RoboDojo)",
+    "title": "KnowinAgent-for-RoboDojo Technical Report",
+    "authors": "Chenxu Wang, Chunyang Zhang, Haojian Huang, Yehang Zhang et al.",
+    "date": "2026-12-01",
+    "kind": "report",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01893"
+    },
+    "arxiv": "2612.01893",
+    "models": [
+      "GPT-6 Astra (xhigh)",
+      "Qwen3.8-Flash-Next (open-weight comparison)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A coding agent controls both arms through short Python programs with immediate outcome checks; a local agent handles fine contact alignment under step and motion limits; skills and helpers are edited during scored practice, then frozen",
+    "eval": "sim+real",
+    "judged_by": "authors' local evaluation with RoboDojo progress scores (not an official leaderboard submission)",
+    "trials": "270 RoboDojo episodes (54 task variants × 5 layouts); RoboTwin 2.0: 60 episodes on 10 tasks; physical trial counts not given",
+    "speed": {
+      "latency": "RoboTwin 2.0 mean wall time 11.6 min per episode",
+      "cost": "mean API cost $1.53 per RoboDojo episode; $0.53 per RoboTwin 2.0 episode"
+    },
+    "summary": "With a fixed VLM and no demonstrations or weight updates, 'the RSI version of KARD with GPT-6 Astra achieves a mean score of 87.60/100 (82.8% success rate) from a median of two practice episodes' across 270 local RoboDojo episodes, and reuses standard-layout skills unmodified on 11 of 12 randomized variants. It reaches 95.0% on 10 RoboTwin 2.0 tasks and lifts open-weight Qwen3.8-Flash-Next on RoboDojo from 31.4 to 36.8.",
+    "caveats": "Local evaluation, not an official leaderboard result; it predates RoboDojo's 14 November 2026 agent-track rules and averages five dimensions including Open (the official agent track uses four). Authors: RGB-only gives no contact-force signal; multi-turn execution 'still takes minutes per episode'; failures from premature completion under occlusion, jamming in tight insertions and pose drift. Physical trials shown only as representative traces.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wasd",
+    "name": "WASD",
+    "title": "WASD: Writing Agents Steer Dreams",
+    "org": "Georgia Tech, UC Riverside, U Toronto, U Michigan",
+    "authors": "Xi Lin et al.",
+    "date": "2026-12-01",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02446",
+      "project": "https://wasd-tasl.github.io/"
+    },
+    "arxiv": "2612.02446",
+    "models": [
+      "GPT-6 (high reasoning)",
+      "Gemini 3.1 Flash (real-robot image edits)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "The agent reads and rewrites the world action model's imagined future frames (once before and once during execution); the WAM (OpenWAM or Cosmos) produces the actions",
+    "eval": "sim+real",
+    "judged_by": "LIBERO checker (sim); real outcomes judged from final camera frames without the method label",
+    "trials": "LIBERO-Recover: each failure start run 10 times; real: 3 tasks × 20 trials per method",
+    "speed": {
+      "latency": "median 7 agent calls and 164 s per episode",
+      "cost": "median 30.2k tokens per episode vs 1.30M for OpenWAM + Harness and 10.06M for GPT-as-Policy"
+    },
+    "summary": "Steering a WAM by editing its imagined future raises recovery success on LIBERO-Recover 'from 52.2% to 67.0%' for OpenWAM and 'from 42.7% to 61.4%' for Cosmos, matching oracle guidance (66.4%) with 'over 40 times fewer tokens than an agent harness'; editing language instead is 15.3 points worse. WASD-Tune reaches 71.8% vs 50.1% for naive post-training. On a real Franka, WASD-Zero succeeds 48/60 vs 9/60 for the WAM alone.",
+    "caveats": "Authors: 'guidance alone cannot compensate for missing specific execution skills'; Goal-suite failures stay hardest even with oracle guidance; the task gate is calibrated per task on a small split; 13–15% of individual outcomes flip across machines. No dedicated limitations section.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "touchmem",
+    "name": "TouchMem",
+    "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+    "org": "Fudan University, NeoteAI",
+    "authors": "Jizhong Li et al.",
+    "date": "2026-12-01",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01109",
+      "project": "https://flyingc2004.github.io/TouchMem/"
+    },
+    "arxiv": "2612.01109",
+    "models": [
+      "GPT-6 Astra (xhigh)",
+      "Claude Code (skill extraction)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "CaP-X coding agent writes manipulation code that reads tactile features; compressed contact records and reusable skills are retrieved and checked against online sensor feedback",
+    "eval": "sim+real",
+    "judged_by": "ground-truth task evaluators hidden from the agent (sim); real judge not stated",
+    "trials": "8 sim tasks × 30 seeds; 2 real tasks × 20 trials",
+    "summary": "Adds tactile representation, memory compression and retrieval to a code-writing VLM agent on CaP-X. On the eight-task TouchMem-Bench it 'reaches 86.3% and 77.5% average success in representation and memory evaluations', and outperforms baselines on two real Franka tasks (weight sorting, bulb tightening).",
+    "caveats": "Authors: tactile feedback is queried only at discrete primitive boundaries, not in continuous servo loops; the Stage 1 and Stage 2 evaluations are not a matched update-on vs update-off ablation. Benchmark built by the authors.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "roboescape",
+    "name": "RoboEscape",
+    "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+    "org": "Fudan, Tsinghua, Meituan",
+    "authors": "Kaining Ying et al.",
+    "date": "2026-12-01",
+    "kind": "benchmark",
+    "status": "code",
+    "section": "benchmarks",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.02012",
+      "project": "https://FudanCVL.github.io/robotics/roboescape/",
+      "code": "https://github.com/FudanCVL/roboescape"
+    },
+    "arxiv": "2612.02012",
+    "models": [
+      "GPT-6.2 Sol (Codex)",
+      "GPT-6.2 Astra (Codex)",
+      "Gemini 4 Neon",
+      "Gemini 4 Argon",
+      "Gemini 4 Hydrogen (Antigravity)",
+      "Claude Opus 5.5",
+      "Kimi-K3.1-Pro",
+      "DeepSeek-V4.1-Flash",
+      "LongCat-2.5",
+      "MiniMax-M3.1-Flash",
+      "Qwen3.8-27B"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Tool calls to a simulated PandaOmron mobile manipulator (observe, base velocity, relative arm motion, gripper, wait, finish) plus a sandboxed shell; no ground-truth poses or grasp routines",
+    "eval": "sim",
+    "judged_by": "Isaac Sim checker (exit reached, button pressed, valid transitions, base tilt ≤ 20°)",
+    "trials": "560 scored attempts, one per model and level (20 single-room levels for all 11 models; 80 multi-room levels for four)",
+    "speed": {
+      "latency": "failed GPT-6.2 Sol attempts: median 1,201 robot calls and 599 min; Astra: 311 calls, 147 min",
+      "cost": "about $28 (Sol) and $46 (Astra) per multi-room level"
+    },
+    "summary": "Procedurally generated, symbolically verified escape rooms for robot-use agents in Isaac Sim. 'The best observed escape rates are 60% on single-room levels and 18.8% on multi-room levels': GPT-6.2 Sol, GPT-6.2 Astra and Gemini 4 Neon each escape 60% of single rooms; Sol leads multi-room at 18.8%; Claude Opus 5.5 15%; DeepSeek-V4.1-Flash, LongCat-2.5 and Qwen3.8-27B 0%.",
+    "caveats": "Authors: one single-arm mobile robot, simulation only; proxy mechanisms reveal preset values after physical triggers; one scored attempt per model and level with model-specific harnesses, so no variability estimate. No VLA baseline.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "wb-rsi",
+    "name": "WB-RSI",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "org": "Zhejiang U, Tsinghua, HKUST, USC, SJTU, Shanghai AI Lab",
+    "authors": "Yutian Zhang, Siyuan Ma et al.",
+    "date": "2026-11-30",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41697",
+      "project": "https://ytydt-reuz.github.io/WB-RSI-Website/"
+    },
+    "arxiv": "2611.41697",
+    "models": [
+      "GPT-6.1 Sol (sim default)",
+      "GPT-6 Astra",
+      "Kimi K3.1 Pro (HighSpeed on hardware)",
+      "DeepSeek V4 Pro"
+    ],
+    "mode": "self-improving",
+    "system1": "frozen-learned",
+    "interface": "An agentic orchestrator issues whole-body command blocks to a frozen whole-body controller (SONIC), scheduling skill reuse, world-model planning and active perception; verified experience is consolidated into memory and skills between rounds",
+    "eval": "sim+real",
+    "judged_by": "RGB-D measurements and postcondition checks (sim); physical measurements (real)",
+    "trials": "sim ablations on 10–60 layouts; real: 5 tasks × 20 trials on a Unitree G1",
+    "speed": {
+      "cost": "world-model planning cut multi-step LLM token cost by 54.4% in the full-task ablation"
+    },
+    "summary": "An evolving harness lets a frozen frontier model improve humanoid loco-manipulation across deployment rounds without weight updates. 'On a physical Unitree G1 humanoid, WB-RSI achieves 90% mean success across five whole-body loco-manipulation tasks', vs 81% for the strongest agentic baseline (Cybo-Waiter); in simulation the frozen harness cut foundation-model calls by 85.7%.",
+    "caveats": "No dedicated limitations section. Simulation uses a fixed-base G1 with contact proxies; sim ablations use 10–60 layouts; world-model planning adds video-prediction overhead; open-weight backbones used about twice the tokens of GPT-6.1 Sol.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "agentic-ai-long-horizon-review",
+    "name": "Agentic robot frameworks compared",
+    "title": "Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches",
+    "authors": "Michal Johnson, Charith Munasinghe, Lei Fu, Jorge Peña Queralta, Thomas Michael Bohnert, Giovanni Toffetti",
+    "date": "2026-12-01",
+    "kind": "survey",
+    "status": "preprint",
+    "venue": "submitted to ERF 2027",
+    "section": "perspectives",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01746"
+    },
+    "arxiv": "2612.01746",
+    "models": [],
+    "mode": "survey",
+    "system1": "n/a",
+    "interface": "Review of 21 frameworks where a foundation model repeatedly picks the next skill, tool or subgoal over lower-level policies or controllers",
+    "eval": "n/a",
+    "judged_by": "n/a (reports each paper's own experiments)",
+    "summary": "Classifies 21 agentic robot frameworks along planning structure, feedback loop, grounding, memory and agent topology. Eight compare against a VLA on the same tasks and most report higher success, but 'the evidence does not show which design choices matter'; eleven use a foundation model to judge step success and only one reports that judge's accuracy; no two share a benchmark. Proposes a protocol that fixes executor, skill library and model and varies one design dimension at a time.",
+    "caveats": "Qualitative review of published results; no new experiments. 8 pages, workshop-length.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "scar",
+    "name": "SCAR",
+    "title": "SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation",
+    "authors": "Zhifeng Rao et al.",
+    "date": "2026-12-01",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01225"
+    },
+    "arxiv": "2612.01225",
+    "models": [
+      "GPT-6 Astra (real robot)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Code policies bound to typed skill interfaces and state predicates; stage transitions need typed receipts and fresh-state checks; an episode ledger lets the agent cancel blocked tails and replan from the current scene",
+    "eval": "sim+real",
+    "judged_by": "native RoboDojo task checker (sim); real judge not stated",
+    "trials": "RoboDojo-Sim: 6,300 initial episodes (54 configurations, seeds 0–2); real: 10 unassisted trials per version on a Cobot Magic dual-arm robot",
+    "summary": "Stage contracts plus feedback-driven refinement of executable code policies. On RoboDojo-Sim, failure restart raises macro success 'from 34.37% to 36.12%', 'setting the highest Precision success rate (35.83%)' in the authors' leaderboard comparison; on a real dual-arm task the refined policy gets '8/10 unassisted successes', up from 0/10.",
+    "caveats": "Authors: weaker Generalization (21.67% vs 30.50% for GPT-6-Astra), randomized layouts only 11.11%, fasten_screws 2.00%. The simulation planner model is not named. Physical refinement used human input during pre-evaluation, with receipts, ledger and recovery disabled.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "vals-robo-bench",
+    "name": "Robo-bench (Vals AI)",
+    "title": "Robo-bench",
+    "org": "Vals AI",
+    "authors": "Vals AI",
+    "date": "2026-12-01",
+    "kind": "benchmark",
+    "status": "post-only",
+    "section": "benchmarks",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "data": "https://www.vals.ai/benchmarks/robo_bench"
+    },
+    "models": [
+      "GPT-6.2 Astra",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "Gemini 4 Neon",
+      "Gemini 4 Hydrogen",
+      "Gemini 4 Argon",
+      "Gemini 4 Carbon",
+      "Claude Opus 5.5",
+      "Claude Fable 5.1",
+      "Claude Fable 5.2",
+      "DeepSeek V4.1 Flash 1017",
+      "Qwen 3.8 Max",
+      "Kimi K3.1 Pro",
+      "Grok 4.7"
+    ],
+    "mode": "benchmark",
+    "system1": "none",
+    "interface": "Each model runs in its vendor's coding agent (Codex, Claude Code, …; OpenCode for DeepSeek) and sends raw motor commands to a MuJoCo Franka Panda (joint targets up to 50 Hz) or a 29-DoF Unitree G1 with Dex3 hands, with no balance or walking controller",
+    "eval": "sim",
+    "judged_by": "simulator, milestone-based and signed; not readable by the agent",
+    "trials": "24 tasks (13 arm, 11 humanoid; 21 private), one run per model at highest and lowest reasoning setting",
+    "speed": {
+      "latency": "time to first move 31 s to 2 min 43 s",
+      "cost": "estimated $1.21–$41.90 per run of the suite"
+    },
+    "summary": "Independent leaderboard (updated 2026-12-01) of frontier coding agents controlling simulated robots from motor commands and camera images in three-minute episodes. GPT-6.2 Astra (low) leads at 44.17%, then GPT-6 Astra (low) 33.13%, GPT-6.2 Astra (max) 32.71% and GPT-6.1 Sol (max) 28.33%; best Gemini 4 Neon (low) 20.42%, best Claude Opus 5.5 (max) 14.58%. 'No model scores above 5 on the humanoid tasks'; GPT-6.2 Astra averages 77.7 on arm tasks.",
+    "caveats": "Single run per setting; repeated runs shifted totals 'by up to about ten points'; overall score is the better of two effort settings; 21 of 24 tasks private; no VLA baseline; costs estimated from token counts at list prices; simulator bugs found by agents were fixed during development.",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "robocolosseum",
+    "name": "RoboColosseum",
+    "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
+    "org": "NUS MAGIC Lab, Hugging Face, EAIC Singapore, BitRobot",
+    "authors": "Tan Sang Nguyen et al.",
+    "date": "2026-11-02",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.02497",
+      "data": "https://robocolosseum.ai/leaderboard"
+    },
+    "arxiv": "2611.02497",
+    "models": [
+      "GPT-6.2 Astra",
+      "GPT-6 Astra",
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Gemini 4 Neon",
+      "Gemini 4 Hydrogen",
+      "Grok 4.7"
+    ],
+    "mode": "benchmark",
+    "system1": "n/a",
+    "interface": "Policies served to locally operated robots at many sites; frontier agents and VLAs/WAMs compared blind on the same new instruction in the same scene",
+    "eval": "real",
+    "judged_by": "blinded evaluators recording pairwise preference and progress; ratings are Difficulty-Calibrated Rasch (DCR) fits",
+    "trials": "paper: 5,699 Open Track comparisons across 124 sites (17 Sep – 28 Oct 2026); leaderboard on 2026-12-03: 5,674 (Franka), 1,287 (SO-ARM101), 5,588 (Bimanual YAM)",
+    "summary": "Distributed real-world benchmark with blind pairwise comparisons. The paper's Open Track: across 901 paired agent-vs-VLA evaluations, 'agents achieve greater progress in 394 comparisons, VLAs in 265'; Claude Opus 5.5 and GPT-6 Astra average 12.1 and 11.0 points more progress, Grok 4.7 7.5 fewer. Live leaderboard on 2026-12-03: a frontier model leads all three rated boards — SO-ARM101 GPT-6.2 Astra 2,101 ±88, '+245 clear of the error bars' over Claude Fable 5.2 (best VLA π0.5 1,501, 5th); Franka GPT-6 Astra 1,893 ±39 vs MolmoAct2 1,835 (inside error bars); Bimanual YAM Claude Fable 5.2 1,916 vs Dream-1 1,905 (inside error bars).",
+    "caveats": "Authors: an 'initial snapshot'; model and embodiment coverage varies with checkpoint and hardware compatibility; 'no evaluated system exceeds 13% success in any category' (for the strongest VLA in that analysis). Rankings agree weakly across embodiments (Kendall's W = 0.24) and Open Track ranks predict post-fine-tuning performance poorly. Frontier models have far fewer comparisons than most VLAs (e.g. 194 vs 2,172 on Franka). Leaderboard refreshes hourly, so ratings shift; the frontier agents' observation/action interface is not summarized here.",
+    "added": "2026-12-03"
   }
 ]
