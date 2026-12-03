@@ -2308,22 +2308,22 @@
 
 ## Related lists
 
-<sub>Stars and last push read from the GitHub API on 2026-12-02.</sub>
+<sub>Stars and last push read from the GitHub API on 2026-12-03.</sub>
 
 | List | ★ | Last push | Angle |
 |---|---|---|---|
-| [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) | 241 | 2026-12-01 | The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site. |
-| [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) | 108 | 2026-11-17 | Robot-use agents, a dual-system section, self-evolving agents, runtimes. |
+| [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) | 249 | 2026-12-03 | The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site. |
+| [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) | 109 | 2026-11-17 | Robot-use agents, a dual-system section, self-evolving agents, runtimes. |
 | [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) | 1254 | 2026-11-27 | GPT-6 Astra only; mostly case-by-case demos (X / RedNote). |
-| [showlab/Awesome-Multimodal-Embodied-Agent](https://github.com/showlab/Awesome-Multimodal-Embodied-Agent) | 298 | 2026-11-28 | Paper list behind Show Lab's computer-use → robot-use survey. |
+| [showlab/Awesome-Multimodal-Embodied-Agent](https://github.com/showlab/Awesome-Multimodal-Embodied-Agent) | 299 | 2026-11-28 | Paper list behind Show Lab's computer-use → robot-use survey. |
 | [benchflow-ai/awesome-embodied-agents](https://github.com/benchflow-ai/awesome-embodied-agents) | 8 | 2026-10-25 | Strong editorial rules (verbatim numbers, who judged success, trial counts). This list borrows them. |
 | [w-xb/awesome-agentic-robotics](https://github.com/w-xb/awesome-agentic-robotics) | 35 | 2026-11-25 | Memory, planning, world models, verification, failure recovery. |
 | [tantansir/llm-for-robot-control](https://github.com/tantansir/llm-for-robot-control) | 1 | 2026-10-07 | Survey catalog of ~220 systems organized by action interface. |
-| [chonghanqin/Awesome-Agentic-Robots](https://github.com/chonghanqin/Awesome-Agentic-Robots) | 220 | 2026-12-01 | Companion list to the 'Towards Agentic Robots' survey. |
+| [chonghanqin/Awesome-Agentic-Robots](https://github.com/chonghanqin/Awesome-Agentic-Robots) | 225 | 2026-12-01 | Companion list to the 'Towards Agentic Robots' survey. |
 | [lysandre001/awesome-code-as-policy-Robot-learning](https://github.com/lysandre001/awesome-code-as-policy-Robot-learning) | 18 | 2026-06-24 | Short code-as-policy list (17 entries). |
-| [GT-RIPL/Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) | 4507 | 2026-10-29 | The classic broad LLM-for-robotics list. |
-| [zchoi/Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) | 1931 | 2026-11-23 | Broad embodied AI with LLMs. |
-| [SajjadPSavoji/awesome-weight-space-programming](https://github.com/SajjadPSavoji/awesome-weight-space-programming) | 9 | 2026-12-01 | Not robotics-specific; its data-driven, daily-rebuilt format inspired this list. |
+| [GT-RIPL/Awesome-LLM-Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) | 4506 | 2026-10-29 | The classic broad LLM-for-robotics list. |
+| [zchoi/Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) | 1932 | 2026-11-23 | Broad embodied AI with LLMs. |
+| [SajjadPSavoji/awesome-weight-space-programming](https://github.com/SajjadPSavoji/awesome-weight-space-programming) | 9 | 2026-12-03 | Not robotics-specific; its data-driven, daily-rebuilt format inspired this list. |
 
 ## Contributing
 
