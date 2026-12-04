@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-04",
+    "added": [
+      "anchor",
+      "grounded-rsi",
+      "stagecraft",
+      "gigaevo-robotics",
+      "eva-self-improving-embodied-agents",
+      "embodiedbrain",
+      "opencap-audit",
+      "apro",
+      "robots-last-exam",
+      "embodiverse"
+    ],
+    "updated": [
+      "robodojo-rc-tier1"
+    ],
+    "screened": 30,
+    "note": "EmbodiVerse puts frontier coding agents on 143 unfamiliar embodiments through raw control channels: GPT-6.2 Astra leads at 47.0% on EmbodiVerse-100, while Robots' Last Exam finds no model completes a workflow once arm kinematics are enforced."
+  },
+  {
     "date": "2026-12-03",
     "added": [
       "robocolosseum",

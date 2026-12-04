@@ -1817,6 +1817,11 @@
       "decision": "added",
       "note": "-> entry x-harness"
     },
+    "arxiv:2611.34849": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "real2sim platform, no robot policy"
+    },
     "arxiv:2611.35684": {
       "date": "2026-12-01",
       "decision": "rejected",
@@ -1972,10 +1977,25 @@
       "decision": "rejected",
       "note": "borderline: broad agentic-robotics survey, not squarely frontier-as-policy"
     },
+    "arxiv:2611.39595": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry grounded-rsi"
+    },
+    "arxiv:2611.39655": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry embodiedbrain"
+    },
     "arxiv:2611.39740": {
       "date": "2026-12-02",
       "decision": "rejected",
       "note": "VLM spatial reasoning probe, not embodied control"
+    },
+    "arxiv:2611.39809": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry eva-self-improving-embodied-agents"
     },
     "arxiv:2611.39816": {
       "date": "2026-12-02",
@@ -2016,6 +2036,11 @@
       "date": "2026-12-02",
       "decision": "rejected",
       "note": "memory for world-action models, no frontier angle"
+    },
+    "arxiv:2611.40518": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "broad agentic-EI survey, frontier-as-policy only a part"
     },
     "arxiv:2611.40563": {
       "date": "2026-12-02",
@@ -2117,6 +2142,11 @@
       "decision": "rejected",
       "note": "borderline: coding agents generate demos, not the policy"
     },
+    "arxiv:2612.00957": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "sim construction by coding agents, not a robot policy"
+    },
     "arxiv:2612.00969": {
       "date": "2026-12-03",
       "decision": "rejected",
@@ -2207,10 +2237,125 @@
       "decision": "rejected",
       "note": "robot learning/VLA work, no frontier-model policy"
     },
+    "arxiv:2612.02290": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry gigaevo-robotics"
+    },
     "arxiv:2612.02446": {
       "date": "2026-12-03",
       "decision": "added",
       "note": "-> entry wasd"
+    },
+    "arxiv:2612.02557": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "borderline: RL-trained open LLM robot-use agent, not a frontier-model policy"
+    },
+    "arxiv:2612.02930": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry opencap-audit"
+    },
+    "arxiv:2612.02941": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "VLA test-time scaling"
+    },
+    "arxiv:2612.02952": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "borderline: Gemini-driven humanoid nav/following, no success rates"
+    },
+    "arxiv:2612.02981": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry anchor"
+    },
+    "arxiv:2612.03077": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "borderline: distilled 4B planner, frontier not the policy"
+    },
+    "arxiv:2612.03165": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "borderline: CaP used as data engine for dexterous benchmark, not the evaluated policy"
+    },
+    "arxiv:2612.03204": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry apro"
+    },
+    "arxiv:2612.03264": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "VLA training with demonstrations, no frontier angle"
+    },
+    "arxiv:2612.03276": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "high-level skill selection (EB-ALFRED/Habitat), planner-style"
+    },
+    "arxiv:2612.03411": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "sim asset construction"
+    },
+    "arxiv:2612.03472": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "VLA observation rewriting, no frontier angle"
+    },
+    "arxiv:2612.03729": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "borderline: distilled compact student, frontier only as teacher"
+    },
+    "arxiv:2612.03777": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "VLA handoff selection, no frontier angle"
+    },
+    "arxiv:2612.03790": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "3D reconstruction"
+    },
+    "arxiv:2612.03897": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "VLA deployment survey, no frontier-model focus"
+    },
+    "arxiv:2612.04093": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "model weight repair, not embodied"
+    },
+    "arxiv:2612.04174": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "video/world model memory"
+    },
+    "arxiv:2612.04318": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry robots-last-exam"
+    },
+    "arxiv:2612.04330": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry stagecraft"
+    },
+    "arxiv:2612.04352": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "world action model, no frontier-model angle"
+    },
+    "arxiv:2612.04362": {
+      "date": "2026-12-04",
+      "decision": "added",
+      "note": "-> entry embodiverse"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -2412,6 +2557,11 @@
       "decision": "rejected",
       "note": "single demo, no success criterion or trial count"
     },
+    "url:https://pokebot.com/ai": {
+      "date": "2026-12-04",
+      "decision": "rejected",
+      "note": "Poke-Aurora WAM, no frontier angle; row added to robodojo-rc-tier1"
+    },
     "url:https://research.nvidia.com/labs/gear/gr00t-2": {
       "date": "2026-11-29",
       "decision": "added",
@@ -2451,6 +2601,11 @@
       "date": "2026-12-03",
       "decision": "noted",
       "note": "leaderboard unchanged"
+    },
+    "url:https://robocurve.org/#poke-aurora": {
+      "date": "2026-12-04",
+      "decision": "noted",
+      "note": "Poke-Aurora WAM row added to robodojo-rc-tier1; learned System 1, no own entry"
     },
     "url:https://robocurve.org/blog/codex-vs-inspect-robots/": {
       "date": "2026-11-24",
