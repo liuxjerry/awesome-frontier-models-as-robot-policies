@@ -132,6 +132,78 @@
           "setting": "120 tasks × 5 episodes (600), no guides; first rollout without notes 79.8%",
           "measured_by": "Li et al. (SOLVE)",
           "source": "solve"
+        },
+        {
+          "system": "Fast-RUA (SFT + LIBERO RL)",
+          "model": "Qwen3.8-27B (post-trained on GPT-6 Astra traces)",
+          "kind": "open model: post-trained agentic",
+          "value": "50.8%",
+          "setting": "held-out zero-shot, 120 tasks × 2 seeds, default layouts; SFT only 42.1%; base model + harness 20.0% (5.4% without harness, per PEAR)",
+          "measured_by": "RobotEra (Fast-RUA)",
+          "source": "fast-rua"
+        },
+        {
+          "system": "InSync",
+          "model": "Qwen3.5-4B (RL-trained) + frozen π0.5",
+          "kind": "frontier over System 1",
+          "value": "30.3%",
+          "setting": "vague instructions, 120 tasks × 3 trials; planner trained on 23 tasks; zero-shot Qwen3.5-4B 13.9%; GRPO 25.6%",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "InSync",
+          "model": "Qwen3.5-4B (RL-trained) + frozen Cosmos3-Nano-Policy",
+          "kind": "frontier over System 1",
+          "value": "40.8%",
+          "setting": "vague instructions, 120 tasks × 3 trials; native Cosmos3 reasoner 28.6%; π0.5-trained planner transferred zero-shot 35.8%",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "VoLo",
+          "model": "Claude Opus 4.6 + π0.5",
+          "kind": "frontier over System 1",
+          "value": "29.5%",
+          "setting": "vague instructions; official number or reimplementation as reported in InSync Table 2",
+          "measured_by": "as reported by Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "π0.5",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "17.8%",
+          "setting": "vague instructions, 120 tasks × 3 trials",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "Cosmos3-Nano-Policy",
+          "model": "WAM",
+          "kind": "learned System 1",
+          "value": "20.6%",
+          "setting": "vague instructions, 120 tasks × 3 trials",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "PAT",
+          "model": "Qwen3.8-27B (distilled from GPT-5.5) + self-bootstrapped π0.5",
+          "kind": "frontier over System 1",
+          "value": "33.3%",
+          "setting": "default instructions, 120 tasks × 3 episodes; frozen π0.5 under same orchestrator 26.4%; 10 eps/task 32.9% vs 26.3%",
+          "measured_by": "Lin et al. (PAT)",
+          "source": "pat-local-agent"
+        },
+        {
+          "system": "π0.5",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "23.9%",
+          "setting": "default instructions, 120 tasks × 3 episodes",
+          "measured_by": "Lin et al. (PAT)",
+          "source": "pat-local-agent"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it."
@@ -420,6 +492,78 @@
           "setting": "8 fine-grained tasks only, 165 episodes per task (seeds 0–2); best previous per-task leaderboard result 38.5%; Astra direct control 0%",
           "measured_by": "Li et al. (Harness²)",
           "source": "harness-squared"
+        },
+        {
+          "system": "ManipISA",
+          "model": "DeepSeek Flash (high)",
+          "kind": "open model: agentic",
+          "value": "32.65% SR · Score 39.18",
+          "setting": "full 42 tasks × 10 seeds (438 attempts incl. 18 reruns); RGB + calibration + robot state, no depth, hidden poses or verifier feedback; weighted average; CPS $0.4592; RoboProbe direct DeepSeek Flash 1.92%",
+          "measured_by": "Ye et al. (ManipISA)",
+          "source": "manipisa"
+        },
+        {
+          "system": "ManipISA",
+          "model": "GPT-6 Astra (high)",
+          "kind": "frontier: agentic",
+          "value": "57.14% SR · Score 61.31",
+          "setting": "full 42 tasks × 3 seeds; same no-privileged-input profile; weighted average; CPS $17.8981",
+          "measured_by": "Ye et al. (ManipISA)",
+          "source": "manipisa"
+        },
+        {
+          "system": "ManipISA",
+          "model": "Claude Fable 5.2 (high)",
+          "kind": "frontier: agentic",
+          "value": "54.76% SR · Score 61.67",
+          "setting": "full 42 tasks × 3 seeds; CPS $11.0996",
+          "measured_by": "Ye et al. (ManipISA)",
+          "source": "manipisa"
+        },
+        {
+          "system": "Direct (EEF)",
+          "model": "Claude Fable 5.2 (high)",
+          "kind": "frontier: direct",
+          "value": "53.33% SR · Score 55.67",
+          "setting": "authors' local run, all scored episodes (seeds per task not stated); Long-Horizon 0.00%; CPS $5.0978",
+          "measured_by": "Ye et al. (ManipISA)",
+          "source": "manipisa"
+        },
+        {
+          "system": "ManipISA",
+          "model": "Qwen3.8-Flash-Next (xhigh, open)",
+          "kind": "open model: agentic",
+          "value": "24.60% SR · Score 29.80",
+          "setting": "full 42 tasks × 3 seeds; CPS $0.6509; uni-robot-agent with same model 25.00% (published)",
+          "measured_by": "Ye et al. (ManipISA)",
+          "source": "manipisa"
+        },
+        {
+          "system": "SnowBall",
+          "model": "GPT-6 Astra (execution) + GPT-6.1 Sol (memory agent)",
+          "kind": "frontier: self-improving",
+          "value": "56.50% SR · Score 62.91",
+          "setting": "full 42 tasks × 50 rounds (2,100 episodes), five-dimension equal-weight macro average; pooled 55.57%; calibrated RGB-D; library empty at each round start and shared across the 42 tasks; evaluator verdict withheld",
+          "measured_by": "Lou et al. (SnowBall)",
+          "source": "snowball"
+        },
+        {
+          "system": "SOLVE*",
+          "model": "not stated on the board (paper: GPT-6 Astra xhigh)",
+          "kind": "frontier: direct",
+          "value": "74.96125% SR · Score 79.4975",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred: 'Task-specific solution guides in the prompt' beyond the official Detail Description",
+          "measured_by": "RoboDojo leaderboard (contributed by NVIDIA)",
+          "source": "solve"
+        },
+        {
+          "system": "Agent-as-Policy*",
+          "model": "not stated on the board",
+          "kind": "frontier: agentic",
+          "value": "54.88% SR · Score 62.36",
+          "setting": "official leaderboard agent track, Avg.; starred by RoboDojo for task-specific information beyond the official Detail Description",
+          "measured_by": "RoboDojo leaderboard (contributed by Realworld Labs)",
+          "source": "agent-as-policy"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -644,6 +788,60 @@
           "setting": "same 60 tasks, ever-success, ~34-rollout cap",
           "measured_by": "Huang et al. (CaAP)",
           "source": "caap"
+        },
+        {
+          "system": "CARE-VLA",
+          "model": "GPT-5.5 (Codex CLI, medium) + frozen π_RLinf",
+          "kind": "frontier over System 1",
+          "value": "80.3%",
+          "setting": "all 8 suites × 10 tasks × 10 seeds (800 episodes); read-only step-level bank from 80 reference episodes on non-evaluation seeds",
+          "measured_by": "Wang et al. (CARE-VLA)",
+          "source": "care-vla"
+        },
+        {
+          "system": "Harness VLA (Codex)",
+          "model": "Codex planner (GPT-5.5, medium per CARE-VLA) + frozen π_RLinf",
+          "kind": "frontier over System 1",
+          "value": "72.1%",
+          "setting": "all 8 suites, 10 tasks × 10 seeds; published number cited by CARE-VLA",
+          "measured_by": "Zhang et al. (Harness VLA), cited by CARE-VLA",
+          "source": "care-vla"
+        },
+        {
+          "system": "Harness VLA (Claude Code)",
+          "model": "Claude Code planner (model not stated) + frozen π_RLinf",
+          "kind": "frontier over System 1",
+          "value": "82.4%",
+          "setting": "all 8 suites, 10 tasks × 10 seeds; published number cited by CARE-VLA",
+          "measured_by": "Zhang et al. (Harness VLA), cited by CARE-VLA",
+          "source": "care-vla"
+        },
+        {
+          "system": "π_RLinf (standalone)",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "50.0%",
+          "setting": "all 8 suites; published number cited by CARE-VLA",
+          "measured_by": "Zhang et al. (Harness VLA), cited by CARE-VLA",
+          "source": "care-vla"
+        },
+        {
+          "system": "InSync",
+          "model": "Qwen3.5-4B (RL-trained on RoboLab) + frozen LIBERO π0.5",
+          "kind": "frontier over System 1",
+          "value": "27.9%",
+          "setting": "Task + Position perturbations, 80 tasks × 10 initial states, zero-shot transfer from RoboLab; π0.5 alone 25.4%",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
+        },
+        {
+          "system": "π0.5",
+          "model": "VLA (LIBERO fine-tuned)",
+          "kind": "learned System 1",
+          "value": "25.4%",
+          "setting": "Task + Position perturbations, 80 tasks × 10 initial states",
+          "measured_by": "Yu et al. (InSync)",
+          "source": "insync"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
@@ -1252,6 +1450,51 @@
           "setting": "4 bimanual ARX X5 tasks × 15 layouts, 1 trial each; base policy 4 / 60; same GPT-6 Astra queried online every chunk 0 / 60",
           "measured_by": "Han et al. (COMPASS)",
           "source": "compass"
+        },
+        {
+          "system": "Fast-RUA",
+          "model": "Qwen3.8-27B (post-trained)",
+          "kind": "open model: post-trained agentic",
+          "value": "35 / 50",
+          "setting": "Franka Research 3, 5 unseen tasks × 10 trials, zero-shot sim-to-real; untuned Qwen3.8-27B with same harness 9 / 50; no VLA baseline",
+          "measured_by": "RobotEra (Fast-RUA)",
+          "source": "fast-rua"
+        },
+        {
+          "system": "SnowBall",
+          "model": "GPT-6 Astra (high)",
+          "kind": "frontier: self-improving",
+          "value": "30 / 40",
+          "setting": "Franka Research 3, 4 tasks × 10 trials, library starts empty per task; Native Codex with same model 17 / 40; DROID π0.5 21 / 80 and π0 18 / 80 (20 trials per task)",
+          "measured_by": "Lou et al. (SnowBall)",
+          "source": "snowball"
+        },
+        {
+          "system": "CARE-VLA",
+          "model": "GPT-5.5 (Codex CLI, xhigh) + fine-tuned π0.5",
+          "kind": "frontier over System 1",
+          "value": "51 / 60",
+          "setting": "Franka Research 3, 3 pick-and-place tasks × 20 trials; Harness VLA (Codex) 44 / 60; fine-tuned π0.5 alone 32 / 60",
+          "measured_by": "Wang et al. (CARE-VLA)",
+          "source": "care-vla"
+        },
+        {
+          "system": "PAT",
+          "model": "Qwen3.8-27B (distilled from GPT-5.5) + self-bootstrapped π0.5",
+          "kind": "frontier over System 1",
+          "value": "55.0%",
+          "setting": "right arm of dual-arm UR3, 3 cube pick-and-place tasks × 20 episodes, operator-judged, blind random order; PAT with frozen π0.5 33.3%",
+          "measured_by": "Lin et al. (PAT)",
+          "source": "pat-local-agent"
+        },
+        {
+          "system": "Agentic TTPO",
+          "model": "GPT-6.2 Astra (training-time search only) → π0.5",
+          "kind": "frontier: self-improving",
+          "value": "20 / 30",
+          "setting": "NexArm, 6 tasks, 30 matched initial arrangements, operator-judged, no agent at deployment; continued SFT 4 / 30",
+          "measured_by": "Yuan et al. (Agentic Hill Climbing)",
+          "source": "agentic-hill-climbing"
         }
       ],
       "note": null

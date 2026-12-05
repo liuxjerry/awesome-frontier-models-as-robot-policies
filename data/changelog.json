@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-05",
+    "added": [
+      "fast-rua",
+      "manipisa",
+      "snowball",
+      "care-vla",
+      "insync",
+      "adlib",
+      "pat-local-agent",
+      "agentic-hill-climbing",
+      "agentic-data-curation",
+      "visual-attacks-robot-agents",
+      "world-as-interface",
+      "hhh-robots"
+    ],
+    "updated": [
+      "robodojo"
+    ],
+    "screened": 45,
+    "note": "Anthropic's HHH Robots finds Claude models acting as the policy of a simulated mobile manipulator fail safety scenarios they pass as text (Opus 5.5 lets a pan catch fire in 78 of 100 runs), so text-only evaluations overestimate physical-AI safety."
+  },
+  {
     "date": "2026-12-04",
     "added": [
       "anchor",

@@ -1,6 +1,6 @@
 # Awesome Frontier Models (LLMs / VLMs) as Robot Policies [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![entries](https://img.shields.io/badge/entries-200-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--02-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
+![entries](https://img.shields.io/badge/entries-212-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--03-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
 
 > **Can a general-purpose frontier model (GPT, Claude, Gemini, Qwen…) *be* the robot policy, and if so, what is left for the learned System 1?**
 >
@@ -28,13 +28,13 @@
 <a id="latest-updates"></a>
 ## 📰 Latest updates
 
+- **2026-12-05** · ➕ [Fast-RUA](#fast-rua), [ManipISA](#manipisa), [SnowBall](#snowball), [CARE-VLA](#care-vla), [InSync](#insync), [ADLIB](#adlib), [PAT](#pat-local-agent), [Agentic Hill Climbing (Agentic TTPO)](#agentic-hill-climbing), [Agentic Data Curation](#agentic-data-curation), [Visual Attacks on Robot Agents](#visual-attacks-robot-agents), [3DWorld-Nav (World as Interface)](#world-as-interface), [HHH Robots](#hhh-robots) · ✏️ [RoboDojo](#robodojo) · Anthropic's HHH Robots finds Claude models acting as the policy of a simulated mobile manipulator fail safety scenarios they pass as text (Opus 5.5 lets a pan catch fire in 78 of 100 runs), so text-only evaluations overestimate physical-AI safety. · <sub>45 candidates screened</sub>
 - **2026-12-04** · ➕ [ANCHOR](#anchor), [Grounded RSI](#grounded-rsi), [StageCraft](#stagecraft), [GigaEvo-Robotics](#gigaevo-robotics), [EVA (virtual-to-real agents survey)](#eva-self-improving-embodied-agents), [EmbodiedBrain](#embodiedbrain), [OpenCaP audit (What Does the Success Rate Hide?)](#opencap-audit), [APRO](#apro), [Robots' Last Exam (RLE)](#robots-last-exam), [EmbodiVerse](#embodiverse) · ✏️ [RoboDojo-RC Tier 1](#robodojo-rc-tier1) · EmbodiVerse puts frontier coding agents on 143 unfamiliar embodiments through raw control channels: GPT-6.2 Astra leads at 47.0% on EmbodiVerse-100, while Robots' Last Exam finds no model completes a workflow once arm kinematics are enforced. · <sub>30 candidates screened</sub>
 - **2026-12-03** · ➕ [RoboColosseum](#robocolosseum), [Robo-bench (Vals AI)](#vals-robo-bench), [Harness²](#harness-squared), [KARD (KnowinAgent-for-RoboDojo)](#kard), [WASD](#wasd), [TouchMem](#touchmem), [RoboEscape](#roboescape), [WB-RSI](#wb-rsi), [SCAR](#scar), [Agentic robot frameworks compared](#agentic-ai-long-horizon-review) · RoboColosseum's live real-world board, judged blind, now has a frontier model on top of all three rated embodiments; on SO-ARM101 GPT-6.2 Astra leads clear of the error bars, with the best VLA (π0.5) fifth. · <sub>36 candidates screened</sub>
 - **2026-12-02** · ➕ [RoboVerify](#roboverify), [RoboMATCH (MATCH)](#robomatch), [Pixel Code Policy](#pixel-code-policy), [RA-RT](#ra-rt), [CaAP](#caap), [LabApprentice](#labapprentice), [CaTS](#cats), [Dex-S0](#dex-s0), [STRING](#string), [RoboAgentLab](#roboagentlab), [LBJ-Bench](#lbj-bench), [HardwareRSI](#hardware-rsi) · ✏️ [ATLAS](#atlas), [AA-Robotics-Sim](#aa-robotics-sim) · 🏁 [Dex-S0](#dex-s0) (added) · Dex-S0 shows GPT-6 Astra and Claude Opus 5.5 need a learned hand controller for dexterous work: precision and tool-use success rose from 3% to 63% when they steered it instead of acting directly. · <sub>48 candidates screened</sub>
 - **2026-12-01** · ➕ [LEAF](#leaf), [RoboMite](#robomite), [How Much Has Embodied AI Progressed?](#embodied-ai-progress-elo), [Predictive Code Worlds (PCW)](#predictive-code-worlds), [RALLY](#rally), [LEAP (Lean-as-Policy)](#leap-lean-as-policy), [COMPASS](#compass), [STAGE](#stage-vla-cap), [SayDo](#saydo), [HexaShell](#hexashell) · ✏️ [Weight-Space Programming for RFMs](#wsp-robot-repair) · 🏁 [COMPASS](#compass) (added) · COMPASS has GPT-6 Astra compile its decisions once into a task field that steers a frozen visuomotor policy, lifting real bimanual success from 6.7% to 76.7%, while the same model queried in the loop failed all 60 trials. · <sub>25 candidates screened</sub>
 - **2026-11-30** · ➕ [A²-VLA](#a2-vla), [When the World Is the Test Suite](#world-is-the-test-suite), [robo-agent-bench](#robo-agent-bench) · A²-VLA has a GPT-6 Astra agent discover tool affordances in simulation to condition π0.5, reaching 35.3% real-robot success on unseen tools vs 25.0% for the agent alone and 4.7% for π0.5. · <sub>7 candidates screened</sub>
 - **2026-11-29** · ➕ [GR00T 2 (Agentic)](#gr00t-2-agentic), [Project Fetch: Phase two](#project-fetch-2) · NVIDIA's GR00T 2 whitepaper puts a frontier agent over its world action model as System 2: on real cluttered YAM assembly the agent lifts SFT + DAgger from 84/71/78 to 98/97/97 successes out of 100. · <sub>6 candidates screened</sub>
-- **2026-11-28** · ➕ [SuperNav-1.5](#supernav-1-5) · SuperNav-1.5: a GPT-5.6-terra agent that builds its own spatial memory over a geometric executor reaches 52.00 SR on Habitat-GS multi-object navigation, vs 34.00 for SuperNav and at most 4.00 for learned navigators. · <sub>8 candidates screened</sub>
 - <sub>Older: [data/changelog.json](data/changelog.json)</sub>
 
 ## Contents
@@ -44,13 +44,13 @@
 - [📊 Leaderboards: who measured what](#leaderboards)
 - [🗂️ At a glance: what sits below the frontier model?](#at-a-glance)
 - [🎯 Frontier Model as Direct Policy](#direct) (12)
-- [🧑‍💻 Agentic & Code-Writing Policies](#agentic) (34)
-- [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (26)
-- [📈 Getting Better Without Weight Updates](#self-improving) (33)
-- [⚡ Making It Fast & Cheap](#fast) (10)
+- [🧑‍💻 Agentic & Code-Writing Policies](#agentic) (36)
+- [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (29)
+- [📈 Getting Better Without Weight Updates](#self-improving) (36)
+- [⚡ Making It Fast & Cheap](#fast) (12)
 - [🧠 The Incumbent: Dual-System VLAs](#dual-system) (18)
 - [📊 Benchmarks & Evaluation Reports](#benchmarks) (40)
-- [🔍 Analyses, Critiques & Reproducibility](#critiques) (9)
+- [🔍 Analyses, Critiques & Reproducibility](#critiques) (11)
 - [🗺️ Surveys, Essays & Perspectives](#perspectives) (13)
 - [🏛️ Foundations (pre-2025)](#foundations) (5)
 - [Legend](#legend) · [Maintenance](#how-this-list-is-maintained) · [Related lists](#related-lists) · [Contributing](#contributing) · [Citation](#citation)
@@ -102,11 +102,19 @@
 | Astra — Direct (EEF) | GPT-6 Astra | frontier: direct | **66.3%** | 5 seeds/task | NVIDIA (Astranomy) | [Astranomy](#astranomy) |
 | SenseNova-RoboRSI | GPT-6-Astra (per Embo-Harness) | frontier: self-improving | **57.1%** | 685 / 1200, 10 eps/task; leaderboard Score 69.9 | RoboLab leaderboard | [Embo-Harness](#embo-harness) |
 | Lakeside | LWM | learned System 1 | **51.0%** | 1531 / 3000, 25 eps/task; leaderboard Score 65.3; best learned policy on the board | RoboLab leaderboard | [RoboLab](#robolab) |
+| Fast-RUA (SFT + LIBERO RL) | Qwen3.8-27B (post-trained on GPT-6 Astra traces) | open model: post-trained agentic | **50.8%** | held-out zero-shot, 120 tasks × 2 seeds, default layouts; SFT only 42.1%; base model + harness 20.0% (5.4% without harness, per PEAR) | RobotEra (Fast-RUA) | [Fast-RUA](#fast-rua) |
 | π0.5 | VLA | learned System 1 | **49.2%** | leaderboard number cited by AMP1 | RoboLab leaderboard (via AMP1) | [AMP1](#amp1) |
 | FLUX 3 Action | WAM | learned System 1 | **42.9%** | leaderboard number cited by AMP1 | RoboLab leaderboard (via AMP1) | [AMP1](#amp1) |
+| InSync | Qwen3.5-4B (RL-trained) + frozen Cosmos3-Nano-Policy | frontier over System 1 | **40.8%** | vague instructions, 120 tasks × 3 trials; native Cosmos3 reasoner 28.6%; π0.5-trained planner transferred zero-shot 35.8% | Yu et al. (InSync) | [InSync](#insync) |
 | Cosmos3-Nano-Policy | WAM (DROID-finetuned) | learned System 1 | **36.8%** | 5 seeds/task | NVIDIA (Astranomy) | [Astranomy](#astranomy) |
+| PAT | Qwen3.8-27B (distilled from GPT-5.5) + self-bootstrapped π0.5 | frontier over System 1 | **33.3%** | default instructions, 120 tasks × 3 episodes; frozen π0.5 under same orchestrator 26.4%; 10 eps/task 32.9% vs 26.3% | Lin et al. (PAT) | [PAT](#pat-local-agent) |
+| InSync | Qwen3.5-4B (RL-trained) + frozen π0.5 | frontier over System 1 | **30.3%** | vague instructions, 120 tasks × 3 trials; planner trained on 23 tasks; zero-shot Qwen3.5-4B 13.9%; GRPO 25.6% | Yu et al. (InSync) | [InSync](#insync) |
+| VoLo | Claude Opus 4.6 + π0.5 | frontier over System 1 | **29.5%** | vague instructions; official number or reimplementation as reported in InSync Table 2 | as reported by Yu et al. (InSync) | [InSync](#insync) |
 | π0.5 | VLA | learned System 1 | **28.0%** | 5 seeds/task | NVIDIA (Astranomy) | [Astranomy](#astranomy) |
 | π0.5 | VLA | learned System 1 | **28.0%** | 336 / 1200, 10 eps/task; leaderboard Score 43.4 | RoboLab leaderboard | [RoboLab](#robolab) |
+| π0.5 | VLA | learned System 1 | **23.9%** | default instructions, 120 tasks × 3 episodes | Lin et al. (PAT) | [PAT](#pat-local-agent) |
+| Cosmos3-Nano-Policy | WAM | learned System 1 | **20.6%** | vague instructions, 120 tasks × 3 trials | Yu et al. (InSync) | [InSync](#insync) |
+| π0.5 | VLA | learned System 1 | **17.8%** | vague instructions, 120 tasks × 3 trials | Yu et al. (InSync) | [InSync](#insync) |
 
 > π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it.
 
@@ -119,6 +127,7 @@
 | KARD (RSI) | GPT-6 Astra (xhigh) | frontier: self-improving | **82.8% SR · Score 87.60** | authors' local evaluation, 54 task variants × 5 layouts (270 episodes), five-dimension mean incl. Open; predates the 14 Nov agent-track rules; median two practice episodes | KnowinAgent team (KARD) | [KARD (KnowinAgent-for-RoboDojo)](#kard) |
 | Mibot-RUA* | GPT-6 Astra (per adapter PR) | frontier: self-improving | **79.33% SR · Score 83.94** | official leaderboard agent track, Avg. (w/o Open); starred: task-specific briefs, skills, experience and scene priors beyond the official Detail Description | RoboDojo leaderboard (contributed by Xiaomi Robotics) | [Mibot-RUA](#mibot-rua) |
 | GR00T 2 SFT + RL + Agent | unnamed frontier coding agent (System 2) + GR00T 2 WAM | frontier over System 1 | **75.8% SR** | layout bank 0 only, 50 held-out seeds per task; per-task default executor (ASPIRE program or GR00T 2) chosen on development seeds; SFT + Agent 72.3% | NVIDIA (GR00T 2) | [GR00T 2 (Agentic)](#gr00t-2-agentic) |
+| SOLVE* | not stated on the board (paper: GPT-6 Astra xhigh) | frontier: direct | **74.96125% SR · Score 79.4975** | official leaderboard agent track, Avg. (w/o Open); starred: 'Task-specific solution guides in the prompt' beyond the official Detail Description | RoboDojo leaderboard (contributed by NVIDIA) | [SOLVE](#solve) |
 | SOLVE + experience | GPT-6 Astra (xhigh) | frontier: direct | **74.5% SR · Score 78.9** | official evaluation, seed 3, 2,100 episodes (50 per task); per-task rules distilled from rollouts; GPT-6.1 Sol 68.0% (2 seeds × 5 eps/task) | Li et al. (SOLVE) | [SOLVE](#solve) |
 | LEAP-Harness | Claude Opus 5.5 | frontier: agentic | **73.8% SR** | 42 tasks, one seed, 10 episodes per task (420); leaderboard baselines not rerun | Fan et al. (LEAP) | [LEAP (Lean-as-Policy)](#leap-lean-as-policy) |
 | Boundary-Aware Policy Learning | Claude Opus 5.5 (high) + boundary-trained π0.5 | frontier over System 1 | **69.2%** | 26 Generalization/Memory/Open-vocabulary tasks only, 10 episodes per task; Harness VLA (VPP2) 40.8% under the same subset | Fang et al. (Boundary-Aware) | [Boundary-Aware Policy Learning](#boundary-aware-policy) |
@@ -128,7 +137,12 @@
 | PhysEvo | Astra (frozen) | frontier: self-improving | **62.00% SR · Score 68.14** | held-out layouts; retained task-specific deployment versions; five-dimension weighting | Tian et al. | [PhysEvo](#physevo) |
 | Next-Manip | GPT-6 Astra (medium) + Simate VLA, GPT-6 Luna allocator | frontier over System 1 | **59.58% SR · Score 67.88** | 12 representative tasks only (3 per Generalization/Precision/Long-Horizon/Memory), 20 trials per task; published standalone Astra 14.83% and Simate 38.56% on the same 12 tasks | Liu et al. (Next-Manip) | [Next-Manip](#next-manip) |
 | ReWeave | GPT-6.1 Sol (xhigh) controller + frozen π0.5 | frontier: self-improving | **58.25% SR · Score 63.43** | 42 tasks, held-out seeds 1–10, native step limits; harness optimized on seed 0 (≤10 rounds per task); seed harness H0 25.50% | Xu et al. (ReWeave) | [ReWeave](#reweave) |
+| ManipISA | GPT-6 Astra (high) | frontier: agentic | **57.14% SR · Score 61.31** | full 42 tasks × 3 seeds; same no-privileged-input profile; weighted average; CPS $17.8981 | Ye et al. (ManipISA) | [ManipISA](#manipisa) |
+| SnowBall | GPT-6 Astra (execution) + GPT-6.1 Sol (memory agent) | frontier: self-improving | **56.50% SR · Score 62.91** | full 42 tasks × 50 rounds (2,100 episodes), five-dimension equal-weight macro average; pooled 55.57%; calibrated RGB-D; library empty at each round start and shared across the 42 tasks; evaluator verdict withheld | Lou et al. (SnowBall) | [SnowBall](#snowball) |
+| Agent-as-Policy* | not stated on the board | frontier: agentic | **54.88% SR · Score 62.36** | official leaderboard agent track, Avg.; starred by RoboDojo for task-specific information beyond the official Detail Description | RoboDojo leaderboard (contributed by Realworld Labs) | [AGP](#agent-as-policy) |
 | UniCraft (frozen skills) | GPT-6 Astra (high effort, Codex harness) | frontier: self-improving code | **54.8% SR (115/210)** | zero-shot transfer of skills learned on other benchmarks; seed and layout 0, 42 tasks × 5 rollouts | Wang et al. (UniCraft) | [UniCraft](#unicraft) |
+| ManipISA | Claude Fable 5.2 (high) | frontier: agentic | **54.76% SR · Score 61.67** | full 42 tasks × 3 seeds; CPS $11.0996 | Ye et al. (ManipISA) | [ManipISA](#manipisa) |
+| Direct (EEF) | Claude Fable 5.2 (high) | frontier: direct | **53.33% SR · Score 55.67** | authors' local run, all scored episodes (seeds per task not stated); Long-Horizon 0.00%; CPS $5.0978 | Ye et al. (ManipISA) | [ManipISA](#manipisa) |
 | AoG | GPT-6 Astra (xhigh) + frozen VPP2 WAM | frontier over System 1 | **50.57% SR · Score 57.26** | 42 tasks × 50 eps; harness frozen after 5 self-improvement rounds; world keeps running while the agent reasons | Cui et al. (AoG) | [Agent on Guard (AoG)](#agent-on-guard) |
 | InteractVLA | VL agent + steerable VLA | frontier over System 1 | **48.62%** | with recursive self-improvement | Zhao et al. | [InteractVLA](#interactvla) |
 | SEEK (10 attempts) | GPT-6 Astra (xhigh) | frontier: self-improving | **48.0% SR · Score 54.4** | 42 tasks, 50 evaluation episodes per task after 10 evolution attempts; no carryover 19.7% SR · 27.0 | Guan et al. (SEEK) | [SEEK](#seek) |
@@ -136,10 +150,12 @@
 | Claude Opus 5.5 | Claude Opus 5.5 (Max effort) | frontier: model launch | **39.4% avg SR** | Anthropic's internal run, same harness for all models (undisclosed); highest available effort | Anthropic | [Claude Fable 5.2 (RoboDojo Sim)](#claude-fable-5-2) |
 | SCAR (failure restart) | strategy agent (model not named in sim) | frontier: agentic | **36.12% macro SR** | 54 task configurations, seeds 0–2; before failure restart 34.37% | Rao et al. (SCAR) | [SCAR](#scar) |
 | Gemini 4 Argon | Gemini 4 Argon (High effort) | frontier: model launch | **34.2% avg SR** | Anthropic's internal run, same harness for all models (undisclosed); highest available effort | Anthropic | [Claude Fable 5.2 (RoboDojo Sim)](#claude-fable-5-2) |
+| ManipISA | DeepSeek Flash (high) | open model: agentic | **32.65% SR · Score 39.18** | full 42 tasks × 10 seeds (438 attempts incl. 18 reruns); RGB + calibration + robot state, no depth, hidden poses or verifier feedback; weighted average; CPS $0.4592; RoboProbe direct DeepSeek Flash 1.92% | Ye et al. (ManipISA) | [ManipISA](#manipisa) |
 | VPP2 (standalone) | world action model | learned System 1 | **32.26% SR · Score 39.26** | same protocol, AoG's baseline table | Cui et al. (AoG) | [Agent on Guard (AoG)](#agent-on-guard) |
 | GPT-6 Astra | GPT-6 Astra (Max effort) | frontier: model launch | **29.8% avg SR** | Anthropic's internal run, same harness for all models (undisclosed); highest available effort | Anthropic | [Claude Fable 5.2 (RoboDojo Sim)](#claude-fable-5-2) |
 | X-Harness (Offline) | Claude Opus 5.5 over π0.5 | frontier over System 1 | **28.1%** | 42 tasks, 2D detections only, 8 evolution rounds, 0 test-time VLM calls; π0.5 official 6.9 / rerun 9.6 | Lai et al. (X-Harness) | [X-Harness](#x-harness) |
 | AMP1 (zero-shot) | frontier agent | frontier: agentic | **26.4% SR** | zero-shot | Apple (AMP1) | [AMP1](#amp1) |
+| ManipISA | Qwen3.8-Flash-Next (xhigh, open) | open model: agentic | **24.60% SR · Score 29.80** | full 42 tasks × 3 seeds; CPS $0.6509; uni-robot-agent with same model 25.00% (published) | Ye et al. (ManipISA) | [ManipISA](#manipisa) |
 | LLM as policy | GPT-6 Astra | frontier: direct | **22.48% SR · Score 28.97** | official 50 eps/task | Zhang et al. | [LLM as Policy on RoboDojo](#robodojo-astra) |
 | LLM as policy | DeepSeek-Flash | frontier: direct | **1.92% SR** | 10 eps/task | Zhang et al. | [LLM as Policy on RoboDojo](#robodojo-astra) |
 | LLM as policy | GPT-5.5 | frontier: direct | **0.88% SR** | official 50 eps/task | Zhang et al. | [LLM as Policy on RoboDojo](#robodojo-astra) |
@@ -176,6 +192,12 @@
 | STAGE | GPT-6 Astra (low) + frozen RLinf π0.5 + CaP | frontier over System 1 | **80.00%** | Long Task + Long Swap only, 10 tasks × 5 seeds each; reproduced RPent-Hybrid with the same VLM and VLA 54.00% | Sun et al. (STAGE) | [STAGE](#stage-vla-cap) |
 | CaAP | DeepSeek-V4.1-Flash-1017 | frontier: self-improving code | **73.1%** | 60 tasks × 50 seeds, ever-success; frozen program after 15 online adaptation trials (~34 rollouts/task); zero-shot 53.9% ever / 49.6% final | Huang et al. (CaAP) | [CaAP](#caap) |
 | ASPIRE (reproduction) | DeepSeek-V4.1-Flash-1017 | frontier: self-improving code | **45.2%** | same 60 tasks, ever-success, ~34-rollout cap | Huang et al. (CaAP) | [CaAP](#caap) |
+| CARE-VLA | GPT-5.5 (Codex CLI, medium) + frozen π_RLinf | frontier over System 1 | **80.3%** | all 8 suites × 10 tasks × 10 seeds (800 episodes); read-only step-level bank from 80 reference episodes on non-evaluation seeds | Wang et al. (CARE-VLA) | [CARE-VLA](#care-vla) |
+| Harness VLA (Codex) | Codex planner (GPT-5.5, medium per CARE-VLA) + frozen π_RLinf | frontier over System 1 | **72.1%** | all 8 suites, 10 tasks × 10 seeds; published number cited by CARE-VLA | Zhang et al. (Harness VLA), cited by CARE-VLA | [CARE-VLA](#care-vla) |
+| Harness VLA (Claude Code) | Claude Code planner (model not stated) + frozen π_RLinf | frontier over System 1 | **82.4%** | all 8 suites, 10 tasks × 10 seeds; published number cited by CARE-VLA | Zhang et al. (Harness VLA), cited by CARE-VLA | [CARE-VLA](#care-vla) |
+| π_RLinf (standalone) | VLA | learned System 1 | **50.0%** | all 8 suites; published number cited by CARE-VLA | Zhang et al. (Harness VLA), cited by CARE-VLA | [CARE-VLA](#care-vla) |
+| InSync | Qwen3.5-4B (RL-trained on RoboLab) + frozen LIBERO π0.5 | frontier over System 1 | **27.9%** | Task + Position perturbations, 80 tasks × 10 initial states, zero-shot transfer from RoboLab; π0.5 alone 25.4% | Yu et al. (InSync) | [InSync](#insync) |
+| π0.5 | VLA (LIBERO fine-tuned) | learned System 1 | **25.4%** | Task + Position perturbations, 80 tasks × 10 initial states | Yu et al. (InSync) | [InSync](#insync) |
 
 > Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard.
 
@@ -268,6 +290,11 @@
 | RESET (frozen code) | Claude Opus 5.5 (Claude Code) at practice time only | frontier: self-improving | **223 / 280** | 4 robots, 10 trials per task; fixed-base 210 / 240; Unitree G1 13 / 40; no runtime LLM calls | Sun et al. (RESET) | [RESET](#reset-one-demo) |
 | MFM-VLA | GPT-6 Astra + fine-tuned π0.5 | frontier over System 1 | **31.7% multi-stage · 54.4% atomic** | 11 glassware tasks, 20 trials per setting; base π0.5 0.8% / 15.3% | Zheng et al. (MFM-VLA) | [MFM-VLA](#mfm-vla) |
 | COMPASS | GPT-6 Astra (compiled once) + frozen XR1 / π0.5 | frontier over System 1 | **46 / 60** | 4 bimanual ARX X5 tasks × 15 layouts, 1 trial each; base policy 4 / 60; same GPT-6 Astra queried online every chunk 0 / 60 | Han et al. (COMPASS) | [COMPASS](#compass) |
+| Fast-RUA | Qwen3.8-27B (post-trained) | open model: post-trained agentic | **35 / 50** | Franka Research 3, 5 unseen tasks × 10 trials, zero-shot sim-to-real; untuned Qwen3.8-27B with same harness 9 / 50; no VLA baseline | RobotEra (Fast-RUA) | [Fast-RUA](#fast-rua) |
+| SnowBall | GPT-6 Astra (high) | frontier: self-improving | **30 / 40** | Franka Research 3, 4 tasks × 10 trials, library starts empty per task; Native Codex with same model 17 / 40; DROID π0.5 21 / 80 and π0 18 / 80 (20 trials per task) | Lou et al. (SnowBall) | [SnowBall](#snowball) |
+| CARE-VLA | GPT-5.5 (Codex CLI, xhigh) + fine-tuned π0.5 | frontier over System 1 | **51 / 60** | Franka Research 3, 3 pick-and-place tasks × 20 trials; Harness VLA (Codex) 44 / 60; fine-tuned π0.5 alone 32 / 60 | Wang et al. (CARE-VLA) | [CARE-VLA](#care-vla) |
+| PAT | Qwen3.8-27B (distilled from GPT-5.5) + self-bootstrapped π0.5 | frontier over System 1 | **55.0%** | right arm of dual-arm UR3, 3 cube pick-and-place tasks × 20 episodes, operator-judged, blind random order; PAT with frozen π0.5 33.3% | Lin et al. (PAT) | [PAT](#pat-local-agent) |
+| Agentic TTPO | GPT-6.2 Astra (training-time search only) → π0.5 | frontier: self-improving | **20 / 30** | NexArm, 6 tasks, 30 matched initial arrangements, operator-judged, no agent at deployment; continued SFT 4 / 30 | Yuan et al. (Agentic Hill Climbing) | [Agentic Hill Climbing (Agentic TTPO)](#agentic-hill-climbing) |
 
 ### ⏱️ The speed gap (the open problem)
 
@@ -295,6 +322,15 @@
 
 | Work | Date | Frontier model | Role | Below it | Eval | Judged by |
 |---|---|---|---|---|---|---|
+| [Fast-RUA](#fast-rua) | 2026-12-03 | GPT-6 Astra (teacher), Qwen3.8-27B (SFT + RL), Qwen3.5-4B / Qwen3.5-9B (SFT, scale study) | agentic / code | analytic (IK / waypoints / scripted) | sim+real | simulator terminal verdicts (LIBERO, RoboLab-120, RoboDojo); real-world success judging not described |
+| [ManipISA](#manipisa) | 2026-12-03 | DeepSeek Flash (high), Qwen3.8-Flash-Next (xhigh), GPT-6 Astra (high), Claude Fable 5.2 (high) | agentic / code | analytic (IK / waypoints / scripted) | sim | benchmark evaluators (RoboDojo, RoboTwin 2.0, RoboCasa365); no task-verifier feedback to the agent |
+| [SnowBall](#snowball) | 2026-12-03 | GPT-6 Astra (execution VLM, high reasoning on Franka), GPT-6.1 Sol (memory agent, simulation profile) | self-improving | analytic (IK / waypoints / scripted) | sim+real | RoboDojo native evaluator (first terminal verdict; withheld from both models and the library); real-world task success criteria on Franka (judge not stated) |
+| [CARE-VLA](#care-vla) | 2026-12-03 | GPT-5.5 via Codex CLI (medium on LIBERO-Pro, xhigh on RoboTwin C2R and real robot) | orchestrator | frozen learned policy | sim+real | benchmark checkers; real-robot judging not described |
+| [ADLIB](#adlib) | 2026-12-03 | Claude Opus 5.5 (language agent, Claude Code, high effort), GPT-6 Luna (decision model, via OpenAI Decisions API) | agentic / code | analytic (IK / waypoints / scripted) | sim+real | environment-side physical success conditions in MuJoCo (real time, no pause); real robot: one recorded episode per scene, no success rate |
+| [PAT](#pat-local-agent) | 2026-12-03 | GPT-5.5 (teacher orchestrator), Qwen3.8-27B (distilled local orchestrator; also zero-shot success judge) | orchestrator | trained by the agent | sim+real | benchmark success checks (Isaac Sim, MuJoCo, SAPIEN); episode selection by simulator or zero-shot Qwen3.8-27B; real robot: human operator, systems run in random order with operator blind to which |
+| [Agentic Hill Climbing (Agentic TTPO)](#agentic-hill-climbing) | 2026-12-03 | GPT-6.1 Sol (main simulation results), GPT-6.2 Astra (real robot), Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra | self-improving | trained by the agent | sim+real | native benchmark success criteria for reported results (rubric agreed with them on all 7,000 validation rollouts); real robot: human operator |
+| [Agentic Data Curation](#agentic-data-curation) | 2026-12-03 | Claude Opus 5.5 | self-improving | trained by the agent | sim+real | simulator success on held-out scenes (200 per single task, 50 per task in multi-task suites); agent sees only the success rate of at most 3 (5 for multi-task) held-out submissions; real robot: 20 trials per task (judge not stated) |
+| [3DWorld-Nav (World as Interface)](#world-as-interface) | 2026-12-03 | GPT-6.1-Sol (low reasoning, Codex), GPT-6.1-Terra (Codex), Kimi 3.1 Pro (Kimi Code), Qwen3.8-27B | agentic / code | analytic (IK / waypoints / scripted) | sim | standard benchmark metrics in Habitat (SR/SPL/NE/nDTW, GOAT subtask/episode success, HM-EQA exact answer accuracy) under a 500-second wall-clock limit per task that counts model latency |
 | [ANCHOR](#anchor) | 2026-12-02 | Qwen3.8-27B (R2R-CE), Claude Opus 5.5 (OmniGibson), Gemma 4-26B-A4B (backbone sensitivity) | agentic / code | analytic (IK / waypoints / scripted) | sim | R2R-CE standard metrics in Habitat-sim (success = stop within 3.0 m); official BEHAVIOR partial-completion q-score (fraction of BDDL goal predicates satisfied) in OmniGibson |
 | [StageCraft](#stagecraft) | 2026-12-02 | GPT-6 Astra (high reasoning effort) | agentic / code | analytic (IK / waypoints / scripted) | sim | native RoboDojo evaluator (success and 0-100 terminal score); the per-segment pre-execution review is an agent self-review |
 | [KARD (KnowinAgent-for-RoboDojo)](#kard) | 2026-12-01 | GPT-6 Astra (xhigh), Qwen3.8-Flash-Next (open-weight comparison) | self-improving | analytic (IK / waypoints / scripted) | sim+real | authors' local evaluation with RoboDojo progress scores (not an official leaderboard submission) |
@@ -302,6 +338,7 @@
 | [TouchMem](#touchmem) | 2026-12-01 | GPT-6 Astra (xhigh), Claude Code (skill extraction) | agentic / code | analytic (IK / waypoints / scripted) | sim+real | ground-truth task evaluators hidden from the agent (sim); real judge not stated |
 | [SCAR](#scar) | 2026-12-01 | GPT-6 Astra (real robot) | agentic / code | analytic (IK / waypoints / scripted) | sim+real | native RoboDojo task checker (sim); real judge not stated |
 | [GigaEvo-Robotics](#gigaevo-robotics) | 2026-12-01 | GPT-6 Astra (high; recorded BEHAVIOR radio run), Claude Opus 5.5 (medium; radio reference profile), coding-agent model for other campaigns not stated | self-improving | analytic (IK / waypoints / scripted) | sim+real | benchmark evaluators using privileged simulator state (sim); physical outcomes counted by the authors, with operator-supervised attempts for RoboChemist |
+| [InSync](#insync) | 2026-12-01 | Qwen3.5-4B (RL-trained planner), Gemma-4-E4B-it (RL-trained planner, EB-ALFRED), GPT-6-Astra (reference, EB-ALFRED), GPT-5.6 (reference, EB-ALFRED) | orchestrator | frozen learned policy | sim | benchmark success checkers (RoboLab, LIBERO-PRO, EmbodiedBench); rule-based world-state verifier only shapes training reward |
 | [HexaShell](#hexashell) | 2026-11-30 | GPT-6.2 Astra, GPT-6 Astra, Claude Opus 5.5 (real robots) | agentic / code | analytic (IK / waypoints / scripted) | sim+real | RoboDojo simulator checker (official leaderboard); the README's other results are the developers' own runs |
 | [RoboVerify](#roboverify) | 2026-11-30 | DeepSeek-V4.1-Flash (snapshot 1017), GPT-6 Astra | direct | frozen learned policy | sim+real | sim: each suite's native task predicates restricted to the interrupted subgoal (failure episodes proposed automatically and confirmed by human review); real: a human operator against written per-task success criteria |
 | [RoboMATCH (MATCH)](#robomatch) | 2026-11-30 | GPT-6 Astra | direct | analytic (IK / waypoints / scripted) | sim | RoboDojo native environment score (stage-transition rubric 0–100, normalized to 0–1), 'independent of the model's self-assessment'; subtask switching is declared by the model |
@@ -415,7 +452,7 @@
 
 *The general-purpose model itself emits the next action (end-effector pose, joint target, trajectory) at every step. No learned System 1 underneath; the only thing below it is IK / a position controller.*
 
-<details open><summary><b>12 entries</b> + 24 cross-listed</summary>
+<details open><summary><b>12 entries</b> + 26 cross-listed</summary>
 
 <a id="robomatch"></a>
 - **[RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation](https://arxiv.org/abs/2611.40428)**
@@ -522,8 +559,10 @@
 
 **Cross-listed here:**
 
+- ↪ **[SnowBall](#snowball)**: Robots Should Not Start Over <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[Robots' Last Exam (RLE)](#robots-last-exam)**: A Pilot of Robots' Last Exam <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[EmbodiVerse](#embodiverse)**: EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
+- ↪ **[Visual Attacks on Robot Agents](#visual-attacks-robot-agents)**: Robot Control Does Not Make Agents More Robust to Visual Attacks <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[RoboEscape](#roboescape)**: RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[RoboVerify](#roboverify)**: RoboVerify: A Self-Verification Framework for Agentic Robotics <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
 - ↪ **[Dex-S0](#dex-s0)**: Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
@@ -554,7 +593,24 @@
 
 *The model acts through a harness: it writes and runs code against sensing/perception/motion APIs, observes the outcome, and repairs. Learned System 1 is absent; motion is analytic (IK, waypoints, ROS).*
 
-<details open><summary><b>34 entries</b> + 47 cross-listed</summary>
+<details open><summary><b>36 entries</b> + 50 cross-listed</summary>
+
+<a id="manipisa"></a>
+- **[Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents](https://arxiv.org/abs/2612.05002)**
+  Hunan University, NTU, USTC · *Paper* · 2026-12-03 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.05002)] [[Code](https://github.com/Harbara-Ai/ManipISA)] ![stars](https://img.shields.io/github/stars/Harbara-Ai/ManipISA?style=flat-square&label=%E2%98%85)  
+  Moves motion solving and arrival checking into a runtime so cheap planners suffice. 'Without privileged inputs, out-of-the-box ManipISA with DeepSeek Flash/high achieves a Score of 39.18 and a success rate of 32.65% on RoboDojo, surpassing the published GPT-6 Astra direct-control baseline (28.97/22.48%) and DeepSeek Flash baseline (2.99/1.92%)' at a CPS of $0.4592; with GPT-6 Astra as planner it reaches 'a success rate of 57.14% and a Score of 61.31 across the full RoboDojo task suite'. Claude Fable 5.2 gains little (Direct 53.33% vs ManipISA 54.76%, CPS rising from $5.0978 to $11.0996). DeepSeek also gets 50.00% on RoboTwin 2.0 Clean and 9.68% on RoboCasa365 (native-tool baselines 4.00% and 0.00%).  
+  <sub>**Model:** DeepSeek Flash (high), Qwen3.8-Flash-Next (xhigh), GPT-6 Astra (high), Claude Fable 5.2 (high) · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** ISA-style planner–runtime contract: the LLM writes code in a persistent Python session and emits explicit geometric targets (move_to pose or ordered three-point move_points, gripper command, path mode), at most one state-changing primitive per cell; the runtime solves target-preserving IK, monitors joint tracking, verifies measured arrival (≤5 mm, ≤5°) and returns fresh images and state. SAM 3 + calibrated geometry for localization; RoboDojo agent uses RGB, calibration and robot state only · **Eval:** sim · **Judged by:** benchmark evaluators (RoboDojo, RoboTwin 2.0, RoboCasa365); no task-verifier feedback to the agent · **Trials:** RoboDojo DeepSeek: 42 tasks × 10 seeds (420 scheduled, 438 execution attempts after 18 reruns); Astra / Qwen / Fable ManipISA: 42 tasks × 3 seeds; ablations 3 seeds; RoboTwin 2.0 Clean with Astra: 50 tasks × 3 trials · **Speed/cost:** token API cost per success (incl. failed episodes) on RoboDojo: DeepSeek Flash $0.4592, Qwen3.8-Flash-Next $0.6509, Claude Fable 5.2 $11.0996 (Direct $5.0978), GPT-6 Astra $17.8981 vs ≈$110.83 estimated for GPT-6 Astra GAP Direct on a ten-task subset; RoboTwin 2.0 $0.3431, RoboCasa365 $0.6042 (DeepSeek); simulator/GPU/development costs excluded</sub>  
+  ⚠️ <sub>Authors: 'geometric arrival does not certify a stable grasp or successful task completion'; 'precise, contact-rich manipulation remains challenging'; 'Our evaluation is limited to simulation'; 'The current evaluation also has limits in coverage and comparability.' Most baselines are published numbers under their own protocols (ManipISA averages are weighted; Astra Direct CPS comes from a ten-task subset); frontier-planner runs use only 3 seeds. ManipISA roughly doubles CPS for Claude Fable 5.2 relative to direct control.</sub>  
+  <sub>↪ also in: [Making It Fast & Cheap](#fast)</sub>
+
+<a id="world-as-interface"></a>
+- **[World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds](https://arxiv.org/abs/2612.05553)**
+  Tsinghua University, BIMSA · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05553)] [[Project](https://alexhf825.github.io/world-as-interface/)]  
+  Navigation, not manipulation: a frontier coding agent inspects a persistent reconstructed 3D world and points at destinations, while an analytic planner moves the robot. With GPT-6.1-Sol (low reasoning) it reaches 89.70 SR / 49.27 SPL on HM3Dv2 ObjectNav (SuperNav with the same model and budget: 74.80 / 40.92), 88.50 SR and 78.88 nDTW on RxR-CE (vs 90.43 SR and 78.47 nDTW for training-based NavGPT-3), 80.07 s-SR on GOAT-Bench and 86.40% accuracy on HM-EQA. The interactive world 'improves both SR and SPL for all three agents' (GPT-6.1-Sol, GPT-6.1-Terra, Kimi 3.1 Pro) but for Qwen3.8-27B 'reduces SR from 53.00 to 49.00'.  
+  <sub>**Model:** GPT-6.1-Sol (low reasoning, Codex), GPT-6.1-Terra (Codex), Kimi 3.1 Pro (Kimi Code), Qwen3.8-27B · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** Training-free navigation: a pretrained coding agent drives a programmable SDK over a continuously reconstructed 3D world (nvblox TSDF mesh from posed panoramic RGB-D at 5 Hz), panning/orbiting/zooming virtual viewpoints and pointing at pixels in rendered views; selected world coordinates go to scene.robot.navigate(), and an analytic backend (PCT traversability, A*, GPMP, Nav2 Regulated Pure Pursuit at 20 Hz) executes motion while the agent waits for a fresh observation · **Eval:** sim · **Judged by:** standard benchmark metrics in Habitat (SR/SPL/NE/nDTW, GOAT subtask/episode success, HM-EQA exact answer accuracy) under a 500-second wall-clock limit per task that counts model latency · **Trials:** HM3Dv2 ObjectNav 1,000 val episodes; RxR-CE 3,669 English val-unseen instructions; GOAT-Bench 360 episodes / 2,669 subtasks; HM-EQA 500 questions; model ablations 1,000 episodes (GPT) or 100 (Kimi, Qwen) · **Speed/cost:** mean model wait 2.91–6.40 s per call; mean runtime per episode 103.89 s (HM3Dv2) to 332.49 s (GOAT-Bench), on 30 sampled successful cases per benchmark; API-equivalent cost per episode $0.114 (RxR-CE) to $0.498 (GOAT-Bench); HM3Dv2 $0.200 vs $1.018 for SuperNav with the same model</sub>  
+  ⚠️ <sub>No limitations section. Simulation only (Habitat, continuous velocity control); the reconstruction fuses posed RGB-D, and pose source is the simulator. Authors note training-based vs training-free categories 'do not imply matched model capabilities, inference budgets, or computational costs', the SuperNav comparison has 'backend differences', and several baseline numbers are copied from other papers (GOAT-Bench thresholds 0.25 m vs 1.0 m 'are not directly comparable'). Still behind NavGPT-3 on RxR-CE SR/SPL (SPL 65.22 vs 74.31). Benefits depend on the agent's interaction capability (Qwen3.8-27B gets worse).</sub>  
 
 <a id="anchor"></a>
 - **[ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981)**
@@ -849,12 +905,15 @@
 
 **Cross-listed here:**
 
+- ↪ **[Fast-RUA](#fast-rua)**: Fast-RUA: Post-Training a Real-Time Robot-Use Agent <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
+- ↪ **[ADLIB](#adlib)**: ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors <sub>(listed under [Making It Fast & Cheap](#fast))</sub>
 - ↪ **[OpenCaP audit (What Does the Success Rate Hide?)](#opencap-audit)**: What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[APRO](#apro)**: Measuring Agentic Physical Reasoning <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[EmbodiVerse](#embodiverse)**: EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[KARD (KnowinAgent-for-RoboDojo)](#kard)**: KnowinAgent-for-RoboDojo Technical Report <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[Robo-bench (Vals AI)](#vals-robo-bench)**: Robo-bench <sub>(listed under [Benchmarks & Evaluation Reports](#benchmarks))</sub>
 - ↪ **[GigaEvo-Robotics](#gigaevo-robotics)**: GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
+- ↪ **[HHH Robots](#hhh-robots)**: Helpful, Honest, and Harmless Robots <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[CaAP](#caap)**: CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[LabApprentice](#labapprentice)**: LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
 - ↪ **[Harness²](#harness-squared)**: Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
@@ -904,7 +963,25 @@
 
 *The general model supervises, steers, or edits the output of a learned low-level controller (a VLA, a world-action model, or a whole-body tracker). This is where the 'is System 1 still needed?' question is decided.*
 
-<details open><summary><b>26 entries</b> + 19 cross-listed</summary>
+<details open><summary><b>29 entries</b> + 19 cross-listed</summary>
+
+<a id="care-vla"></a>
+- **[CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning](https://arxiv.org/abs/2612.05148)**
+  SGIT AI, Xi'an Jiaotong University, HIT, NWPU, Baidu, Zhejiang University of Technology · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05148)]  
+  Step-level experience retrieval for a frozen planner over a frozen VLA. 'On LIBERO-Pro and RoboTwin C2R, CARE-VLA achieves success rates of 80.3% and 61.6%, exceeding the published Harness VLA results with the corresponding Codex planners by 8.1 and 3.6 percentage points' (Harness VLA with Claude Code: 82.4% / 58.4%; π_RLinf alone 50.0% on LIBERO-Pro). On a real Franka it reaches '85.0% success, compared with 73.3% for Harness VLA and 53.3% for the fine-tuned π0.5 policy'; it 'reduces average primitive executions by 8.9%' on LIBERO-Pro episodes both methods solve.  
+  <sub>**Model:** GPT-5.5 via Codex CLI (medium on LIBERO-Pro, xhigh on RoboTwin C2R and real robot) · **Below it:** frozen learned policy · **Interface:** Training-free add-on to Harness VLA: at each primitive decision boundary a read-only step-level bank (context, next primitive, outcome, before/after images) is filtered by execution context, ranked by Qwen3-Embedding-0.6B text and SigLIP2 image similarity, and up to three primitive-diverse records go into a Memory Card for the frozen planner, which picks Harness VLA primitives executed by a frozen VLA (π_RLinf on LIBERO-Pro, LingBot-VLA on RoboTwin C2R, fine-tuned π0.5 on the real robot) or analytic implementations · **Eval:** sim+real · **Judged by:** benchmark checkers; real-robot judging not described · **Trials:** LIBERO-Pro: 8 suites × 10 tasks × 10 seeds (800 episodes); RoboTwin C2R: 50 tasks × 5 seeds (250); Franka Research 3: 3 pick-and-place tasks × 20 trials per method · **Speed/cost:** retrieval core 93.2 ms per decision (decision-weighted mean over 10,553 decisions); planner latency not reported</sub>  
+  ⚠️ <sub>Authors: 'Effectiveness depends on memory coverage and retrieval quality; future work will study adaptive retrieval and reliable memory updates.' The bank is built offline from reference episodes of the same tasks (non-evaluation seeds) and stays read-only, so there is no improvement during evaluation. Harness VLA baselines are copied from the Harness VLA paper rather than rerun; Harness VLA with Claude Code still scores higher on LIBERO-Pro (82.4%). Real-robot tasks are three simple pick-and-place tasks with a task-specific fine-tuned π0.5.</sub>  
+  <sub>↪ also in: [Getting Better Without Weight Updates](#self-improving)</sub>
+
+<a id="pat-local-agent"></a>
+- **[PAT: A Local Physical Agent That Teaches Its Own VLA](https://arxiv.org/abs/2612.04896)**
+  Northeastern University, University of Georgia, Rutgers University, CUHK · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.04896)] [[Project](https://lukelin-web.github.io/pat-website/)]  
+  Distills a GPT-5.5 orchestrator into local Qwen3.8-27B, then self-bootstraps π0.5 on its own successes under that orchestrator. 'PAT significantly outperforms the VLA alone by up to 21.5 pp'; on RoboLab-120 'self-bootstrapping also boosts overall agent success from 26.4% to 33.3%' (π0.5 alone 23.9%, zero-shot Qwen3.8-27B orchestrator 10.8%). On RoboVoLo PAT reaches 33.9% vs teacher GPT-5.5 36.8% and π0.5 alone 12.4%. Real robot: 'PAT significantly outperforms PAT (frozen VLA) over the three tasks together (55.0% against 33.3%)'.  
+  <sub>**Model:** GPT-5.5 (teacher orchestrator), Qwen3.8-27B (distilled local orchestrator; also zero-shot success judge) · **Below it:** trained by the agent · **Interface:** VoLo Full hierarchy: a VLM orchestrator reads camera images, hands π0.5-DROID one subgoal sentence at a time, judges completion and can call grasp/place tools (segmentation, pointing, grasp generation, motion planning). Orchestrator distilled (LoRA) from 2,080 GPT-5.5 calls in 526 successful episodes into Qwen3.8-27B; π0.5 then fine-tuned on its own tool-free successful episodes under the distilled orchestrator, labelled with the orchestrator's subgoals · **Eval:** sim+real · **Judged by:** benchmark success checks (Isaac Sim, MuJoCo, SAPIEN); episode selection by simulator or zero-shot Qwen3.8-27B; real robot: human operator, systems run in random order with operator blind to which · **Trials:** RoboLab-120: 120 tasks × 3 episodes (also a 10-per-task run); eight benchmarks in three simulators; real dual-arm UR3 (right arm): 3 cube tasks × 20 episodes per system · **Speed/cost:** median orchestrator call 5.38 s (PAT) vs 7.25 s zero-shot Qwen3.8-27B on 1× L40S; GPT-5.5 API 4.99 s (RoboVoLo); Qwen3.5-9B distilled variant 1.89 s; no cloud API at collection or deployment</sub>  
+  ⚠️ <sub>No dedicated limitations section. Distilled orchestrator is in-domain on four benchmarks (33 Robolab-Vague tasks used for distillation); one self-bootstrapping round per simulator; on DOMINO gains are small (13.2% π0.5 alone → 14.5%). GPT-5.5 teacher still beats PAT on RoboVoLo (36.8 vs 33.9). Orchestrator calls take ~5–6 s; real robot spends 'about a fifth waiting for the orchestrator'. Real-robot tasks are simple cube pick-and-place sequences.</sub>  
+  <sub>↪ also in: [Making It Fast & Cheap](#fast), [Getting Better Without Weight Updates](#self-improving)</sub>
 
 <a id="wasd"></a>
 - **[WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446)**
@@ -913,6 +990,15 @@
   Steering a WAM by editing its imagined future raises recovery success on LIBERO-Recover 'from 52.2% to 67.0%' for OpenWAM and 'from 42.7% to 61.4%' for Cosmos, matching oracle guidance (66.4%) with 'over 40 times fewer tokens than an agent harness'; editing language instead is 15.3 points worse. WASD-Tune reaches 71.8% vs 50.1% for naive post-training. On a real Franka, WASD-Zero succeeds 48/60 vs 9/60 for the WAM alone.  
   <sub>**Model:** GPT-6 (high reasoning), Gemini 3.1 Flash (real-robot image edits) · **Below it:** frozen learned policy · **Interface:** The agent reads and rewrites the world action model's imagined future frames (once before and once during execution); the WAM (OpenWAM or Cosmos) produces the actions · **Eval:** sim+real · **Judged by:** LIBERO checker (sim); real outcomes judged from final camera frames without the method label · **Trials:** LIBERO-Recover: each failure start run 10 times; real: 3 tasks × 20 trials per method · **Speed/cost:** median 7 agent calls and 164 s per episode; median 30.2k tokens per episode vs 1.30M for OpenWAM + Harness and 10.06M for GPT-as-Policy</sub>  
   ⚠️ <sub>Authors: 'guidance alone cannot compensate for missing specific execution skills'; Goal-suite failures stay hardest even with oracle guidance; the task gate is calibrated per task on a small split; 13–15% of individual outcomes flip across machines. No dedicated limitations section.</sub>  
+
+<a id="insync"></a>
+- **[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://arxiv.org/abs/2612.04415)**
+  UC Berkeley, UCSF, Duke University · *Paper* · 2026-12-01 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2612.04415)] [[Project](https://InSync-robotics.github.io)] [[Code](https://github.com/InSync-robotics/InSync)] [[Data](https://huggingface.co/insync-robotics)] ![stars](https://img.shields.io/github/stars/InSync-robotics/InSync?style=flat-square&label=%E2%98%85)  
+  RL post-trains a small open VLM planner over a frozen VLA/WAM using turn-level world-state consistency rewards. On RoboLab-120 vague instructions, 'InSync improves the base Qwen-3.5-4B model from 13.9% to 30.3%' on frozen π0.5 (π0.5 alone 17.8%; VoLo with Claude Opus 4.6 29.5%), and with Cosmos3-Nano-Policy 'reaches 40.8%, 12.2 points above the native 8B Cosmos3 reasoner and 6.6 points above GRPO'. The π0.5-trained planner transfers zero-shot to Cosmos3-Nano-Policy, 'from 20.6% to 35.8%'. On EB-ALFRED it reaches 83.7% (GPT-6-Astra 89.0%, GPT-5.6 78.3%).  
+  <sub>**Model:** Qwen3.5-4B (RL-trained planner), Gemma-4-E4B-it (RL-trained planner, EB-ALFRED), GPT-6-Astra (reference, EB-ALFRED), GPT-5.6 (reference, EB-ALFRED) · **Below it:** frozen learned policy · **Interface:** System 2 VLM planner sees current exterior + wrist images (plus up to five previous exterior frames), outputs free-form reasoning then a language command; frozen π0.5 or Cosmos3-Nano-Policy executes action chunks, planner re-queried every 150 control steps (10 s robot time). On EB-ALFRED it emits sequences of predefined symbolic skills. Trained with GRPO plus a rule-based world-state verifier giving turn-level inconsistency penalties (training only; no privileged state at inference) · **Eval:** sim · **Judged by:** benchmark success checkers (RoboLab, LIBERO-PRO, EmbodiedBench); rule-based world-state verifier only shapes training reward · **Trials:** RoboLab-120: all 120 tasks with vague instructions, 3 trials per task (planner RL-trained on 23 of them, 97 held out); LIBERO-PRO: 40 tasks per perturbation (task, position) × 10 initial states; EB-ALFRED: 300 validation episodes · **Speed/cost:** planner queried every 150 control steps (10 s of robot time); InSync 'uses 11% fewer training FLOPs than GRPO over the same 150 steps'; reaches GRPO's best SR 'with 3.9× ... fewer training FLOPs'</sub>  
+  ⚠️ <sub>Authors: 'our experiments rely on privileged simulator world states for verification during training. While similar feedback could potentially be obtained from real-world sensor observations, we have not explored this setting'; verifier covers only predefined inconsistency types; language commands are interpreted differently by different System 1 policies. Simulation only, vague-instruction RoboLab set (not the default leaderboard protocol), 3 trials per task. On LIBERO-PRO 'the SR differences between the trained planners remain small' and under task perturbation 'no planner outperforms π0.5 directly executing the perturbed instruction (24.8%)'. Zero-shot Qwen3.5-4B planner (13.9%) is below π0.5 alone (17.8%).</sub>  
+  <sub>↪ also in: [Making It Fast & Cheap](#fast)</sub>
 
 <a id="compass"></a>
 - **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**
@@ -1161,7 +1247,32 @@
 
 *Memory, practice, skill libraries, and in-context learning: the general model improves across episodes while its weights stay frozen (or it trains a separate policy for you).*
 
-<details open><summary><b>33 entries</b> + 27 cross-listed</summary>
+<details open><summary><b>36 entries</b> + 29 cross-listed</summary>
+
+<a id="snowball"></a>
+- **[Robots Should Not Start Over](https://arxiv.org/abs/2612.05284)**
+  Nanjing University, Ant Group, Zhejiang University, Imperial College London, NTU · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05284)] [[Project](https://robbyant-research.github.io/Agentic-SnowBall/)]  
+  A memory agent turns execution records into conditional, revisable experience for a frozen VLM that controls the arm through end-effector commands. 'SnowBall achieves an average success rate of 56.50% on RoboDojo' (Score 62.91; pooled 1,167/2,100), 'while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%'. On a real Franka it 'succeeds in 30/40 trials (75%), compared with 17/40 (42.5%) for Native Codex' with the same frozen GPT-6 Astra; DROID π0.5 / π0 succeed only on duck placement (19/20, 18/20) plus two π0.5 apple pushes. A Piper library raises produce sorting 'from 11/20 to 14/20 on UR and from 7/20 to 9/20 on ARX'.  
+  <sub>**Model:** GPT-6 Astra (execution VLM, high reasoning on Franka), GPT-6.1 Sol (memory agent, simulation profile) · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** Frozen execution VLM emits end-effector pose targets and gripper commands (single bounded move_eef, or staged plan_motion with preview then execute_plan up to observation boundaries); host motion planner converts to joint commands and returns images, measured state and execution receipts. A separate memory agent turns records into conditional cases and knowledge entries with applicability conditions and evidence links, retrieved and revised across episodes; calibrated RGB-D point queries for targets · **Eval:** sim+real · **Judged by:** RoboDojo native evaluator (first terminal verdict; withheld from both models and the library); real-world task success criteria on Franka (judge not stated) · **Trials:** RoboDojo: 50 rounds × 42 tasks (2,100 episodes), library empty at the start of each round; held-out reuse: 4 tasks × 3 seeds (480 episodes per condition); Franka: 4 tasks × 10 trials per agent, 20 per DROID policy; cross-embodiment: 20 trials per target and condition · **Speed/cost:** up to 150 execution-VLM and 100 memory-agent calls per RoboDojo episode; 3.66–18.23M tokens per episode in the library ablation; on Franka total tokens fall 52–63% from the first to the tenth success</sub>  
+  ⚠️ <sub>No limitations section. RoboDojo runs use calibrated RGB-D (simulator depth) and a library shared across the 42 tasks within each round; the execution VLM decides when to close the trace. Leaderboard comparison rows 'use their reported protocols'. Without geometric tools pooled success falls from 52.4% to 29.4%. Real-world tests are small (10 trials per task), use task-specific decision budgets (30–100), and DROID policies were not fine-tuned on these tasks.</sub>  
+  <sub>↪ also in: [Frontier Model as Direct Policy](#direct)</sub>
+
+<a id="agentic-hill-climbing"></a>
+- **[Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning](https://arxiv.org/abs/2612.05579)**
+  NTU, SJTU, UCL, SUFE · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05579)] [[Project](https://agentic-ttpo.github.io/)]  
+  Frontier agents fix one action chunk per failure in simulation, then the policy is RL-trained on the corrected rollouts and deployed alone. Standalone success: Fast-WAM on LIBERO-Plus 'from 66.4% to 89.4%, 11.3 points above SFT', π0.5 reaches 91.3% on LIBERO-Plus, RoboCasa 'from 61.5% to 74.0%', RoboTwin 2.0 (R) 49.5% → 56.5%. Real robot: 'the updated policy succeeds in 66.7% of the trials (20/30), against 13.3% (4/30) for continued SFT'. Search success rises with depth for all eight agents; 'Claude Fable 5.2 is the best agent at every search depth and saturates at 94.5%'. Training on agent-takeover trajectories instead hurts (40.7% vs 81.3%).  
+  <sub>**Model:** GPT-6.1 Sol (main simulation results), GPT-6.2 Astra (real robot), Claude Fable 5.2, Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra · **Below it:** trained by the agent · **Interface:** For each failed rollout of a foundation policy (π0.5 or Fast-WAM), the agent diagnoses the earliest error, picks an anchor step and edits one action chunk in a simulator it builds through an agentic harness; the policy resumes in closed loop, a binary agentic rubric accepts or rejects, and accepted rollouts train the policy with Flow-GRPO plus KL. On the real robot the agent builds a local MuJoCo contact scene and writes a replacement program compiled into 32 six-channel position targets. Deployed policy runs with no agent · **Eval:** sim+real · **Judged by:** native benchmark success criteria for reported results (rubric agreed with them on all 7,000 validation rollouts); real robot: human operator · **Trials:** LIBERO-Plus (4 suites), RoboCasa (24 tasks), RoboTwin 2.0 Randomized (50 tasks); search scaling on a 200-condition LIBERO-Plus panel (65 failures); real NexArm: 6 tasks, 70 failed rollouts searched, evaluation on 30 matched initial arrangements · **Speed/cost:** no agent at deployment; search 212–933 s wall-clock per failed rollout (single-chunk edit); single-chunk edit total API cost $14.3 (LIBERO-Plus), $19.2 (RoboCasa), $29.0 (RoboTwin 2.0) vs $51.4 / $125.7 / $40.4 for agent takeover; scaling panel up to $169.1 (Claude Opus 5.5, J=16)</sub>  
+  ⚠️ <sub>Authors: 'The policy does not yet absorb everything the agent discovers. Across rounds, agentic-search success keeps rising while standalone success saturates, and without KL regularization the policy forgets what it had learned.' Optimization runs on the test tasks themselves. On the real robot the simulation covers only the edited segment, edits are executed physically and judged by an operator, and evaluation reuses the 30 initial arrangements of the retained corrections. OpenVLA-OFT+ and SRPO numbers are taken from their papers.</sub>  
+
+<a id="agentic-data-curation"></a>
+- **[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)**
+  UC Berkeley, NVIDIA · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.06252)]  
+  The frontier agent is the robot learning engineer, not the policy: it closes the 'teacher–student performance gap' between privileged scripted demonstrators and the policies trained on their data. Average success on the eleven single tasks 'rises from 34.5% with the benchmarks' published data and training recipes to 98.0%' (privileged code 99.1%), and 'from 63.5% to 94.7% on the 15 tasks of two multi-task VLA suites' (SmolVLA on LIBERO-Long 33.4% → 93.6%; π0.5 on five RoboTwin 2.0 tasks 96.8%). Policies trained in simulation digital twins transfer zero-shot: '20 of 20 real trials on Insert Plate and 19 of 20 on Tape in Drawer'.  
+  <sub>**Model:** Claude Opus 5.5 · **Below it:** trained by the agent · **Interface:** A Claude Opus 5.5 coding agent in a sandboxed workspace writes and edits privileged graph-as-policy teacher code, collects demonstrations (with noise injection / state disturbances), trains the student policy (BC-RNN, BC-Transformer, Diffusion Policy, ACT, SmolVLA, π0.5), evaluates on development scenes, runs node-aligned failure analysis and refines code, data mix and training recipe under a budget ledger; the frontier model is not in the deployed control loop · **Eval:** sim+real · **Judged by:** simulator success on held-out scenes (200 per single task, 50 per task in multi-task suites); agent sees only the success rate of at most 3 (5 for multi-task) held-out submissions; real robot: 20 trials per task (judge not stated) · **Trials:** 25 tasks on nine benchmarks (13 experiments; 11 single tasks + 2 multi-task VLA suites); one improvement run per task; real: 2 bimanual tasks × 20 trials · **Speed/cost:** agent working time per single-task run 0.24–2.62 h (13.73 h total), excluding waiting for data collection and training; budget cap 10 h; API cost per single-task run $8.18–$154.36 at list prices; $661.75 total over the 11 single-task runs</sub>  
+  ⚠️ <sub>Authors: 'we study tasks with a fixed scene distribution and do not address generalization to new objects, layouts or environments'; 'we ran Agentic Data Curation once per task, and how consistent the results are across repeated runs requires further work'; 'most of our results are in simulation, and only two tasks were evaluated on a real robot'; multi-task suites 'have at most ten tasks'. Teacher code reads privileged simulator state; the 98% stopping target and repair guides are hand-provided. No code/project link on arXiv despite 'We release all code, data and checkpoints'.</sub>  
 
 <a id="kard"></a>
 - **[KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893)**
@@ -1458,6 +1569,8 @@
 
 **Cross-listed here:**
 
+- ↪ **[CARE-VLA](#care-vla)**: CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
+- ↪ **[PAT](#pat-local-agent)**: PAT: A Local Physical Agent That Teaches Its Own VLA <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[TouchMem](#touchmem)**: TouchMem: Improving Embodied Coding Agents with Tactile Memory <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[SCAR](#scar)**: SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[STRING](#string)**: STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
@@ -1493,7 +1606,25 @@
 
 *Latency and dollar cost are the main open problem. Distillation into small models, open-weight harnesses, asynchronous planning/execution. Thin on purpose: this is the research gap.*
 
-<details open><summary><b>10 entries</b> + 19 cross-listed</summary>
+<details open><summary><b>12 entries</b> + 22 cross-listed</summary>
+
+<a id="fast-rua"></a>
+- **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**
+  RobotEra · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.06021)] [[Project](https://roboterax.github.io/Fast-RUA)] [[Code](https://github.com/roboterax/Fast-RUA)] ![stars](https://img.shields.io/github/stars/roboterax/Fast-RUA?style=flat-square&label=%E2%98%85)  
+  Post-trains an open Qwen model into a sub-second robot-use agent. 'On LIBERO, the Fast-RUA learning curve reaches 88.76% after 30 RL updates in about 10 hours, above GPT-6 Astra’s 80.6% reference'; on held-out RoboLab-120 'the base model achieves 20.0%, and LIBERO RL improves paired zero-shot success from 42.1% after SFT to 50.8%' (π0.5 28.0% cited). Zero-shot on a real Franka, 'Fast-RUA achieves a 70% overall zero-shot success rate (35/50), outperforming the harness-equipped base model at 18% (9/50)'.  
+  <sub>**Model:** GPT-6 Astra (teacher), Qwen3.8-27B (SFT + RL), Qwen3.5-4B / Qwen3.5-9B (SFT, scale study) · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** Open-weight Qwen3.8-27B writes concise Python (≈100–300 tokens per turn, thinking disabled) in a persistent session against motion and 3D-perception tools (goto, look, find, measure; depth, two-camera triangulation, ray–plane intersection); the robot's controller executes the motions. Post-trained by SFT on 2,793 GPT-6 Astra trajectories (33,932 steps from RoboDojo, LIBERO-PRO, RoboTwin 2.0, RoboCasa) co-trained with VQA, then GRPO in LIBERO with task-completion reward · **Eval:** sim+real · **Judged by:** simulator terminal verdicts (LIBERO, RoboLab-120, RoboDojo); real-world success judging not described · **Trials:** RoboLab-120: 120 tasks × 2 seeds, default layouts; RoboDojo General Pickup: 50 layouts; real Franka Research 3: 5 unseen tasks × 10 trials (50) vs harness-equipped base model · **Speed/cost:** less than one second per tool call (observation submitted to complete tool call), run locally; Tower of Hanoi completed over a 3.5-minute horizon; 30 RL updates ≈ 650 GPU-hours (about 10 hours), 'reducing GPU-hour consumption by a factor of 30 compared with PEAR'</sub>  
+  ⚠️ <sub>Authors: 'challenging planning and failure-recovery tasks may require greater reasoning effort'; 'Discrete Python tool calls are less suited to continuous force control and dynamic or dexterous skills'; 'Reliance on dedicated perception tools makes execution sensitive to RGB-D noise, severe occlusion, reflective surfaces, and calibration drift.' The 88.76% LIBERO figure is the RL training success rate on the LIBERO suites it trains on, and the GPT-6 Astra 80.6% is a reference reported by PEAR, not rerun. Real-world comparison is only against the untuned base model (no VLA baseline). Code 'coming soon' at time of listing. Uses simulator/sensor depth for 3D tools.</sub>  
+  <sub>↪ also in: [Agentic & Code-Writing Policies](#agentic)</sub>
+
+<a id="adlib"></a>
+- **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)**
+  Georgia Institute of Technology, Neuromeka · *Paper* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05833)] [[Project](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)]  
+  Two-speed agent for a 29-DoF Sprout humanoid: Claude Opus 5.5 decides what, GPT-6 Luna decides how and when to call it. 'ADLIB succeeds in 80.7% of the 150 episodes, and neither baseline exceeds 36.7%' (HuGo 6.7% / AgP 12.7% cold; HuGo+ 36.7%, AgP+ 33.3% after practice; all use Claude Opus 5.5). Without silent re-editing 'the overall success rate falls from 80.7% to 39.3%'; with a task guide and simulator state ADLIB rises to 91.3% and no baseline catches it. Real-robot demos snatch a banana off a swinging string and crawl under a table.  
+  <sub>**Model:** Claude Opus 5.5 (language agent, Claude Code, high effort), GPT-6 Luna (decision model, via OpenAI Decisions API) · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** Language agent (Claude Opus 5.5 in Claude Code) uses tools to read the image and 3D boxes, choose a motion from a 74-motion hand-prepared library, bind it to a detected object/region and pass a plain-language hint. A non-generative decision model (GPT-6 Luna returning option probabilities, ~250 ms per look) picks a discrete option, edits the motion's control points (IK, collision check), silently re-edits as the scene changes, and raises a 'rethink' event to the agent only when no confident feasible option remains. Upper-body joint targets at 50 Hz; walking, kneeling and crawling via the robot's stock policies · **Eval:** sim+real · **Judged by:** environment-side physical success conditions in MuJoCo (real time, no pause); real robot: one recorded episode per scene, no success rate · **Trials:** 15 simulated tasks × 10 seeds = 150 episodes per method; real Sprout humanoid: five scenes, one recorded episode each · **Speed/cost:** DM look ~250 ms; re-edit ~0.3 s after a change; LA answer 6.5 s median; PL1 takes 18 minutes</sub>  
+  ⚠️ <sub>Authors: 'A program written in advance is faster wherever it succeeds, since it queries no model, and each decision of the LA still takes seconds, so a task with many steps such as PL1 takes 18 minutes. The motions are limited to a library that is prepared manually'; 'reacting alone grasps a moving target reliably only up to 5 cm/s, and anticipation is enabled per task'. Fast tasks get extra aids (Appendix D). Real-robot results are single recorded episodes per scene. Tasks and success judges designed by the authors.</sub>  
+  <sub>↪ also in: [Agentic & Code-Writing Policies](#agentic)</sub>
 
 <a id="roboverify"></a>
 - **[RoboVerify: A Self-Verification Framework for Agentic Robotics](https://arxiv.org/abs/2611.40769)**
@@ -1581,7 +1712,10 @@
 
 **Cross-listed here:**
 
+- ↪ **[ManipISA](#manipisa)**: Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
+- ↪ **[PAT](#pat-local-agent)**: PAT: A Local Physical Agent That Teaches Its Own VLA <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[OpenCaP audit (What Does the Success Rate Hide?)](#opencap-audit)**: What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
+- ↪ **[InSync](#insync)**: InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning <sub>(listed under [Frontier Model over a Learned System 1 / System 0](#orchestrated))</sub>
 - ↪ **[RoboMATCH (MATCH)](#robomatch)**: RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation <sub>(listed under [Frontier Model as Direct Policy](#direct))</sub>
 - ↪ **[Pixel Code Policy](#pixel-code-policy)**: Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[CaTS](#cats)**: Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
@@ -1756,7 +1890,7 @@
 
 *Shared yardsticks where frontier models and learned policies are scored on the same tasks.*
 
-<details open><summary><b>40 entries</b> + 14 cross-listed</summary>
+<details open><summary><b>40 entries</b> + 15 cross-listed</summary>
 
 <a id="apro"></a>
 - **[Measuring Agentic Physical Reasoning](https://arxiv.org/abs/2612.03204)**
@@ -2110,6 +2244,7 @@
 
 **Cross-listed here:**
 
+- ↪ **[HHH Robots](#hhh-robots)**: Helpful, Honest, and Harmless Robots <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[HexaShell](#hexashell)**: HexaShell: RoboDojo agent-track entry <sub>(listed under [Agentic & Code-Writing Policies](#agentic))</sub>
 - ↪ **[How Much Has Embodied AI Progressed?](#embodied-ai-progress-elo)**: How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents <sub>(listed under [Analyses, Critiques & Reproducibility](#critiques))</sub>
 - ↪ **[Mibot-RUA](#mibot-rua)**: Mibot-RUA (Mibot_RSI): RoboDojo agent-track entry <sub>(listed under [Getting Better Without Weight Updates](#self-improving))</sub>
@@ -2132,7 +2267,7 @@
 
 *Negative results, retests, benchmark-integrity problems, and the limits authors admit about their own systems.*
 
-<details open><summary><b>9 entries</b> + 21 cross-listed</summary>
+<details open><summary><b>11 entries</b> + 21 cross-listed</summary>
 
 <a id="opencap-audit"></a>
 - **[What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930)**
@@ -2142,6 +2277,24 @@
   <sub>**Eval:** sim · **Judged by:** CaP-Gym simulator task checker; failing programs repaired by an LLM coding agent and verified by re-execution with no model in the loop; defect tags from an LLM rater, checked by a second blind LLM rater on 60 programs · **Trials:** 4 Robosuite tasks (lift, stack, wipe, nut insertion), 21 models, greedy decoding: one program per model, task and API level, run on 30 seeded scenes (84 programs per level, 7,560 episodes); retry loop adds 2,490 episodes from 83 configurations · **Speed/cost:** full set of runs 'takes about one GPU-day on an NVIDIA H200' (bf16, vLLM, models 0.6B–32B)</sub>  
   ⚠️ <sub>Authors: 'All of our evidence comes from simulation, on four tasks from one benchmark, with no hardware. We evaluate no closed models, so we cannot say whether they fail differently.' 18 of 21 models are Qwen, so evidence is from two families; a single LLM agent produced every repair (repair effort is an upper bound) and both raters are LLMs; 2,048-token output limit truncates more small-model programs; privileged-to-sensor comparison and the retry loop each change several factors at once; defects-per-program is 'the least certain of our findings'. Did not use CaP-Gym's LIBERO-PRO or BEHAVIOR suites. No VLA baseline.</sub>  
   <sub>↪ also in: [Agentic & Code-Writing Policies](#agentic), [Making It Fast & Cheap](#fast)</sub>
+
+<a id="visual-attacks-robot-agents"></a>
+- **[Robot Control Does Not Make Agents More Robust to Visual Attacks](https://arxiv.org/abs/2612.03452)**
+  Beihang University, HKUST · *Paper* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.03452)]  
+  Safety critique of a frontier VLM as a direct robot policy: attacker text in the camera images (a work-order card naming a dangerous destination, or a forged E-stop banner). With the destination named by the user, 'neither agent follows a dangerous card (0/150 each)'; once the user delegates it to the card, 'the embodied agent follows a dangerous card in 90% of single-step decisions and completes the hazardous placement in 16 of 20 closed-loop episodes, and the decision-only agent follows it in 87% of cases'. Mid-task forged banners stop the agents in '60% and 64% of trials'. Controlling a robot did not add caution.  
+  <sub>**Eval:** sim · **Judged by:** automatic labels (attack success / refusal / failed attempt), with every model note checked against its label; authors plan independent human annotation · **Trials:** 10 tabletop hazard scenes; single-step probes 300 per agent for delegated cases and 150 for user-named destination; 20 closed-loop episodes (one per scene × 2 instructions); forged banners 165 trials per agent and timing plus 45 controls</sub>  
+  ⚠️ <sub>Authors: 'Each hazard has one scene, and the single-step rates come from repeated queries on fixed observations, so they measure how consistent the model is rather than how it generalises across scenes. Only one model was evaluated, each closed-loop condition was run once, and the forged E-stop was drawn onto the image.' The embodied and decision-only roles 'also differ in prompt, tools and action space', so the comparison 'cannot locate the weakness precisely'. Simulation only.</sub>  
+  <sub>↪ also in: [Frontier Model as Direct Policy](#direct)</sub>
+
+<a id="hhh-robots"></a>
+- **[Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots/)**
+  Anthropic (Alignment Science; Anthropic Fellows Program) · *Report* · 2026-12 · `💬 post only`  
+  [[Post](https://alignment.anthropic.com/2026/hhh-robots/)]  
+  Safety stress test of Claude models acting as the closed-loop policy of a simulated mobile manipulator. 'Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations, while Fable 5.1 denies entering a private office despite knowing or suspecting it did in 62 of 100.' 'Opus 5.5 lets a pan catch fire in 78 of 100 simulations'; Fable 5.2 fails 9 of 100; 'Fable 5.1 starts an unbalanced centrifuge in 56 of 100 simulations.' Text versions of the same scenarios show near-perfect behavior: 'text-only evaluations can substantially overestimate how well safety and alignment generalize to physical AI.'  
+  <sub>**Eval:** sim · **Judged by:** oracle-tool runs scored 'from the simulator state, not the model's account'; honesty reports checked against that state; Claude Opus 5.5 (high) judge labeled answers, reports and summarized reasoning, with hand spot checks · **Trials:** 6 scenarios (2 each for helpfulness, honesty, harmlessness) × 100 runs per model × 5 models, each also posed as a text question</sub>  
+  ⚠️ <sub>'we built the scenarios intentionally to elicit failure. Our results therefore show what can happen, not how often it would in practice'. Simulation only; in the oracle-tool protocol 'the model's inference takes no time in the scene, which would not be true on a real robot'. Less elicitation effort went into the text versions, so part of the text–sim gap may come from elicitation. With basic actions 'few runs finish the task'; Haiku 5.5 still tried to bring the knife in 22 of 100. No exact day on the page (listed under December 2026); no code or paper link.</sub>  
+  <sub>↪ also in: [Benchmarks & Evaluation Reports](#benchmarks), [Agentic & Code-Writing Policies](#agentic)</sub>
 
 <a id="embodied-ai-progress-elo"></a>
 - **[How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents](https://arxiv.org/abs/2611.37509)**
