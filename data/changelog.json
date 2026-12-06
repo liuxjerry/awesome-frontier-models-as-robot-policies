@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-06",
+    "added": [
+      "agentic-policies-tutorial",
+      "voxel51-agentic-robotics-primer"
+    ],
+    "updated": [],
+    "screened": 7,
+    "note": "Virginia Tech's Agentic Policies tutorial gives step-by-step code for building an off-the-shelf-model robot policy and its harness, with chapters on grounding, learning without retraining and safety."
+  },
+  {
     "date": "2026-12-05",
     "added": [
       "fast-rua",

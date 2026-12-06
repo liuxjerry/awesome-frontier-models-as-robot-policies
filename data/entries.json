@@ -7217,5 +7217,61 @@
     "summary": "Safety stress test of Claude models acting as the closed-loop policy of a simulated mobile manipulator. 'Haiku 5.5, for instance, brings a toddler a knife in 30 of 100 simulations, while Fable 5.1 denies entering a private office despite knowing or suspecting it did in 62 of 100.' 'Opus 5.5 lets a pan catch fire in 78 of 100 simulations'; Fable 5.2 fails 9 of 100; 'Fable 5.1 starts an unbalanced centrifuge in 56 of 100 simulations.' Text versions of the same scenarios show near-perfect behavior: 'text-only evaluations can substantially overestimate how well safety and alignment generalize to physical AI.'",
     "caveats": "'we built the scenarios intentionally to elicit failure. Our results therefore show what can happen, not how often it would in practice'. Simulation only; in the oracle-tool protocol 'the model's inference takes no time in the scene, which would not be true on a real robot'. Less elicitation effort went into the text versions, so part of the text–sim gap may come from elicitation. With basic actions 'few runs finish the task'; Haiku 5.5 still tried to bring the knife in 22 of 100. No exact day on the page (listed under December 2026); no code or paper link.",
     "added": "2026-12-05"
+  },
+  {
+    "id": "agentic-policies-tutorial",
+    "name": "Agentic Policies: A Tutorial",
+    "title": "Agentic Policies: A Tutorial",
+    "org": "Virginia Tech (Collab, TEA Lab)",
+    "authors": "Benjamin A. Christie, Simon Stepputtis, Dylan P. Losey",
+    "date": "2026-12-03",
+    "kind": "survey",
+    "status": "preprint",
+    "section": "perspectives",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06301",
+      "project": "https://agenticpolicies.org",
+      "code": "https://github.com/VT-Collab/agentic-tutorial"
+    },
+    "arxiv": "2612.06301",
+    "models": [
+      "LittleLamb-ToolCalling (0.3B, compressed Qwen3-0.6B) in the worked examples"
+    ],
+    "mode": "survey",
+    "system1": "n/a",
+    "interface": "Tutorial: formalizes an agentic policy as an off-the-shelf (V)LM plus a designer-built harness (tools, prompt, runtime) running a closed sense-decide-act loop; worked Push-T code in which the model emits tool calls (push_block, rotate_block, done, move_block_to_goal) executed against the simulator's API",
+    "eval": "sim",
+    "judged_by": "simulator goal coverage (episode completed at coverage of at least 0.9)",
+    "trials": "Push-T, 24 initial block poses (seeds 0 to 23) per policy variant",
+    "summary": "A how-to for building agentic policies (an off-the-shelf language or vision-language model plus a harness, never trained on the robot or task), with step-by-step Push-T code and chapters on grounding, learning without retraining, and safety. On Push-T with a 0.3B open model the basic policy completes '24 of 24' episodes at 13.3 decisions on average, one structured tool cuts that to 3.0 (23 of 24), and user-feedback memory to 8.4 (24 of 24). Ends with a pointer list of frontier-model agentic policies and an interactive website for simulated arms.",
+    "caveats": "Tutorial, not a benchmark: the only experiments are its own Push-T examples with one small model, which needs runtime 'concessions' (reasoning off, reads only the latest observation) and never uses memory retrieval as a tool. Authors note 'most of the work is not done by the policy itself' in the memory example, and that their applications list 'is not an exhaustive literature review' and includes blog posts and demos.",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "voxel51-agentic-robotics-primer",
+    "name": "When the LLM Becomes the Policy (Voxel51 primer)",
+    "title": "When the LLM Becomes the Policy: A Primer on Agentic Robotics",
+    "org": "University of Michigan (guest post on the Voxel51 blog)",
+    "authors": "Mohamad Louai Shehab",
+    "date": "2026-11-10",
+    "kind": "essay",
+    "status": "post-only",
+    "section": "perspectives",
+    "also": [],
+    "links": {
+      "post": "https://voxel51.com/blog/agentic-robotics-llm-robot-policy"
+    },
+    "models": [],
+    "mode": "analysis",
+    "system1": "n/a",
+    "interface": "Explainer on a multimodal LLM controlling a robot through tools in a loop (call a tool, check the result, pick the next call)",
+    "eval": "n/a",
+    "judged_by": "n/a (cites other work's results)",
+    "summary": "Explainer that sorts agentic robotics into four setups (the LLM outputs actions, programs, calls to learned policies, or edits training code), explains why it has recently improved, lists its limits (mostly simulation, weak precision, safety, cost and speed), and argues that robot data work shifts toward curating tools, demos and agent traces.",
+    "caveats": "No original experiments; all numbers are cited from other work. Published on a vendor blog and ends with a promotion for Voxel51's robotics data tools.",
+    "added": "2026-12-06"
   }
 ]

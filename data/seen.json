@@ -197,6 +197,11 @@
       "decision": "rejected",
       "note": "borderline: event-driven VLM task planning for assistance, planner-style"
     },
+    "arxiv:2603.24329": {
+      "date": "2026-12-06",
+      "decision": "rejected",
+      "note": "gameplay video QA, not embodied"
+    },
     "arxiv:2603.28069": {
       "date": "2026-11-24",
       "decision": "rejected",
@@ -2392,6 +2397,11 @@
       "decision": "added",
       "note": "-> entry manipisa"
     },
+    "arxiv:2612.05022": {
+      "date": "2026-12-06",
+      "decision": "rejected",
+      "note": "borderline: Claude Opus writes RL rewards/curricula (Eureka-style), no frontier policy, no real numbers"
+    },
     "arxiv:2612.05023": {
       "date": "2026-12-05",
       "decision": "rejected",
@@ -2496,6 +2506,11 @@
       "date": "2026-12-05",
       "decision": "rejected",
       "note": "image editing, not embodied"
+    },
+    "arxiv:2612.06301": {
+      "date": "2026-12-06",
+      "decision": "added",
+      "note": "-> entry agentic-policies-tutorial"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -2632,6 +2647,11 @@
       "decision": "added",
       "note": "-> entry gemini-4-hydrogen (added by hand, outside first scan window)"
     },
+    "url:https://digg.com/u/robocurve": {
+      "date": "2026-12-06",
+      "decision": "rejected",
+      "note": "aggregator post, unverified claims"
+    },
     "url:https://digitimes.com/news/a20261204VL210/deepseek-moonshot-robot-hardware-talent.html": {
       "date": "2026-12-05",
       "decision": "rejected",
@@ -2746,6 +2766,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "single demo, no success criterion or trial count"
+    },
+    "url:https://playground.blupe.io": {
+      "date": "2026-12-06",
+      "decision": "rejected",
+      "note": "demo playground, no task definition or aggregate results"
     },
     "url:https://pokebot.com/ai": {
       "date": "2026-12-04",
@@ -2947,6 +2972,11 @@
       "decision": "rejected",
       "note": "robot-trained models, no frontier-model angle"
     },
+    "url:https://voxel51.com/blog/agentic-robotics-llm-robot-policy": {
+      "date": "2026-12-06",
+      "decision": "added",
+      "note": "-> entry voxel51-agentic-robotics-primer"
+    },
     "url:https://waddlelabs.ai/developers/waddle-stack": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2966,6 +2996,11 @@
       "date": "2026-11-22",
       "decision": "added",
       "note": "-> entry claude-fable-5-2"
+    },
+    "url:https://www.anthropic.com/news/model-hardware-standard-research-preview": {
+      "date": "2026-12-06",
+      "decision": "rejected",
+      "note": "hardware protocol spec, no robot-policy evaluation"
     },
     "url:https://www.anthropic.com/news/project-fetch-phase-two": {
       "date": "2026-11-29",
