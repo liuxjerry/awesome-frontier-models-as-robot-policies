@@ -1,10 +1,10 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-06.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-07.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 270,
+      "stars": 275,
       "pushed": "2026-12-05",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
@@ -53,8 +53,8 @@
     {
       "name": "chonghanqin/Awesome-Agentic-Robots",
       "url": "https://github.com/chonghanqin/Awesome-Agentic-Robots",
-      "stars": 229,
-      "pushed": "2026-12-03",
+      "stars": 230,
+      "pushed": "2026-12-06",
       "angle": "Companion list to the 'Towards Agentic Robots' survey."
     },
     {
@@ -82,7 +82,7 @@
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 9,
-      "pushed": "2026-12-05",
+      "pushed": "2026-12-06",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
