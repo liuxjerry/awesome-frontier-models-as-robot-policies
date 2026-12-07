@@ -2382,6 +2382,36 @@
       "decision": "added",
       "note": "-> entry insync"
     },
+    "arxiv:2612.04460": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "driving, VLM constraints offline, not robot policy"
+    },
+    "arxiv:2612.04466": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "VLA failure predictor, no frontier angle"
+    },
+    "arxiv:2612.04581": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "open-loop VLM arrangement program"
+    },
+    "arxiv:2612.04646": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "borderline: unnamed VLM value maps steer VLA, no frontier framing"
+    },
+    "arxiv:2612.04702": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "foundation models for grasp perception only"
+    },
+    "arxiv:2612.04796": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "open-loop LLM repair planner"
+    },
     "arxiv:2612.04896": {
       "date": "2026-12-05",
       "decision": "added",
@@ -2391,6 +2421,11 @@
       "date": "2026-12-05",
       "decision": "rejected",
       "note": "VLM picks one retrieval direction, open-loop module"
+    },
+    "arxiv:2612.04953": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "systems survey on inference scheduling, not frontier-as-policy"
     },
     "arxiv:2612.05002": {
       "date": "2026-12-05",
@@ -2407,10 +2442,20 @@
       "decision": "rejected",
       "note": "VLA adapter learning, no frontier angle"
     },
+    "arxiv:2612.05027": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "VLA plus high-speed vision, no frontier angle"
+    },
     "arxiv:2612.05107": {
       "date": "2026-12-05",
       "decision": "rejected",
       "note": "borderline: preliminary single-task report, agent model not named"
+    },
+    "arxiv:2612.05117": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "world action model perception, no frontier angle"
     },
     "arxiv:2612.05133": {
       "date": "2026-12-05",
@@ -2577,6 +2622,11 @@
       "decision": "noted",
       "note": "AA-Robotics rows 79/78/75 added to aa-robotics"
     },
+    "url:https://benchmarks.xdof.ai/": {
+      "date": "2026-12-07",
+      "decision": "added",
+      "note": "-> entry xdof-ember-0"
+    },
     "url:https://berkeleyautomation.github.io/agentic-robotics/": {
       "date": "2026-11-29",
       "decision": "rejected",
@@ -2621,6 +2671,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "secondary coverage of Robocurve Astra eval (already listed)"
+    },
+    "url:https://cryptobriefing.com/gpt-6-2-astra-ember-0-robotics-benchmark/": {
+      "date": "2026-12-07",
+      "decision": "rejected",
+      "note": "secondary coverage of Ember-0"
     },
     "url:https://cryptobriefing.com/gpt-6-2-astra-tops-aa-robotics-benchmark": {
       "date": "2026-11-22",
@@ -3081,6 +3136,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "desktop automation, not embodied"
+    },
+    "url:https://www.xdof.ai/blog/evaluating-llms": {
+      "date": "2026-12-07",
+      "decision": "added",
+      "note": "-> entry xdof-ember-0"
     },
     "url:https://x.com/robocurve/status/2125028977194786857": {
       "date": "2026-11-24",

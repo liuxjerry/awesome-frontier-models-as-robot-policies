@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "added": [
+      "xdof-ember-0"
+    ],
+    "updated": [],
+    "screened": 12,
+    "note": "XDOF's Ember-0 real-robot benchmark scores ten frontier models on 16 bimanual tasks; GPT-6.2 Astra leads at 41.2% overall task success, with no VLA baseline."
+  },
+  {
     "date": "2026-12-06",
     "added": [
       "agentic-policies-tutorial",

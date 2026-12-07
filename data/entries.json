@@ -7273,5 +7273,48 @@
     "summary": "Explainer that sorts agentic robotics into four setups (the LLM outputs actions, programs, calls to learned policies, or edits training code), explains why it has recently improved, lists its limits (mostly simulation, weak precision, safety, cost and speed), and argues that robot data work shifts toward curating tools, demos and agent traces.",
     "caveats": "No original experiments; all numbers are cited from other work. Published on a vendor blog and ends with a promotion for Voxel51's robotics data tools.",
     "added": "2026-12-06"
+  },
+  {
+    "id": "xdof-ember-0",
+    "name": "Ember-0 (XDOF)",
+    "title": "Ember-0: A benchmark for LLMs in the real world",
+    "org": "XDOF",
+    "authors": "The XDOF Team",
+    "date": "2026-10-23",
+    "kind": "benchmark",
+    "status": "post-only",
+    "section": "benchmarks",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "post": "https://www.xdof.ai/blog/evaluating-llms",
+      "data": "https://benchmarks.xdof.ai/"
+    },
+    "models": [
+      "GPT-6.2 Astra",
+      "GPT-6 Astra",
+      "GPT-6.1 Sol",
+      "Claude Fable 5.2",
+      "Claude Fable 5.1",
+      "Claude Opus 5.5",
+      "Gemini 4 Argon",
+      "Meta Muse Wonder 1",
+      "Gemini Robotics ER 2 Preview",
+      "Grok 4.7"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Each decision gets the station description, current wrist and overhead camera images and the previous 12 decisions with snapshots; the model makes tool calls that pick 3D Cartesian gripper targets for a bimanual YAM station (two 6-DoF arms), and the controller reports the outcome, 'including why a motion was refused'. A memo of up to 2,000 characters and a small execution environment let it search its own history (design inspired by PRO-LONG)",
+    "eval": "real",
+    "judged_by": "human annotators marking final success and subtask events (XDOF)",
+    "trials": "16 tasks × 30 reps per task, on six stations; up to 30 minutes per episode",
+    "speed": {
+      "latency": "'time between action chunks between 12.5-24 seconds'; median call time roughly 13 s (Sol), 15 s (Astra, Opus), 23 s (Fable), 24 s (Muse)",
+      "cost": "Astra cost 'more than 5x per task than Sol' (launch post)"
+    },
+    "summary": "Third-party real-robot benchmark of frontier LLMs on 16 bimanual manipulation tasks (tool use, deformables, long horizon, state tracking), all at high reasoning effort. On the XDOF leaderboard (as opened 2026-12-07), overall task success is GPT-6.2 Astra 41.2%, GPT-6 Astra 19.6%, Sol 6.1 19.3%, Fable 5.2 19.2%, Opus 5.5 11.6%, Fable 5.1 9.1%, Gemini 4 Argon 7.9%, Meta Muse 4.4%, Gemini Robotics ER 2 Preview 0.0% and Grok 4.7 High 0.0%. 'When a model declares a task ‘done’, the task is actually complete only 57% of the time'.",
+    "caveats": "Vendor-run evaluation service; no VLA baseline. Authors: models 'struggled when success depended on precise contact, tool mechanics, or a deformable object'; 'None of the 143 usable T-shirt trials succeeded'; mis-grasps were the most common failure; no touch or force sensing; the arm gets no new decision during each model call. Scores exclude 'operator-invalidated takes and evaluation-stack failures'; the leaderboard says differences 'do not establish statistical significance'. The launch post covered five models; the later rows have no dated post of their own on xdof.ai.",
+    "added": "2026-12-07"
   }
 ]
