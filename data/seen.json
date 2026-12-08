@@ -2557,6 +2557,51 @@
       "decision": "added",
       "note": "-> entry agentic-policies-tutorial"
     },
+    "arxiv:2612.06391": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "latent action model, no frontier-model angle"
+    },
+    "arxiv:2612.06726": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "LLM weight editing, not embodied"
+    },
+    "arxiv:2612.06747": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "borderline: memory retrieval module for VLM planner over frozen VLA; frontier planner incidental"
+    },
+    "arxiv:2612.06860": {
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> entry specmotion"
+    },
+    "arxiv:2612.06958": {
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> entry genie-master-harness"
+    },
+    "arxiv:2612.07010": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "VLM weight editing for image recognition, not embodied"
+    },
+    "arxiv:2612.07080": {
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> entry bennufork"
+    },
+    "arxiv:2612.07906": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "VLA conditioning module, no frontier-model angle"
+    },
+    "arxiv:2612.07934": {
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> entry cleo-robot-dev"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -2576,6 +2621,11 @@
       "date": "2026-12-01",
       "decision": "noted",
       "note": "title changed in v2, title updated"
+    },
+    "update:2612.03452:v2": {
+      "date": "2026-12-08",
+      "decision": "noted",
+      "note": "camera-ready revision, no venue named; status unchanged"
     },
     "url:https://aiweekly.co/alerts/auriga-harness-tops-robodojo-at-577-doubles-baseline": {
       "date": "2026-12-05",
@@ -2601,6 +2651,11 @@
       "date": "2026-12-05",
       "decision": "noted",
       "note": "leaderboard unchanged"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-08": {
+      "date": "2026-12-08",
+      "decision": "noted",
+      "note": "no change"
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics-sim": {
       "date": "2026-11-26",
@@ -2737,6 +2792,11 @@
       "decision": "rejected",
       "note": "news only, no task definition"
     },
+    "url:https://gcn.com/?p=23761": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "platform news, no frontier-model policy"
+    },
     "url:https://github.com/Elon-Jiang/robo-agent-bench": {
       "date": "2026-11-30",
       "decision": "added",
@@ -2782,6 +2842,11 @@
       "decision": "rejected",
       "note": "gesture classifier, no frontier model in loop"
     },
+    "url:https://huggingface.co/blog/harness-adapters-for-all": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "software-agent adapters, not embodied"
+    },
     "url:https://huggingface.co/blog/lerobot-release-v060": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -2801,6 +2866,11 @@
       "date": "2026-11-27",
       "decision": "rejected",
       "note": "event listing, no results"
+    },
+    "url:https://m.huxiu.com/article/4910718.html": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "secondary commentary, no results"
     },
     "url:https://mistral.ai/news/robostral-navigate/": {
       "date": "2026-11-22",
@@ -2852,6 +2922,11 @@
       "decision": "noted",
       "note": "frontier rows unchanged; submissions paused"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-08": {
+      "date": "2026-12-08",
+      "decision": "noted",
+      "note": "tracks introduced; AMP1 LM named Gemini 4 Argon; VoLo board row added; new learned rows (TG-WGI-RSI, Praxis-1) off-scope"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
@@ -2881,6 +2956,11 @@
       "date": "2026-12-05",
       "decision": "noted",
       "note": "leaderboard unchanged"
+    },
+    "url:https://robocurve.org/#2026-12-08": {
+      "date": "2026-12-08",
+      "decision": "noted",
+      "note": "no change"
     },
     "url:https://robocurve.org/#poke-aurora": {
       "date": "2026-12-04",
@@ -2917,10 +2997,15 @@
       "decision": "noted",
       "note": "top unchanged; added SOLVE* and Agent-as-Policy* board rows"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-08": {
+      "date": "2026-12-08",
+      "decision": "noted",
+      "note": "top unchanged; PyRUA-REAL* and GigaBrain rows screened; BennuFork* row added"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#BennuFork": {
-      "date": "2026-12-02",
-      "decision": "rejected",
-      "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> BennuFork* board row now that entry bennufork has a write-up"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#EmbodiedEvo": {
       "date": "2026-11-28",
@@ -2936,6 +3021,11 @@
       "date": "2026-11-28",
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#GigaBrain-0.8-WAM-Preview": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "WAM leaderboard row, no frontier model"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#HexaShell": {
       "date": "2026-12-01",
@@ -2962,6 +3052,11 @@
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#PyRUA-REAL": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#ResWAM": {
       "date": "2026-12-03",
       "decision": "rejected",
@@ -2981,6 +3076,16 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "robot-trained VLA"
+    },
+    "url:https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208": {
+      "date": "2026-12-08",
+      "decision": "rejected",
+      "note": "open VLA, no frontier-model angle"
+    },
+    "url:https://robowild.xlang.ai/": {
+      "date": "2026-12-08",
+      "decision": "added",
+      "note": "-> entry robowild"
     },
     "url:https://runtimewire.com/article/waddle-labs-ai-agents-write-robot-control-code": {
       "date": "2026-12-02",

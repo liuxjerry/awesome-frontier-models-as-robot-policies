@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-08",
+    "added": [
+      "bennufork",
+      "genie-master-harness",
+      "cleo-robot-dev",
+      "specmotion",
+      "robowild"
+    ],
+    "updated": [],
+    "screened": 19,
+    "note": "BennuFork's forked coding agents write frozen RoboDojo controllers that call no model at inference and self-test at 86.4 / 81.0% (official board 80.09 / 73.38%), showing frontier compute can move from inference to development time."
+  },
+  {
     "date": "2026-12-07",
     "added": [
       "xdof-ember-0"

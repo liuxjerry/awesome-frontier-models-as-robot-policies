@@ -9,7 +9,7 @@
       "rows": [
         {
           "system": "AMP1",
-          "model": "frontier agent",
+          "model": "frontier agent (board metadata: Gemini 4 Argon, Agentic harness)",
           "kind": "frontier: agentic",
           "value": "86.0%",
           "setting": "2579 / 3000, 25 eps/task; leaderboard Score 93.5",
@@ -204,6 +204,15 @@
           "setting": "default instructions, 120 tasks × 3 episodes",
           "measured_by": "Lin et al. (PAT)",
           "source": "pat-local-agent"
+        },
+        {
+          "system": "VoLo",
+          "model": "agentic VLA (LM not named on the board; Claude Opus 4.6 + π0.5 per InSync)",
+          "kind": "frontier over System 1",
+          "value": "28.2%",
+          "setting": "339 / 1200, 10 eps/task, default instructions, Score 44.1 (Systems track)",
+          "measured_by": "RoboLab leaderboard",
+          "source": "robolab"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it."
@@ -564,6 +573,33 @@
           "setting": "official leaderboard agent track, Avg.; starred by RoboDojo for task-specific information beyond the official Detail Description",
           "measured_by": "RoboDojo leaderboard (contributed by Realworld Labs)",
           "source": "agent-as-policy"
+        },
+        {
+          "system": "BennuFork",
+          "model": "frozen code written by coding agents (not named); 0 LLM/VLM calls at inference",
+          "kind": "frontier-developed code",
+          "value": "81.0% SR · Score 86.4",
+          "setting": "authors' self-test on public seed-2 layouts with the official protocol, all 54 task variants (2,100 episodes), five-group mean incl. Open; not an official evaluation; best official entry in their 2026-11-03 table Q0-Preview 74.2 / 68.9%",
+          "measured_by": "Sun et al. (BennuFork)",
+          "source": "bennufork"
+        },
+        {
+          "system": "Genie Master-Harness",
+          "model": "coding agent (Codex + GPT-5.6 Sol by default) + fine-tuned policies",
+          "kind": "frontier over System 1",
+          "value": "56.42% SR · Score 61.90",
+          "setting": "authors' evaluation summary, five-dimension equal-weight mean; task programs revised by recursive self-improvement; PyRUA-Lean 50.35% / 55.26 from the leaderboard in the same table",
+          "measured_by": "Song et al. (Genie Master-Harness)",
+          "source": "genie-master-harness"
+        },
+        {
+          "system": "BennuFork*",
+          "model": "frozen code written by coding agents (not named); 0 LLM/VLM calls at inference",
+          "kind": "frontier-developed code",
+          "value": "73.38% SR · Score 80.09",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred: 'Instruction-routed task-specific skills, controllers, and action graphs'",
+          "measured_by": "RoboDojo leaderboard (contributed by RoboScience)",
+          "source": "bennufork"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -842,6 +878,24 @@
           "setting": "Task + Position perturbations, 80 tasks × 10 initial states",
           "measured_by": "Yu et al. (InSync)",
           "source": "insync"
+        },
+        {
+          "system": "Genie Master-Harness",
+          "model": "Codex + GPT-5.6 Sol + guidance-conditioned policy",
+          "kind": "frontier over System 1",
+          "value": "60.38%",
+          "setting": "8 conditions (Spatial, Object, Goal, LIBERO-10 × position-swap and task perturbations), ten trials per task and condition; policy fine-tuned on LIBERO-40 only (base policy 10.75%)",
+          "measured_by": "Song et al. (Genie Master-Harness)",
+          "source": "genie-master-harness"
+        },
+        {
+          "system": "SpecMotion (PMS)",
+          "model": "claude-haiku-5-5",
+          "kind": "frontier: agentic",
+          "value": "90.0%",
+          "setting": "5 hand-picked LIBERO-PRO tasks only, 50 trials per task, zero-shot; FSM interface with the same model 45.6%",
+          "measured_by": "Zhang et al. (SpecMotion)",
+          "source": "specmotion"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
