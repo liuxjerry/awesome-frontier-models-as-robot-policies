@@ -1,31 +1,31 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-07.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-09.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 275,
-      "pushed": "2026-12-05",
+      "stars": 302,
+      "pushed": "2026-12-08",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
       "name": "visitworld123/Awesome-Robot-Use-Agent",
       "url": "https://github.com/visitworld123/Awesome-Robot-Use-Agent",
-      "stars": 114,
+      "stars": 115,
       "pushed": "2026-11-17",
       "angle": "Robot-use agents, a dual-system section, self-evolving agents, runtimes."
     },
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
-      "stars": 1254,
-      "pushed": "2026-11-27",
+      "stars": 1253,
+      "pushed": "2026-12-07",
       "angle": "GPT-6 Astra only; mostly case-by-case demos (X / RedNote)."
     },
     {
       "name": "showlab/Awesome-Multimodal-Embodied-Agent",
       "url": "https://github.com/showlab/Awesome-Multimodal-Embodied-Agent",
-      "stars": 299,
+      "stars": 300,
       "pushed": "2026-12-04",
       "angle": "Paper list behind Show Lab's computer-use → robot-use survey."
     },
@@ -53,21 +53,21 @@
     {
       "name": "chonghanqin/Awesome-Agentic-Robots",
       "url": "https://github.com/chonghanqin/Awesome-Agentic-Robots",
-      "stars": 230,
+      "stars": 239,
       "pushed": "2026-12-06",
       "angle": "Companion list to the 'Towards Agentic Robots' survey."
     },
     {
       "name": "lysandre001/awesome-code-as-policy-Robot-learning",
       "url": "https://github.com/lysandre001/awesome-code-as-policy-Robot-learning",
-      "stars": 19,
+      "stars": 20,
       "pushed": "2026-06-24",
       "angle": "Short code-as-policy list (17 entries)."
     },
     {
       "name": "GT-RIPL/Awesome-LLM-Robotics",
       "url": "https://github.com/GT-RIPL/Awesome-LLM-Robotics",
-      "stars": 4509,
+      "stars": 4510,
       "pushed": "2026-10-29",
       "angle": "The classic broad LLM-for-robotics list."
     },
@@ -81,8 +81,8 @@
     {
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
-      "stars": 9,
-      "pushed": "2026-12-06",
+      "stars": 10,
+      "pushed": "2026-12-08",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
