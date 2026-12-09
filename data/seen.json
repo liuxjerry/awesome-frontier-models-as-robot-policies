@@ -2067,6 +2067,11 @@
       "decision": "added",
       "note": "-> entry roboverify"
     },
+    "arxiv:2611.40798": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "3D asset assembly, not embodied control"
+    },
     "arxiv:2611.40847": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -2417,6 +2422,11 @@
       "decision": "added",
       "note": "-> entry pat-local-agent"
     },
+    "arxiv:2612.04911": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "sim search over frozen policy, no frontier angle"
+    },
     "arxiv:2612.04919": {
       "date": "2026-12-05",
       "decision": "rejected",
@@ -2477,6 +2487,11 @@
       "decision": "added",
       "note": "-> entry snowball"
     },
+    "arxiv:2612.05317": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "VLA critic, no frontier angle"
+    },
     "arxiv:2612.05434": {
       "date": "2026-12-05",
       "decision": "rejected",
@@ -2532,6 +2547,11 @@
       "decision": "rejected",
       "note": "memory VLA, no frontier angle"
     },
+    "arxiv:2612.06147": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "VLA post-training, no frontier angle"
+    },
     "arxiv:2612.06185": {
       "date": "2026-12-05",
       "decision": "rejected",
@@ -2562,6 +2582,11 @@
       "decision": "rejected",
       "note": "latent action model, no frontier-model angle"
     },
+    "arxiv:2612.06597": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "planner plus fine-tuned recovery classifier"
+    },
     "arxiv:2612.06726": {
       "date": "2026-12-08",
       "decision": "rejected",
@@ -2572,10 +2597,20 @@
       "decision": "rejected",
       "note": "borderline: memory retrieval module for VLM planner over frozen VLA; frontier planner incidental"
     },
+    "arxiv:2612.06775": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "borderline: RSI survey, not centred on frontier policies"
+    },
     "arxiv:2612.06860": {
       "date": "2026-12-08",
       "decision": "added",
       "note": "-> entry specmotion"
+    },
+    "arxiv:2612.06920": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry thinking-faster"
     },
     "arxiv:2612.06958": {
       "date": "2026-12-08",
@@ -2592,6 +2627,11 @@
       "decision": "added",
       "note": "-> entry bennufork"
     },
+    "arxiv:2612.07823": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "affordance reasoning, no robot control"
+    },
     "arxiv:2612.07906": {
       "date": "2026-12-08",
       "decision": "rejected",
@@ -2601,6 +2641,121 @@
       "date": "2026-12-08",
       "decision": "added",
       "note": "-> entry cleo-robot-dev"
+    },
+    "arxiv:2612.07941": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "world model, no frontier angle"
+    },
+    "arxiv:2612.08233": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry shard-jailbreak"
+    },
+    "arxiv:2612.08282": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "camera placement for VLA, no frontier angle"
+    },
+    "arxiv:2612.08560": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry robometrix"
+    },
+    "arxiv:2612.08663": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "borderline: open-loop plan from first frame, hand-written skills"
+    },
+    "arxiv:2612.08756": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "borderline: VLA steering, agent model not named"
+    },
+    "arxiv:2612.09399": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry eva-sparse-planning"
+    },
+    "arxiv:2612.09420": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "borderline: billiards skill stack; frontier model only in small sim test"
+    },
+    "arxiv:2612.09653": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "tactile WAM, no frontier angle"
+    },
+    "arxiv:2612.09664": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "borderline: agent writes keypoint DSL, model not named, sim only"
+    },
+    "arxiv:2612.09980": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry roboshadow"
+    },
+    "arxiv:2612.10013": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "reward model, no frontier angle"
+    },
+    "arxiv:2612.10080": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry physicalharm"
+    },
+    "arxiv:2612.10197": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "small VLM proposer/verifier for VLA RL"
+    },
+    "arxiv:2612.10228": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "game-trained agent is the policy, not frontier"
+    },
+    "arxiv:2612.10357": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry cario"
+    },
+    "arxiv:2612.10501": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry e2rua"
+    },
+    "arxiv:2612.10533": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry toast-touch-as-state"
+    },
+    "arxiv:2612.10537": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "biomedical weight programming, not robotics"
+    },
+    "arxiv:2612.10561": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry robodeliberator"
+    },
+    "arxiv:2612.11024": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry r2si"
+    },
+    "arxiv:2612.11103": {
+      "date": "2026-12-09",
+      "decision": "added",
+      "note": "-> entry ruacc-3d"
+    },
+    "arxiv:2612.11187": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "weather model editing, not robotics"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -2656,6 +2811,11 @@
       "date": "2026-12-08",
       "decision": "noted",
       "note": "no change"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-09": {
+      "date": "2026-12-09",
+      "decision": "noted",
+      "note": "AA-Robotics rows unchanged"
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics-sim": {
       "date": "2026-11-26",
@@ -2787,6 +2947,11 @@
       "decision": "rejected",
       "note": "secondary; -> entry hhh-robots"
     },
+    "url:https://explainx.ai/blog/generalist-gen-1-6-pretraining-71x-compute-efficiency-one-day-claimed-vs-verified-december-2026": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "learned VLA, secondary coverage"
+    },
     "url:https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/": {
       "date": "2026-11-22",
       "decision": "rejected",
@@ -2862,6 +3027,11 @@
       "decision": "noted",
       "note": "companion post of bitter-lesson-robotics; link + grader caveat added"
     },
+    "url:https://letsdatascience.com/news/niantic-spatial-introduces-vega-a-foundation-model-for-3d-re-e5310246": {
+      "date": "2026-12-09",
+      "decision": "rejected",
+      "note": "3D mapping model, not a policy"
+    },
     "url:https://luma.com/1u8sl5mg": {
       "date": "2026-11-27",
       "decision": "rejected",
@@ -2927,6 +3097,11 @@
       "decision": "noted",
       "note": "tracks introduced; AMP1 LM named Gemini 4 Argon; VoLo board row added; new learned rows (TG-WGI-RSI, Praxis-1) off-scope"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-09": {
+      "date": "2026-12-09",
+      "decision": "noted",
+      "note": "frontier rows unchanged"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
@@ -2936,6 +3111,11 @@
       "date": "2026-12-03",
       "decision": "added",
       "note": "-> entry robocolosseum (paper 2611.02497 + live board)"
+    },
+    "url:https://robocurve.org#2026-12-09": {
+      "date": "2026-12-09",
+      "decision": "noted",
+      "note": "RoboDojo-RC Tier 1 rows unchanged"
     },
     "url:https://robocurve.org/": {
       "date": "2026-11-23",
@@ -3001,6 +3181,11 @@
       "date": "2026-12-08",
       "decision": "noted",
       "note": "top unchanged; PyRUA-REAL* and GigaBrain rows screened; BennuFork* row added"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-09": {
+      "date": "2026-12-09",
+      "decision": "noted",
+      "note": "top unchanged (HexaShell* 89.80 / 87.52%); WorldScape-R²SI identified as R²SI preview"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#BennuFork": {
       "date": "2026-12-08",

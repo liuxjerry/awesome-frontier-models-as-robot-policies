@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-09",
+    "added": [
+      "thinking-faster",
+      "cario",
+      "toast-touch-as-state",
+      "r2si",
+      "ruacc-3d",
+      "eva-sparse-planning",
+      "roboshadow",
+      "robodeliberator",
+      "e2rua",
+      "physicalharm",
+      "shard-jailbreak",
+      "robometrix"
+    ],
+    "updated": [],
+    "screened": 33,
+    "milestones": [
+      {
+        "id": "thinking-faster",
+        "change": "added",
+        "why": "first controlled clock-only ablation separating speed from grounding; agent-written controllers beat PPO on held-out rides"
+      }
+    ],
+    "note": "Thinking Faster changes only the clock: Claude Opus 5.5 rides a simulated bicycle slalom with time frozen (5 of 9) but never in real time, while its written-and-practiced controllers beat PPO on held-out rides (122 vs 95 of 126)."
+  },
+  {
     "date": "2026-12-08",
     "added": [
       "bennufork",

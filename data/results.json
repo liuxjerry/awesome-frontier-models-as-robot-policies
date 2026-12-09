@@ -600,6 +600,33 @@
           "setting": "official leaderboard agent track, Avg. (w/o Open); starred: 'Instruction-routed task-specific skills, controllers, and action graphs'",
           "measured_by": "RoboDojo leaderboard (contributed by RoboScience)",
           "source": "bennufork"
+        },
+        {
+          "system": "R²SI (frozen final system)",
+          "model": "GPT-6 Astra (high; xhigh first two decisions) + authors' RoboDojo-trained reactive policy",
+          "kind": "frontier: self-improving",
+          "value": "63.13% SR · Score 70.85",
+          "setting": "authors' evaluation with the official RoboDojo client on held-out layouts, 46 non-Open variants, equal-weight Overall without Open; episodes per variant not stated; initial system 56.69; Open (8 tasks held out of revision) 69.13 / 60.00%; leaderboard WorldScape-R²SI (= R2SI-preview) 45.93 / 37.31%",
+          "measured_by": "Zhang et al. (R²SI)",
+          "source": "r2si"
+        },
+        {
+          "system": "ORA + tool layer (RUAcc-3D)",
+          "model": "DeepSeek-V4.1-Flash (low effort, open)",
+          "kind": "open model: agentic",
+          "value": "29.4% SR · Score 34.5",
+          "setting": "authors' run, 42 tasks × 3 seeds × 2 layouts (252 cells; 4 missing cells scored zero), official leaderboard aggregation; original ORA with the same model 11.1% / 14.9",
+          "measured_by": "Zhou et al. (RUAcc-3D)",
+          "source": "ruacc-3d"
+        },
+        {
+          "system": "ORA (original)",
+          "model": "DeepSeek-V4.1-Flash (low effort, open)",
+          "kind": "open model: agentic",
+          "value": "11.1% SR · Score 14.9",
+          "setting": "same 252 cells and aggregation as the tool-layer row",
+          "measured_by": "Zhou et al. (RUAcc-3D)",
+          "source": "ruacc-3d"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -896,6 +923,42 @@
           "setting": "5 hand-picked LIBERO-PRO tasks only, 50 trials per task, zero-shot; FSM interface with the same model 45.6%",
           "measured_by": "Zhang et al. (SpecMotion)",
           "source": "specmotion"
+        },
+        {
+          "system": "ORA + tool layer (RUAcc-3D)",
+          "model": "DeepSeek-V4.1-Flash (low effort, open)",
+          "kind": "open model: agentic",
+          "value": "85.3% (682/800)",
+          "setting": "8 suites (spatial/object/goal/10 × task and swap) × 10 tasks × seeds 0–9; original ORA with the same model 83.0% (664/800)",
+          "measured_by": "Zhou et al. (RUAcc-3D)",
+          "source": "ruacc-3d"
+        },
+        {
+          "system": "EVA",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: direct",
+          "value": "83.2% (2,496/3,000)",
+          "setting": "Object/Goal/Spatial × position and task perturbations, 500 shared scenes each (50 trials per task); standard control-step limits (280/300/220); success if goal predicate holds at any step",
+          "measured_by": "Wang et al. (EVA)",
+          "source": "eva-sparse-planning"
+        },
+        {
+          "system": "Guava (rerun)",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: agentic",
+          "value": "64.4% (1,931/3,000)",
+          "setting": "same 3,000 paired scenes under Guava's native cap of 25 action decisions (mean 1,154 control steps); 0.1% within the standard control-step limits",
+          "measured_by": "Wang et al. (EVA)",
+          "source": "eva-sparse-planning"
+        },
+        {
+          "system": "EVA",
+          "model": "Qwen3.5-4B (open)",
+          "kind": "open model: direct",
+          "value": "52.4% Pos · 56.7% Task",
+          "setting": "same Object/Goal/Spatial position and task conditions, standard control-step limits, 50 trials per task",
+          "measured_by": "Wang et al. (EVA)",
+          "source": "eva-sparse-planning"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
