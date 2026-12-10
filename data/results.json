@@ -213,6 +213,51 @@
           "setting": "339 / 1200, 10 eps/task, default instructions, Score 44.1 (Systems track)",
           "measured_by": "RoboLab leaderboard",
           "source": "robolab"
+        },
+        {
+          "system": "Direct policy",
+          "model": "GPT-6.1 Sol (low effort)",
+          "kind": "frontier: direct",
+          "value": "42.0%",
+          "setting": "15-task subset, 10 eps/task from fixed default scenes (63/150), Astranomy direct-policy interface; not the full 120-task eval",
+          "measured_by": "Yang et al. (SyncWorld)",
+          "source": "syncworld"
+        },
+        {
+          "system": "Direct policy + SyncWorld imagination",
+          "model": "GPT-6.1 Sol (low effort)",
+          "kind": "frontier: direct",
+          "value": "51.3%",
+          "setting": "15-task subset, 10 eps/task (77/150); oracle simulator previews 62.0%; not the full 120-task eval",
+          "measured_by": "Yang et al. (SyncWorld)",
+          "source": "syncworld"
+        },
+        {
+          "system": "Direct policy",
+          "model": "Claude Opus 5.5 (medium effort)",
+          "kind": "frontier: direct",
+          "value": "18.7%",
+          "setting": "15-task subset, 10 eps/task from fixed default scenes (28/150), Astranomy direct-policy interface; not the full 120-task eval",
+          "measured_by": "Yang et al. (SyncWorld)",
+          "source": "syncworld"
+        },
+        {
+          "system": "Direct policy + SyncWorld imagination",
+          "model": "Claude Opus 5.5 (medium effort)",
+          "kind": "frontier: direct",
+          "value": "39.3%",
+          "setting": "15-task subset, 10 eps/task (59/150); oracle simulator previews 40.7%; not the full 120-task eval",
+          "measured_by": "Yang et al. (SyncWorld)",
+          "source": "syncworld"
+        },
+        {
+          "system": "Direct policy",
+          "model": "GPT-6.1 Sol (medium effort)",
+          "kind": "frontier: direct",
+          "value": "70.7%",
+          "setting": "same 15-task subset, 10 eps/task; + SyncWorld imagination 67.3%, + oracle previews 69.3%; not the full 120-task eval",
+          "measured_by": "Yang et al. (SyncWorld)",
+          "source": "syncworld"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it."
@@ -627,6 +672,105 @@
           "setting": "same 252 cells and aggregation as the tool-layer row",
           "measured_by": "Zhou et al. (RUAcc-3D)",
           "source": "ruacc-3d"
+        },
+        {
+          "system": "Robota-Harness (direct transfer)",
+          "model": "GPT-6.2 Astra (high); harness learned with Claude Opus 5.5",
+          "kind": "frontier: self-improving",
+          "value": "65.3% SR · task score 0.717",
+          "setting": "34-configuration subset, not the official 42-task eval: 27 of 42 tasks kept after the authors' physics review + 7 randomized variants = 34 configurations, 10 episodes each (340); layouts seen during development; native success criteria; no Astra-specific RSI; Astra without harness 40.0% / 0.474",
+          "measured_by": "NVIDIA (Robota-RSI)",
+          "source": "robota-rsi"
+        },
+        {
+          "system": "Robota-Harness",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: self-improving",
+          "value": "49.4% SR · task score 0.549",
+          "setting": "34-configuration subset, not the official 42-task eval: 27 of 42 tasks kept after the authors' physics review + 7 randomized variants = 34 configurations, 10 episodes each (340); layouts seen during development; native success criteria; pretrained harness 38.5%; Opus without harness 9.1% / 0.117",
+          "measured_by": "NVIDIA (Robota-RSI)",
+          "source": "robota-rsi"
+        },
+        {
+          "system": "No harness (PEAR prompt, per-arm EEF actions)",
+          "model": "GPT-6.2 Astra (high)",
+          "kind": "frontier: direct",
+          "value": "40.0% SR · task score 0.474",
+          "setting": "same 34-configuration subset, 340 episodes, local reproduction",
+          "measured_by": "NVIDIA (Robota-RSI)",
+          "source": "robota-rsi"
+        },
+        {
+          "system": "Kinex (Code-as-Skill)",
+          "model": "GPT-6.2 Astra (xhigh)",
+          "kind": "frontier: self-improving code",
+          "value": "79.76% SR",
+          "setting": "all 42 tasks x 2 layouts (seed 0) = 84 episodes, RGB only, stepped execution, official evaluator; library evolved across RoboDojo tasks; USD 1.55 per episode",
+          "measured_by": "Gao et al. (Kinex)",
+          "source": "kinex"
+        },
+        {
+          "system": "Kinex (Basic, raw primitives)",
+          "model": "GPT-6.2 Astra (xhigh)",
+          "kind": "frontier: agentic",
+          "value": "77.38% SR",
+          "setting": "same 84 episodes, empty library, zero-shot; USD 1.11 per episode; medium effort 47.62%",
+          "measured_by": "Gao et al. (Kinex)",
+          "source": "kinex"
+        },
+        {
+          "system": "OpenRUA (rerun)",
+          "model": "GPT-6.2 Astra (xhigh)",
+          "kind": "frontier: agentic",
+          "value": "75.00% SR",
+          "setting": "same 84 episodes, depth disabled; USD 2.72 per episode",
+          "measured_by": "Gao et al. (Kinex)",
+          "source": "kinex"
+        },
+        {
+          "system": "uni-robot-agent (rerun)",
+          "model": "GPT-6.2 Astra (xhigh)",
+          "kind": "frontier: agentic",
+          "value": "73.81% SR",
+          "setting": "same 84 episodes, RGB only; USD 5.31 per episode",
+          "measured_by": "Gao et al. (Kinex)",
+          "source": "kinex"
+        },
+        {
+          "system": "PreFlight (over frozen pi0.5)",
+          "model": "GPT-Astra-Medium",
+          "kind": "frontier over System 1",
+          "value": "52.41%",
+          "setting": "authors' run on all 54 configurations of the official catalog (Generalization 24 canonical/random variants, Memory 6, Precision 8, Long-Horizon 8, Open 8), 10 episodes each = 283/540 success; 50.43% (232/460) without Open; not an official leaderboard evaluation, no score reported",
+          "measured_by": "Meituan (PreFlight authors)",
+          "source": "preflight"
+        },
+        {
+          "system": "pi0.5 (native, frozen checkpoint)",
+          "model": "pi0.5",
+          "kind": "learned System 1",
+          "value": "10.00%",
+          "setting": "authors' matched run, same 54 configurations x 10 episodes = 54/540; not an official leaderboard evaluation",
+          "measured_by": "Meituan (PreFlight authors)",
+          "source": "preflight"
+        },
+        {
+          "system": "Code as DAgger (Ours+): π0.5 trained on expert + agent-program recovery data",
+          "model": "π0.5 (recovery programs written by GPT-6 Astra xhigh via Codex)",
+          "kind": "learned System 1",
+          "value": "59.3% SR · Score 61.9",
+          "setting": "6 tasks only (Pour Liquid into Cup, Stack Blocks, Push T, Stack Bowls, Sort Nesting Dolls, Make Toast) × Clean/Random, seed-2 layouts, 25 episodes per task and condition (300); 60k updates; not the official 42-task evaluation",
+          "measured_by": "Zhou et al. (Code as DAgger)",
+          "source": "code-as-dagger"
+        },
+        {
+          "system": "π0.5 (expert demonstrations only)",
+          "model": "π0.5",
+          "kind": "learned System 1",
+          "value": "25.7% SR · Score 28.5",
+          "setting": "same 6-task subset × Clean/Random, seed-2 layouts, 25 episodes per task and condition; 100 expert trajectories per task and condition, 20k updates",
+          "measured_by": "Zhou et al. (Code as DAgger)",
+          "source": "code-as-dagger"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -1262,6 +1406,15 @@
           "setting": "best effort level",
           "measured_by": "Espinola et al.",
           "source": "libero10-frontier"
+        },
+        {
+          "system": "No harness (PEAR prompt, EEF actions)",
+          "model": "Claude Opus 5.5 (high)",
+          "kind": "frontier: direct",
+          "value": "56% (28/50)",
+          "setting": "LIBERO-Long 10 tasks x 5 unseen initial states, USD 4 budget, official step limits; Opus 5.5 + Robota-Harness 80% (40/50)",
+          "measured_by": "NVIDIA (Robota-RSI)",
+          "source": "robota-rsi"
         }
       ],
       "note": "6 models × 3 effort levels, 1,800 episodes total; only the top two are quoted in the abstract."

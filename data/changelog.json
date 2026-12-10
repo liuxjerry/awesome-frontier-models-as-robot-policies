@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-10",
+    "added": [
+      "robota-rsi",
+      "kinex",
+      "physguide",
+      "preflight",
+      "agentmimic",
+      "syncworld",
+      "loopvln",
+      "agenthoi",
+      "code-as-dagger",
+      "hexashell-vla-monitor",
+      "patch-dont-retrain",
+      "flashrua"
+    ],
+    "updated": [],
+    "screened": 23,
+    "note": "Robota-RSI has a coding agent self-improve one shared robot harness with weights fixed, raising Claude Opus 5.5 from 9.1% to 49.4% on 34 RoboDojo configurations and GPT-6.2 Astra from 40.0% to 65.3% when transferred unchanged."
+  },
+  {
     "date": "2026-12-09",
     "added": [
       "thinking-faster",

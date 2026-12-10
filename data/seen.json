@@ -567,6 +567,11 @@
       "decision": "rejected",
       "note": "robot VLA/WAM, no frontier-model angle"
     },
+    "arxiv:2609.09155": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry syncworld (v2 adds frontier-policy results)"
+    },
     "arxiv:2609.10243": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -1727,6 +1732,11 @@
       "decision": "rejected",
       "note": "simulation asset dataset, no frontier-model policy"
     },
+    "arxiv:2611.33031": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "weight-space programming on CIFAR CNN, not embodied"
+    },
     "arxiv:2611.33133": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2317,6 +2327,11 @@
       "decision": "rejected",
       "note": "high-level skill selection (EB-ALFRED/Habitat), planner-style"
     },
+    "arxiv:2612.03306": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "borderline: open 27-30B VLMs answer questions via active perception; not frontier manipulation policy"
+    },
     "arxiv:2612.03411": {
       "date": "2026-12-04",
       "decision": "rejected",
@@ -2627,6 +2642,11 @@
       "decision": "added",
       "note": "-> entry bennufork"
     },
+    "arxiv:2612.07435": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry agenthoi"
+    },
     "arxiv:2612.07823": {
       "date": "2026-12-09",
       "decision": "rejected",
@@ -2671,6 +2691,11 @@
       "date": "2026-12-09",
       "decision": "rejected",
       "note": "borderline: VLA steering, agent model not named"
+    },
+    "arxiv:2612.08956": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry loopvln"
     },
     "arxiv:2612.09399": {
       "date": "2026-12-09",
@@ -2717,10 +2742,25 @@
       "decision": "rejected",
       "note": "game-trained agent is the policy, not frontier"
     },
+    "arxiv:2612.10240": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "borderline: GPT-6.1 Sol only grounds objects and checks success; contribution is a trained VLA"
+    },
+    "arxiv:2612.10332": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry code-as-dagger"
+    },
     "arxiv:2612.10357": {
       "date": "2026-12-09",
       "decision": "added",
       "note": "-> entry cario"
+    },
+    "arxiv:2612.10458": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry patch-dont-retrain"
     },
     "arxiv:2612.10501": {
       "date": "2026-12-09",
@@ -2756,6 +2796,66 @@
       "date": "2026-12-09",
       "decision": "rejected",
       "note": "weather model editing, not robotics"
+    },
+    "arxiv:2612.11851": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "world-model failure benchmark, no frontier policy"
+    },
+    "arxiv:2612.11933": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "weight-program runtime, not embodied"
+    },
+    "arxiv:2612.12289": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry agentmimic"
+    },
+    "arxiv:2612.12444": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "context-engineering guide, not robot control"
+    },
+    "arxiv:2612.12448": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry kinex"
+    },
+    "arxiv:2612.12494": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "video geometry model, not robot control"
+    },
+    "arxiv:2612.12633": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry hexashell-vla-monitor"
+    },
+    "arxiv:2612.12919": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry preflight"
+    },
+    "arxiv:2612.13193": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry robota-rsi"
+    },
+    "arxiv:2612.13239": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry physguide"
+    },
+    "arxiv:2612.13580": {
+      "date": "2026-12-10",
+      "decision": "added",
+      "note": "-> entry flashrua"
+    },
+    "arxiv:2612.13611": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "subtask annotation for VLAs, no frontier policy"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -2814,6 +2914,11 @@
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-09": {
       "date": "2026-12-09",
+      "decision": "noted",
+      "note": "AA-Robotics rows unchanged"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-10": {
+      "date": "2026-12-10",
       "decision": "noted",
       "note": "AA-Robotics rows unchanged"
     },
@@ -2962,6 +3067,11 @@
       "decision": "rejected",
       "note": "platform news, no frontier-model policy"
     },
+    "url:https://generalistai.com/blog/gen-1.6": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "robot foundation model, no frontier-model angle"
+    },
     "url:https://github.com/Elon-Jiang/robo-agent-bench": {
       "date": "2026-11-30",
       "decision": "added",
@@ -3102,6 +3212,11 @@
       "decision": "noted",
       "note": "frontier rows unchanged"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-10": {
+      "date": "2026-12-10",
+      "decision": "noted",
+      "note": "frontier rows unchanged"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
@@ -3114,6 +3229,11 @@
     },
     "url:https://robocurve.org#2026-12-09": {
       "date": "2026-12-09",
+      "decision": "noted",
+      "note": "RoboDojo-RC Tier 1 rows unchanged"
+    },
+    "url:https://robocurve.org#2026-12-10": {
+      "date": "2026-12-10",
       "decision": "noted",
       "note": "RoboDojo-RC Tier 1 rows unchanged"
     },
@@ -3186,6 +3306,11 @@
       "date": "2026-12-09",
       "decision": "noted",
       "note": "top unchanged (HexaShell* 89.80 / 87.52%); WorldScape-R²SI identified as R²SI preview"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-10": {
+      "date": "2026-12-10",
+      "decision": "noted",
+      "note": "no news since 12-07; top unchanged (HexaShell* 89.80 / 87.52%)"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#BennuFork": {
       "date": "2026-12-08",
@@ -3286,6 +3411,11 @@
       "date": "2026-12-02",
       "decision": "rejected",
       "note": "secondary news, CEO claim, no numbers"
+    },
+    "url:https://skild.ai/blogs/self-improvement-physical-world": {
+      "date": "2026-12-10",
+      "decision": "rejected",
+      "note": "RL post-training of learned policy, no frontier model"
     },
     "url:https://spectrum.ieee.org/agentic-robotics": {
       "date": "2026-11-29",
