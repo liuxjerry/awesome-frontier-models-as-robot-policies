@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-11",
+    "added": [
+      "silos-0",
+      "robot-daily-exam",
+      "mobilerua",
+      "pyrua-dex",
+      "dataset-as-policy",
+      "specrua",
+      "robolive",
+      "cap-safe",
+      "phycoder",
+      "edit-weight-space",
+      "roboexam",
+      "roboescape-dual"
+    ],
+    "updated": [
+      "flashrua"
+    ],
+    "screened": 38,
+    "note": "TabTabTab's silos-0, an off-the-shelf GPT-6.1 Sol driving analytic motion tools with no trained weights, now tops the RoboLab-120 leaderboard at 89.2% (1,070/1,200), ahead of AMP1's 86.0%."
+  },
+  {
     "date": "2026-12-10",
     "added": [
       "robota-rsi",
