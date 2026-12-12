@@ -108,7 +108,7 @@
         },
         {
           "system": "SenseNova-RoboRSI",
-          "model": "GPT-6-Astra (per Embo-Harness)",
+          "model": "GPT-6-Astra (Max; board metadata: Codex with the SenseNova RoboRSI interface)",
           "kind": "frontier: self-improving",
           "value": "57.1%",
           "setting": "685 / 1200, 10 eps/task; leaderboard Score 69.9",
@@ -120,7 +120,7 @@
           "model": "LWM",
           "kind": "learned System 1",
           "value": "51.0%",
-          "setting": "1531 / 3000, 25 eps/task; leaderboard Score 65.3; best learned policy on the board",
+          "setting": "1531 / 3000, 25 eps/task; leaderboard Score 65.3",
           "measured_by": "RoboLab leaderboard",
           "source": "robolab"
         },
@@ -267,6 +267,78 @@
           "setting": "1070 / 1200, 10 eps/task; leaderboard Score 94.4; up to 200 model calls/episode; modified gripper physics",
           "measured_by": "RoboLab leaderboard",
           "source": "silos-0"
+        },
+        {
+          "system": "Zero-shot LLM (real-time clock)",
+          "model": "GPT-6 Astra (medium reasoning)",
+          "kind": "frontier: direct",
+          "value": "0.6%",
+          "setting": "120 tasks × 3 eps (360 runs), 30 s physics clock keeps running during API calls; PhAIL public board (its live board shows RoboLab subtask score 7.0 instead)",
+          "measured_by": "Positronic Robotics (PhAIL)",
+          "source": "phail"
+        },
+        {
+          "system": "Zero-shot LLM (paused clock)",
+          "model": "GPT-6 Astra (medium reasoning)",
+          "kind": "frontier: direct",
+          "value": "48.9%",
+          "setting": "same 3-run board with the simulation clock paused during inference",
+          "measured_by": "Positronic Robotics (PhAIL)",
+          "source": "phail"
+        },
+        {
+          "system": "Praxis-1",
+          "model": "video-backbone policy",
+          "kind": "learned System 1",
+          "value": "40.7%",
+          "setting": "120 tasks × 10 eps (1,200 runs), real-time; best of the eight reactive policies in PhAIL's sweep",
+          "measured_by": "Positronic Robotics (PhAIL)",
+          "source": "phail"
+        },
+        {
+          "system": "π0.5",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "24.8%",
+          "setting": "120 tasks × 10 eps (1,200 runs), real-time",
+          "measured_by": "Positronic Robotics (PhAIL)",
+          "source": "phail"
+        },
+        {
+          "system": "PyRUA-Coder 1.0",
+          "model": "Qwen3.8-27B (distilled from GPT-6 Astra traces + GRPO)",
+          "kind": "open model: post-trained agentic",
+          "value": "61.2%",
+          "setting": "unseen benchmark, 120 tasks x 2 seeds (240 episodes); SFT only 52.5%; base model in same harness 20.0%",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
+        },
+        {
+          "system": "TG-WGI-RSI (X-Humanoid)",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "61.0%",
+          "setting": "1830 / 3000, 25 eps/task; leaderboard Score 75.1; new entry (RFM track), best learned policy on the board as of 2026-12-12",
+          "measured_by": "RoboLab leaderboard",
+          "source": "robolab"
+        },
+        {
+          "system": "FLUX-mimic-x",
+          "model": "WAM",
+          "kind": "learned System 1",
+          "value": "54.6%",
+          "setting": "1638 / 3000, 25 eps/task; leaderboard Score 67.4; new entry",
+          "measured_by": "RoboLab leaderboard",
+          "source": "robolab"
+        },
+        {
+          "system": "Praxis-1",
+          "model": "world action model",
+          "kind": "learned System 1",
+          "value": "46.2%",
+          "setting": "555 / 1200, 10 eps/task; new entry",
+          "measured_by": "RoboLab leaderboard",
+          "source": "robolab"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."
@@ -780,6 +852,60 @@
           "setting": "same 6-task subset × Clean/Random, seed-2 layouts, 25 episodes per task and condition; 100 expert trajectories per task and condition, 20k updates",
           "measured_by": "Zhou et al. (Code as DAgger)",
           "source": "code-as-dagger"
+        },
+        {
+          "system": "PyRUA-Coder 1.0",
+          "model": "Qwen3.8-27B (distilled from GPT-6 Astra traces + GRPO)",
+          "kind": "open model: post-trained agentic",
+          "value": "34.1% SR",
+          "setting": "authors' run, 54 tasks x 5 unseen layouts (270 episodes), in-domain (RoboDojo used in training); GPT-6 Astra (high) in the same harness 46.7%, 53.0% at max effort; not the official leaderboard protocol",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
+        },
+        {
+          "system": "Steer-S1 (S2+S1)",
+          "model": "GPT-6.1 Terra (medium) + Steer-S1 WAM",
+          "kind": "frontier over System 1",
+          "value": "34.24% SR · Score 41.67",
+          "setting": "full benchmark, five categories equal-weighted incl. Open; episodes per task not stated; Steer-S1 fine-tuned on RoboDojo data; baselines copied from official leaderboard (VPP2 32.26%, direct GPT-6 Astra 22.48%)",
+          "measured_by": "Yu et al. (Steer-S1)",
+          "source": "steer-s1"
+        },
+        {
+          "system": "Direct control",
+          "model": "GPT-6.1 Terra (medium)",
+          "kind": "frontier: direct",
+          "value": "0.0% SR · Score 6.50",
+          "setting": "10-task subset × 5 cases (50 episodes, seed 0, Galbot Team case selection); EEF targets to local motion planner; 20.22M tokens and 118 min per episode",
+          "measured_by": "Yu et al. (Steer-S1)",
+          "source": "steer-s1"
+        },
+        {
+          "system": "Steer-S1 (S2+S1)",
+          "model": "GPT-6.1 Terra (medium) + Steer-S1",
+          "kind": "frontier over System 1",
+          "value": "34.0% SR · Score 45.60",
+          "setting": "same 10-task, 50-case subset, matched effort/observations; 0.69M tokens and 5.3 min per episode",
+          "measured_by": "Yu et al. (Steer-S1)",
+          "source": "steer-s1"
+        },
+        {
+          "system": "Direct control",
+          "model": "GPT-6 Astra (xhigh)",
+          "kind": "frontier: direct",
+          "value": "26.0% SR · Score 37.81",
+          "setting": "same 10-task, 50-case subset; number taken from Galbot Team, not rerun; 22.65M tokens and 179 min per episode",
+          "measured_by": "Galbot Team (as reported by Yu et al.)",
+          "source": "steer-s1"
+        },
+        {
+          "system": "Steer-S1 (S2+S1)",
+          "model": "GPT-6 Astra (xhigh) + Steer-S1",
+          "kind": "frontier over System 1",
+          "value": "42.0% SR · Score 57.50",
+          "setting": "same 10-task, 50-case subset; 0.89M tokens and 18.7 min per episode",
+          "measured_by": "Yu et al. (Steer-S1)",
+          "source": "steer-s1"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -1157,6 +1283,42 @@
           "setting": "zero-shot macro success, pure-URDF interface; 3.08 mean rounds per win; trial counts not reported",
           "measured_by": "Phycoder authors (Tsinghua / Manifold AI)",
           "source": "phycoder"
+        },
+        {
+          "system": "PyRUA-Coder 1.0",
+          "model": "Qwen3.8-27B (distilled from GPT-6 Astra traces + GRPO)",
+          "kind": "open model: post-trained agentic",
+          "value": "80.6%",
+          "setting": "counterfactual LIBERO-PRO, 160 tasks x 5 trials (800 episodes), in-domain simulator",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
+        },
+        {
+          "system": "GPT-6 Astra in PyRUA-Coder harness",
+          "model": "GPT-6 Astra (max effort)",
+          "kind": "frontier: agentic",
+          "value": "79.1%",
+          "setting": "same counterfactual LIBERO-PRO set and full harness (SAM 3, depth, calibration); 5.1k tokens/episode; 69.3% at high effort",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
+        },
+        {
+          "system": "GPT-6.2 Astra in PyRUA-Coder harness",
+          "model": "GPT-6.2 Astra (high effort)",
+          "kind": "frontier: agentic",
+          "value": "81.8%",
+          "setting": "same counterfactual LIBERO-PRO set, full harness; 77.6% with uncalibrated RGB only",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
+        },
+        {
+          "system": "EEF as Action (PEAR protocol)",
+          "model": "GPT-6 Astra (max effort)",
+          "kind": "frontier: direct",
+          "value": "73.1%",
+          "setting": "same counterfactual LIBERO-PRO set, PEAR's direct end-effector protocol, 21.2k tokens/episode",
+          "measured_by": "Si et al. (PyRUA-Coder)",
+          "source": "pyrua-coder"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."

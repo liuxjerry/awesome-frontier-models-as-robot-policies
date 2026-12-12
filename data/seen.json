@@ -552,6 +552,11 @@
       "decision": "rejected",
       "note": "aerial manipulation benchmark for learned policies"
     },
+    "arxiv:2609.01404": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: frontier MLLMs fly drones directly (DroneCATS), not manipulation; Sept backfill"
+    },
     "arxiv:2609.06823": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -2107,6 +2112,11 @@
       "decision": "rejected",
       "note": "weight repair for simulation-based inference, not embodied"
     },
+    "arxiv:2611.41314": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: coding agents reconstruct sim scenes, not the policy"
+    },
     "arxiv:2611.41406": {
       "date": "2026-12-02",
       "decision": "added",
@@ -2792,6 +2802,11 @@
       "decision": "added",
       "note": "-> entry robodeliberator"
     },
+    "arxiv:2612.10606": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry agentdexspan"
+    },
     "arxiv:2612.11024": {
       "date": "2026-12-09",
       "decision": "added",
@@ -2912,6 +2927,16 @@
       "decision": "rejected",
       "note": "weight-space programming on clinical models, not robotics"
     },
+    "arxiv:2612.13810": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry hy-embodied-apexio (borderline: mostly in-house stack)"
+    },
+    "arxiv:2612.13848": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry ape-progress-estimation (borderline: VLM only monitors)"
+    },
     "arxiv:2612.13899": {
       "date": "2026-12-11",
       "decision": "added",
@@ -2987,6 +3012,11 @@
       "decision": "added",
       "note": "-> entry roboexam"
     },
+    "arxiv:2612.15277": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry steer-s1"
+    },
     "arxiv:2612.15352": {
       "date": "2026-12-11",
       "decision": "added",
@@ -3011,6 +3041,61 @@
       "date": "2026-12-11",
       "decision": "rejected",
       "note": "borderline: coding agent writes evaluators; scored policies are learned, no frontier policy"
+    },
+    "arxiv:2612.15908": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "weight-space programming on LLMs, not embodied"
+    },
+    "arxiv:2612.16223": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: VLMs only ground targets offline; analytic corrector"
+    },
+    "arxiv:2612.16356": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: robot-fine-tuned 4B VLA, no frontier model as policy or teacher"
+    },
+    "arxiv:2612.16385": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: driving policy weight editing, not robot policy"
+    },
+    "arxiv:2612.16633": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry phail"
+    },
+    "arxiv:2612.16657": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "image-generation weight editing, not embodied"
+    },
+    "arxiv:2612.16706": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry alter-learn-then-edit (borderline: agent no better than simple rule)"
+    },
+    "arxiv:2612.17072": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry opensauce"
+    },
+    "arxiv:2612.17172": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry pyrua-coder"
+    },
+    "arxiv:2612.17230": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "weight-space misuse taxonomy, not embodied"
+    },
+    "arxiv:2612.17342": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "metric depth estimation, not robot policy"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -3041,6 +3126,11 @@
       "date": "2026-12-11",
       "decision": "noted",
       "note": "retitled; title fixed, v2 results appended to summary"
+    },
+    "update:2612.13580:v3": {
+      "date": "2026-12-12",
+      "decision": "noted",
+      "note": "retitled v3; title synced, summary appended"
     },
     "url:https://aiweekly.co/alerts/auriga-harness-tops-robodojo-at-577-doubles-baseline": {
       "date": "2026-12-05",
@@ -3102,6 +3192,16 @@
       "decision": "noted",
       "note": "unchanged since 2026-12-01"
     },
+    "url:https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
+    },
+    "url:https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
+    },
     "url:https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol": {
       "date": "2026-11-26",
       "decision": "noted",
@@ -3147,6 +3247,11 @@
       "decision": "rejected",
       "note": "world action model, no frontier LLM, secondary"
     },
+    "url:https://bytebrief.ai/article/8a86ecd9d3c5928546125a01edb7e033a4759715abcdaeb2c52693ce04faef56": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "learned VLA (TG-WGI-RSI), secondary; row added via RoboLab board"
+    },
     "url:https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/": {
       "date": "2026-11-27",
       "decision": "rejected",
@@ -3176,6 +3281,16 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "borderline: trained VLA, no System1/System2 framing"
+    },
+    "url:https://deploymentsafety.openai.com/gpt-6-3-astra": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
+    },
+    "url:https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "AV safety eval, not robot policy"
     },
     "url:https://developer.nvidia.com/blog/using-ai-agents-to-teach-robots-like-microduck-to-walk-in-simulation/": {
       "date": "2026-12-01",
@@ -3287,6 +3402,11 @@
       "decision": "rejected",
       "note": "software-agent adapters, not embodied"
     },
+    "url:https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
+    },
     "url:https://huggingface.co/blog/lerobot-release-v060": {
       "date": "2026-12-02",
       "decision": "rejected",
@@ -3327,6 +3447,21 @@
       "decision": "rejected",
       "note": "unsourced blog"
     },
+    "url:https://openai.com/index/introducing-gpt-6-3-astra/": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
+    },
+    "url:https://pandaily.com/x-humanoid-tg-wgi-rsi-nvidia-robolab-robot-foundation-model-track": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "learned VLA, secondary; row added via RoboLab board"
+    },
+    "url:https://papers.robocurve.org/abs/safety-refusal": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: embodied safety-refusal study, models unnamed"
+    },
     "url:https://papers.robocurve.org/robospoof": {
       "date": "2026-11-26",
       "decision": "added",
@@ -3346,6 +3481,11 @@
       "date": "2026-12-04",
       "decision": "rejected",
       "note": "Poke-Aurora WAM, no frontier angle; row added to robodojo-rc-tier1"
+    },
+    "url:https://ponyo2024.github.io/robot-leaderboard": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
     },
     "url:https://research.nvidia.com/labs/gear/gr00t-2": {
       "date": "2026-11-29",
@@ -3451,6 +3591,16 @@
       "date": "2026-11-24",
       "decision": "added",
       "note": "-> entry codex-vs-inspect-robots (added by hand)"
+    },
+    "url:https://robocurve.org/blog/six-easy-tasks/": {
+      "date": "2026-12-12",
+      "decision": "added",
+      "note": "-> entry six-easy-tasks"
+    },
+    "url:https://robocurve.org/rci/": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "borderline: capability-index essay, Oct, no new robot results"
     },
     "url:https://robocurve.org/roboharm/": {
       "date": "2026-11-26",
@@ -3622,6 +3772,11 @@
       "decision": "rejected",
       "note": "voice assistant demo, no task definition"
     },
+    "url:https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "robot foundation model, no frontier angle, secondary"
+    },
     "url:https://theaiinsider.tech/2026/11/24/china-physical-ai-roundup-simplexity-robotics-raises-100m-pre-a-plus-x-square-model-oymotion-and-agibot-deployment/": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -3681,6 +3836,11 @@
       "date": "2026-11-29",
       "decision": "added",
       "note": "-> entry project-fetch-2"
+    },
+    "url:https://www.anthropic.com/news/risk-report-updates": {
+      "date": "2026-12-12",
+      "decision": "rejected",
+      "note": "no robot-policy content"
     },
     "url:https://www.besthub.dev/articles/q0-preview-tops-fable-5-2-using-old-claude-opus-5-5-via-agent-not-vla-wam-925ee7b1a49e": {
       "date": "2026-11-22",

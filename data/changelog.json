@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-12",
+    "added": [
+      "phail",
+      "pyrua-coder",
+      "steer-s1",
+      "opensauce",
+      "agentdexspan",
+      "alter-learn-then-edit",
+      "ape-progress-estimation",
+      "hy-embodied-apexio",
+      "six-easy-tasks"
+    ],
+    "updated": [
+      "flashrua"
+    ],
+    "screened": 31,
+    "note": "PhAIL, a real-robot benchmark on 289 DROID tasks, puts zero-shot GPT-6.2 Astra (81.1%) ahead of every VLA and world-action model, while every autonomous system stays at or below 37% on multi-step tasks."
+  },
+  {
     "date": "2026-12-11",
     "added": [
       "silos-0",
