@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-13",
+    "added": [
+      "roboeden",
+      "loopros",
+      "bodyharness",
+      "reveal-inhand",
+      "physhow",
+      "vase-test",
+      "pace-embodied-priors",
+      "robot-intelligence-index",
+      "vla-iclr-2027-state"
+    ],
+    "updated": [
+      "six-easy-tasks"
+    ],
+    "screened": 35,
+    "note": "PhysHow turns written how-to guides into verified simulation tasks on which frontier agentic policies reach at most 28.9% success, while GPT-6.3 Astra posts the first successes on Six Easy Tasks (2 of 120, all on the bottle task)."
+  },
+  {
     "date": "2026-12-12",
     "added": [
       "phail",

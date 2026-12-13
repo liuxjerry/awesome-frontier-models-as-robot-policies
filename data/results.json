@@ -906,6 +906,15 @@
           "setting": "same 10-task, 50-case subset; 0.89M tokens and 18.7 min per episode",
           "measured_by": "Yu et al. (Steer-S1)",
           "source": "steer-s1"
+        },
+        {
+          "system": "LoopROS",
+          "model": "frozen frontier agent (GPT-6 Astra implied)",
+          "kind": "frontier: self-improving",
+          "value": "80.33% SR · Score 83.88",
+          "setting": "authors' run, 42 tasks × 10 from selected historical batches incl. replacement attempts; demonstrations required; not on the official leaderboard",
+          "measured_by": "Suo et al. (LoopROS)",
+          "source": "loopros"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
