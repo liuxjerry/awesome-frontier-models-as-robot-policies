@@ -787,6 +787,11 @@
       "decision": "rejected",
       "note": "robot VLA/WAM, no frontier-model angle"
     },
+    "arxiv:2610.00613": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "2D grid-world LLM agent, not embodied robot"
+    },
     "arxiv:2610.02840": {
       "date": "2026-11-25",
       "decision": "rejected",
@@ -1021,6 +1026,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "no frontier model; rule-based planner over VLAs"
+    },
+    "arxiv:2610.28280": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "3D scene arrangement model, not a robot policy"
     },
     "arxiv:2610.28882": {
       "date": "2026-11-26",
@@ -2997,6 +3007,11 @@
       "decision": "added",
       "note": "-> entry edit-weight-space"
     },
+    "arxiv:2612.14455": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "embodiment interface for VLAs/WAMs, no frontier model"
+    },
     "arxiv:2612.14488": {
       "date": "2026-12-13",
       "decision": "rejected",
@@ -3122,6 +3137,11 @@
       "decision": "rejected",
       "note": "frozen-VLA tooling, no frontier model"
     },
+    "arxiv:2612.16165": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "VLM task planner with safety memory, planner not policy"
+    },
     "arxiv:2612.16223": {
       "date": "2026-12-12",
       "decision": "rejected",
@@ -3181,6 +3201,11 @@
       "date": "2026-12-12",
       "decision": "added",
       "note": "-> entry alter-learn-then-edit (borderline: agent no better than simple rule)"
+    },
+    "arxiv:2612.16773": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "multi-UAV scheduling, LLM modulates planner utility, not manipulation policy"
     },
     "arxiv:2612.16809": {
       "date": "2026-12-13",
@@ -3277,6 +3302,11 @@
       "decision": "added",
       "note": "-> entry hhh-robots"
     },
+    "url:https://allenai.github.io/vla-evaluation-harness/leaderboard": {
+      "date": "2026-12-14",
+      "decision": "rejected",
+      "note": "VLA-only results aggregator, no frontier-model rows"
+    },
     "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-03": {
       "date": "2026-12-03",
       "decision": "noted",
@@ -3309,6 +3339,11 @@
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-13": {
       "date": "2026-12-13",
+      "decision": "noted",
+      "note": "rows unchanged"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-14": {
+      "date": "2026-12-14",
       "decision": "noted",
       "note": "rows unchanged"
     },
@@ -3677,6 +3712,11 @@
       "decision": "noted",
       "note": "frontier rows and top unchanged (silos-0 89.2%)"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-14": {
+      "date": "2026-12-14",
+      "decision": "noted",
+      "note": "frontier rows and top unchanged (silos-0 89.2%)"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
@@ -3739,6 +3779,11 @@
     },
     "url:https://robocurve.org/#2026-12-13": {
       "date": "2026-12-13",
+      "decision": "noted",
+      "note": "RoboDojo-RC Tier 1 rows unchanged"
+    },
+    "url:https://robocurve.org/#2026-12-14": {
+      "date": "2026-12-14",
       "decision": "noted",
       "note": "RoboDojo-RC Tier 1 rows unchanged"
     },
@@ -3809,6 +3854,11 @@
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-13": {
       "date": "2026-12-13",
+      "decision": "noted",
+      "note": "no news since 12-10; top unchanged (HexaShell* 89.80 / 87.52%)"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-14": {
+      "date": "2026-12-14",
       "decision": "noted",
       "note": "no news since 12-10; top unchanged (HexaShell* 89.80 / 87.52%)"
     },
