@@ -1817,6 +1817,11 @@
       "decision": "rejected",
       "note": "RTL generation, not embodied"
     },
+    "arxiv:2611.34115": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry simpleuav"
+    },
     "arxiv:2611.34257": {
       "date": "2026-11-27",
       "decision": "rejected",
@@ -3252,6 +3257,71 @@
       "decision": "rejected",
       "note": "metric depth estimation, not robot policy"
     },
+    "arxiv:2612.17522": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry starroboeval"
+    },
+    "arxiv:2612.17541": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "VLA timing benchmark, no frontier-model angle"
+    },
+    "arxiv:2612.17692": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "skill planner speedup, no frontier model"
+    },
+    "arxiv:2612.17745": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "latent-action VLA, no frontier-model angle"
+    },
+    "arxiv:2612.17806": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry wsp-sim2real"
+    },
+    "arxiv:2612.17823": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "weight editing of text classifiers, not embodied"
+    },
+    "arxiv:2612.18079": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "robot VLA, no frontier-model angle"
+    },
+    "arxiv:2612.18192": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "borderline: mostly game agents; RoboCasa part is state-based RL under a planner harness"
+    },
+    "arxiv:2612.18550": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "simulation platform, no frontier-model policy"
+    },
+    "arxiv:2612.18627": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry lento"
+    },
+    "arxiv:2612.18668": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry thinker-rsi"
+    },
+    "arxiv:2612.19032": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry vta"
+    },
+    "arxiv:2612.19034": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry plami"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -3306,6 +3376,11 @@
       "date": "2026-12-14",
       "decision": "rejected",
       "note": "VLA-only results aggregator, no frontier-model rows"
+    },
+    "url:https://alphasignal.ai/news/unitree-robotskills-lets-ai-agents-control-physical-robots-without-training": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "secondary coverage of Unitree RobotSkills"
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-03": {
       "date": "2026-12-03",
@@ -3406,6 +3481,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "world model, not robot control"
+    },
+    "url:https://blog.pebblous.ai/blog/weekly-physical-ai-2026-12-11/en/": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "secondary roundup, VLA pilot without frontier angle"
     },
     "url:https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": {
       "date": "2026-12-02",
@@ -3542,6 +3622,11 @@
       "decision": "rejected",
       "note": "borderline: Codex skill repo, no release date, single-task results"
     },
+    "url:https://github.com/Hebbian-Robotics/rua": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "toolkit, undated, no evaluation"
+    },
     "url:https://github.com/Imhongyu/RoboFrontier": {
       "date": "2026-12-13",
       "decision": "rejected",
@@ -3556,6 +3641,16 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "borderline: Q0-Preview adapter, model not named; leaderboard 74.2/68.87 starred"
+    },
+    "url:https://github.com/hud-evals/rua": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "alpha toolkit, undated, no evaluation"
+    },
+    "url:https://github.com/unitreerobotics/unitree_robotskills": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "borderline: Unitree agent-skill library for frontier agents on real humanoids, demos only, no success numbers"
     },
     "url:https://globenewswire.com/news-release/2026/11/23/3408046/0/en/x-square-robot-introduces-wall-oss-1-0-understand-more-act-better-a-native-foundation-model-for-the-physical-world.html": {
       "date": "2026-11-27",
@@ -3591,6 +3686,11 @@
       "date": "2026-12-02",
       "decision": "rejected",
       "note": "learned policies release, no frontier-model control"
+    },
+    "url:https://interestingengineering.com/ai-robotics/openai-gpt-6-3-astra-native-audio-video": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "secondary launch news, no robot-policy content"
     },
     "url:https://itcanthink.substack.com/p/what-do-robotics-leaderboards-tell": {
       "date": "2026-11-26",
@@ -3631,6 +3731,21 @@
       "date": "2026-12-12",
       "decision": "rejected",
       "note": "no robot-policy content"
+    },
+    "url:https://openai.com/index/meet-skydive/": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "desktop computer-use, not embodied"
+    },
+    "url:https://openmoss.ai/OpenETA/": {
+      "date": "2026-12-15",
+      "decision": "added",
+      "note": "-> entry eta0"
+    },
+    "url:https://pandaily.com/shanghai-innovation-institute-openeta-eta0-27b-embodied-agent-model": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "secondary coverage of ETA0; primary used"
     },
     "url:https://pandaily.com/x-humanoid-tg-wgi-rsi-nvidia-robolab-robot-foundation-model-track": {
       "date": "2026-12-12",
@@ -3887,6 +4002,11 @@
       "decision": "rejected",
       "note": "WAM leaderboard row, no frontier model"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#HarnessVLA-2026-12-14": {
+      "date": "2026-12-15",
+      "decision": "noted",
+      "note": "row added to robodojo-sim under harness-vla"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#HexaShell": {
       "date": "2026-12-01",
       "decision": "added",
@@ -4136,6 +4256,11 @@
       "date": "2026-11-29",
       "decision": "rejected",
       "note": "borderline: Aug essay, frontier-models-could-control-robots argument, excerpt only, no numbers"
+    },
+    "url:https://www.tokenpost.com/news/technology/74005": {
+      "date": "2026-12-15",
+      "decision": "rejected",
+      "note": "secondary news, no primary source or numbers"
     },
     "url:https://www.vals.ai/benchmarks/robo_bench": {
       "date": "2026-12-03",

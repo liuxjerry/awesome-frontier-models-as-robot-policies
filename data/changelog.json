@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-15",
+    "added": [
+      "starroboeval",
+      "lento",
+      "plami",
+      "thinker-rsi",
+      "vta",
+      "simpleuav",
+      "wsp-sim2real",
+      "eta0"
+    ],
+    "updated": [
+      "harness-vla",
+      "roboverify"
+    ],
+    "screened": 27,
+    "note": "starRoboEval runs GPT-6-Astra with one prompt across 14 simulation benchmarks with simulator internals walled off, and it falls below the published reference on 11 of 12, including 20.0% vs 68.9% on RoboDojo."
+  },
+  {
     "date": "2026-12-13",
     "added": [
       "roboeden",

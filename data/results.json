@@ -339,6 +339,24 @@
           "setting": "555 / 1200, 10 eps/task; new entry",
           "measured_by": "RoboLab leaderboard",
           "source": "robolab"
+        },
+        {
+          "system": "Lento 1.0",
+          "model": "Qwen3.8-27B (SFT on sim trajectories, open)",
+          "kind": "open model: post-trained agentic",
+          "value": "55.50%",
+          "setting": "authors' harness, zero-shot (no RoboLab data in training), three seeds; episodes per task not stated",
+          "measured_by": "Zhang et al. (Lento)",
+          "source": "lento"
+        },
+        {
+          "system": "Unconstrained agent (Lento's harness)",
+          "model": "GPT-6 Astra (low effort)",
+          "kind": "frontier: agentic",
+          "value": "63.89%",
+          "setting": "same harness and seeds as the Lento row, low reasoning effort",
+          "measured_by": "Zhang et al. (Lento)",
+          "source": "lento"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."
@@ -915,6 +933,33 @@
           "setting": "authors' run, 42 tasks × 10 from selected historical batches incl. replacement attempts; demonstrations required; not on the official leaderboard",
           "measured_by": "Suo et al. (LoopROS)",
           "source": "loopros"
+        },
+        {
+          "system": "Native GPT-6-Astra Policy (starRoboEval)",
+          "model": "GPT-6 Astra (high)",
+          "kind": "frontier: direct",
+          "value": "20.00% SR · Score 26.4",
+          "setting": "42 tasks × 5 layouts (210 episodes; one errored case counted as failure); native numeric actions, same prompt on 14 benchmarks, simulator internals walled off; score mean over 209 scored cases",
+          "measured_by": "StarVLA Community (starRoboEval)",
+          "source": "starroboeval"
+        },
+        {
+          "system": "Thinker-RSI (RGB-D review, before RSI)",
+          "model": "GPT-6 Astra (high) + π0.5 + Thinker-WM",
+          "kind": "frontier over System 1",
+          "value": "45%",
+          "setting": "10-task subset × 10 trials (100), not the official eval; ≤60 Astra calls per episode; standalone VLA 25%, direct Astra control 13%",
+          "measured_by": "UBTECH (Thinker-RSI)",
+          "source": "thinker-rsi"
+        },
+        {
+          "system": "HarnessVLA*",
+          "model": "not stated on the board (closed-source planner) + VPP2 WAM",
+          "kind": "frontier over System 1",
+          "value": "71.81% SR · Score 76.85",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), added 2026-12-14; starred: hardcoded official step limits guiding chunk selection, and task-routed pre-evaluation memory and raw action recipes from seed-0 exploration with native-success feedback",
+          "measured_by": "RoboDojo leaderboard (contributed by RPent Team)",
+          "source": "harness-vla"
         }
       ],
       "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -1667,6 +1712,15 @@
           "setting": "LIBERO-Long; RL-trained open model emitting 6-DoF waypoint chunks; held-out initial states disjoint from training; trained jointly on all 40 LIBERO tasks; trial counts not reported",
           "measured_by": "Phycoder authors (Tsinghua / Manifold AI)",
           "source": "phycoder"
+        },
+        {
+          "system": "Native GPT-6-Astra Policy (starRoboEval)",
+          "model": "GPT-6 Astra (high)",
+          "kind": "frontier: direct",
+          "value": "26.0% (13/50)",
+          "setting": "LIBERO-Long 10 tasks × 5 initial states; benchmark-native numeric actions, up to five controls per call, no benchmark-specific tuning",
+          "measured_by": "StarVLA Community (starRoboEval)",
+          "source": "starroboeval"
         }
       ],
       "note": "6 models × 3 effort levels, 1,800 episodes total; only the top two are quoted in the abstract."
