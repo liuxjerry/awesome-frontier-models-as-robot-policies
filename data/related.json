@@ -1,11 +1,11 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-15.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-16.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 344,
-      "pushed": "2026-12-14",
+      "stars": 347,
+      "pushed": "2026-12-15",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
@@ -18,15 +18,15 @@
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
-      "stars": 1258,
+      "stars": 1259,
       "pushed": "2026-12-14",
       "angle": "GPT-6 Astra only; mostly case-by-case demos (X / RedNote)."
     },
     {
       "name": "showlab/Awesome-Multimodal-Embodied-Agent",
       "url": "https://github.com/showlab/Awesome-Multimodal-Embodied-Agent",
-      "stars": 301,
-      "pushed": "2026-12-13",
+      "stars": 285,
+      "pushed": "2026-12-15",
       "angle": "Paper list behind Show Lab's computer-use → robot-use survey."
     },
     {
@@ -47,7 +47,7 @@
       "name": "tantansir/llm-for-robot-control",
       "url": "https://github.com/tantansir/llm-for-robot-control",
       "stars": 2,
-      "pushed": "2026-12-10",
+      "pushed": "2026-12-15",
       "angle": "Survey catalog of ~220 systems organized by action interface."
     },
     {
@@ -67,14 +67,14 @@
     {
       "name": "GT-RIPL/Awesome-LLM-Robotics",
       "url": "https://github.com/GT-RIPL/Awesome-LLM-Robotics",
-      "stars": 4514,
+      "stars": 4515,
       "pushed": "2026-10-29",
       "angle": "The classic broad LLM-for-robotics list."
     },
     {
       "name": "zchoi/Awesome-Embodied-Robotics-and-Agent",
       "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
-      "stars": 1936,
+      "stars": 1938,
       "pushed": "2026-12-14",
       "angle": "Broad embodied AI with LLMs."
     },
@@ -82,7 +82,7 @@
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 13,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
