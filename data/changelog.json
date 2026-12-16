@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-16",
+    "added": [
+      "uni-stereox",
+      "currentdojo",
+      "priora",
+      "atomharness",
+      "emerge-harness",
+      "self-shot",
+      "auto-insert",
+      "spar",
+      "one-more-look",
+      "mllm-active-perception",
+      "turborua",
+      "apxinf-race"
+    ],
+    "updated": [],
+    "screened": 33,
+    "note": "CurrentDojo scores eight frontier LLMs on 18 real tasks across arms, a G1 humanoid and dexterous hands, and the ranking flips off the tabletop: Gemini 4 Neon leads fixed-base arms (64.4 vs 56.5 mean progress) while GPT-6.2 Astra leads the humanoid 87.3 vs 36.3."
+  },
+  {
     "date": "2026-12-15",
     "added": [
       "starroboeval",

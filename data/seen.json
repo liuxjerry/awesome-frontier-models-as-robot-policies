@@ -3292,10 +3292,20 @@
       "decision": "rejected",
       "note": "robot VLA, no frontier-model angle"
     },
+    "arxiv:2612.18100": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "egocentric hand-object data generation, not a robot policy"
+    },
     "arxiv:2612.18192": {
       "date": "2026-12-15",
       "decision": "rejected",
       "note": "borderline: mostly game agents; RoboCasa part is state-based RL under a planner harness"
+    },
+    "arxiv:2612.18240": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry one-more-look"
     },
     "arxiv:2612.18550": {
       "date": "2026-12-15",
@@ -3321,6 +3331,131 @@
       "date": "2026-12-15",
       "decision": "added",
       "note": "-> entry plami"
+    },
+    "arxiv:2612.19314": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "reward model for VLA"
+    },
+    "arxiv:2612.19473": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "quadruped navigation, no LLM"
+    },
+    "arxiv:2612.19531": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry currentdojo"
+    },
+    "arxiv:2612.19615": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "multi-robot task-graph planner, open-loop"
+    },
+    "arxiv:2612.19756": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "fine-tuned LLaMA planner, no frontier policy"
+    },
+    "arxiv:2612.19868": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "concept paper, no task success criterion"
+    },
+    "arxiv:2612.20074": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry self-shot"
+    },
+    "arxiv:2612.20083": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry mllm-active-perception"
+    },
+    "arxiv:2612.20084": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "UAV VLN benchmark, no frontier-model control"
+    },
+    "arxiv:2612.20369": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "model-space repair of non-robot models, not embodied"
+    },
+    "arxiv:2612.20788": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry apxinf-race"
+    },
+    "arxiv:2612.21312": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "symbolic plan repair, open-loop planner"
+    },
+    "arxiv:2612.21549": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "text ALFWorld memory, not embodied"
+    },
+    "arxiv:2612.21586": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "weight-space programming on Atari, games not embodied"
+    },
+    "arxiv:2612.21840": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry turborua"
+    },
+    "arxiv:2612.21894": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "trained transformer policy, no frontier angle"
+    },
+    "arxiv:2612.22083": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "agent-in-the-loop VLA post-training recipe"
+    },
+    "arxiv:2612.22108": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry auto-insert"
+    },
+    "arxiv:2612.22178": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry emerge-harness"
+    },
+    "arxiv:2612.22483": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry uni-stereox"
+    },
+    "arxiv:2612.22771": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "voice/service agent, not frontier-as-policy"
+    },
+    "arxiv:2612.22773": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "weight-space programming toolkit, not embodied"
+    },
+    "arxiv:2612.22936": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry priora"
+    },
+    "arxiv:2612.22941": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry spar"
+    },
+    "arxiv:2612.22959": {
+      "date": "2026-12-16",
+      "decision": "added",
+      "note": "-> entry atomharness"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -3419,6 +3554,11 @@
     },
     "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-14": {
       "date": "2026-12-14",
+      "decision": "noted",
+      "note": "rows unchanged"
+    },
+    "url:https://artificialanalysis.ai/articles/aa-robotics#2026-12-16": {
+      "date": "2026-12-16",
       "decision": "noted",
       "note": "rows unchanged"
     },
@@ -3832,6 +3972,11 @@
       "decision": "noted",
       "note": "frontier rows and top unchanged (silos-0 89.2%)"
     },
+    "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#2026-12-16": {
+      "date": "2026-12-16",
+      "decision": "noted",
+      "note": "frontier rows and top unchanged (silos-0 89.2%)"
+    },
     "url:https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html#SenseNova-RoboRSI": {
       "date": "2026-11-24",
       "decision": "noted",
@@ -3899,6 +4044,11 @@
     },
     "url:https://robocurve.org/#2026-12-14": {
       "date": "2026-12-14",
+      "decision": "noted",
+      "note": "RoboDojo-RC Tier 1 rows unchanged"
+    },
+    "url:https://robocurve.org/#2026-12-16": {
+      "date": "2026-12-16",
       "decision": "noted",
       "note": "RoboDojo-RC Tier 1 rows unchanged"
     },
@@ -3976,6 +4126,11 @@
       "date": "2026-12-14",
       "decision": "noted",
       "note": "no news since 12-10; top unchanged (HexaShell* 89.80 / 87.52%)"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-16": {
+      "date": "2026-12-16",
+      "decision": "noted",
+      "note": "no news since 12-14; top unchanged (HexaShell* 89.80 / 87.52%)"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#BennuFork": {
       "date": "2026-12-08",
@@ -4117,6 +4272,11 @@
       "decision": "rejected",
       "note": "robot foundation model, no frontier angle, secondary"
     },
+    "url:https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "robot-specific model, secondary, no benchmarks"
+    },
     "url:https://theaiinsider.tech/2026/11/24/china-physical-ai-roundup-simplexity-robotics-raises-100m-pre-a-plus-x-square-model-oymotion-and-agibot-deployment/": {
       "date": "2026-11-26",
       "decision": "rejected",
@@ -4191,6 +4351,11 @@
       "date": "2026-11-22",
       "decision": "rejected",
       "note": "borderline: secondary repost only; verify XPolicyLab repo and RoboDojo leaderboard"
+    },
+    "url:https://www.businessinsider.jp/article/2612-anthropic-is-building-robots-in-house-deleted-job-posting-reveals/": {
+      "date": "2026-12-16",
+      "decision": "rejected",
+      "note": "job-posting news, no task or result"
     },
     "url:https://www.digitimes.com/news/a20261126PD228/japan-robot-foundation-models-nedo.html": {
       "date": "2026-11-27",
