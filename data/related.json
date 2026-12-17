@@ -4,8 +4,8 @@
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 358,
-      "pushed": "2026-12-15",
+      "stars": 365,
+      "pushed": "2026-12-17",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
-      "stars": 1259,
+      "stars": 1260,
       "pushed": "2026-12-14",
       "angle": "GPT-6 Astra only; mostly case-by-case demos (X / RedNote)."
     },
@@ -40,7 +40,7 @@
       "name": "w-xb/awesome-agentic-robotics",
       "url": "https://github.com/w-xb/awesome-agentic-robotics",
       "stars": 36,
-      "pushed": "2026-12-04",
+      "pushed": "2026-12-17",
       "angle": "Memory, planning, world models, verification, failure recovery."
     },
     {
@@ -60,7 +60,7 @@
     {
       "name": "lysandre001/awesome-code-as-policy-Robot-learning",
       "url": "https://github.com/lysandre001/awesome-code-as-policy-Robot-learning",
-      "stars": 20,
+      "stars": 21,
       "pushed": "2026-06-24",
       "angle": "Short code-as-policy list (17 entries)."
     },
@@ -75,14 +75,14 @@
       "name": "zchoi/Awesome-Embodied-Robotics-and-Agent",
       "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
       "stars": 1937,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-17",
       "angle": "Broad embodied AI with LLMs."
     },
     {
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 13,
-      "pushed": "2026-12-16",
+      "pushed": "2026-12-17",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
