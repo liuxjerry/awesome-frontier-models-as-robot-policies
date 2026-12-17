@@ -127,6 +127,11 @@
       "decision": "rejected",
       "note": "VLA with no frontier-model angle"
     },
+    "arxiv:2602.10116": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "scene generation, not control"
+    },
     "arxiv:2602.13086": {
       "date": "2026-11-23",
       "decision": "added",
@@ -172,6 +177,11 @@
       "decision": "rejected",
       "note": "generalization analysis tool"
     },
+    "arxiv:2603.11975": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "VLM unsafe-action detection benchmark, not control"
+    },
     "arxiv:2603.12263": {
       "date": "2026-11-24",
       "decision": "rejected",
@@ -196,6 +206,11 @@
       "date": "2026-11-24",
       "decision": "rejected",
       "note": "borderline: event-driven VLM task planning for assistance, planner-style"
+    },
+    "arxiv:2603.24060": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "borderline: open-loop pre-rollout orchestrator (Qwen3-VL-32B edits VLA inputs once per task)"
     },
     "arxiv:2603.24329": {
       "date": "2026-12-06",
@@ -277,6 +292,11 @@
       "decision": "rejected",
       "note": "open-loop trajectory prediction, no frontier-model angle"
     },
+    "arxiv:2605.20544": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "abstention benchmark for VLM planners, not closed-loop control"
+    },
     "arxiv:2605.30117": {
       "date": "2026-11-25",
       "decision": "rejected",
@@ -351,6 +371,11 @@
       "date": "2026-11-23",
       "decision": "rejected",
       "note": "video-generation eval of robot foundation models"
+    },
+    "arxiv:2606.18847": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "memory QA / planning benchmark, not closed-loop control"
     },
     "arxiv:2606.19340": {
       "date": "2026-11-22",
@@ -436,6 +461,11 @@
       "date": "2026-11-26",
       "decision": "rejected",
       "note": "progress/value labels for robot learning, no frontier-model angle"
+    },
+    "arxiv:2607.12894": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "robot-trained embodied VLM, no frontier-model policy"
     },
     "arxiv:2607.18062": {
       "date": "2026-11-22",
@@ -2727,6 +2757,11 @@
       "decision": "rejected",
       "note": "borderline: open-loop plan from first frame, hand-written skills"
     },
+    "arxiv:2612.08678": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "real2sim reconstruction, not robot control"
+    },
     "arxiv:2612.08756": {
       "date": "2026-12-09",
       "decision": "rejected",
@@ -3362,6 +3397,11 @@
       "decision": "rejected",
       "note": "concept paper, no task success criterion"
     },
+    "arxiv:2612.19952": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "3D object memory revision, not control"
+    },
     "arxiv:2612.20074": {
       "date": "2026-12-16",
       "decision": "added",
@@ -3382,10 +3422,25 @@
       "decision": "rejected",
       "note": "model-space repair of non-robot models, not embodied"
     },
+    "arxiv:2612.20497": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry nav-rua"
+    },
     "arxiv:2612.20788": {
       "date": "2026-12-16",
       "decision": "added",
       "note": "-> entry apxinf-race"
+    },
+    "arxiv:2612.20904": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry rtgr"
+    },
+    "arxiv:2612.20951": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry agencode"
     },
     "arxiv:2612.21312": {
       "date": "2026-12-16",
@@ -3401,6 +3456,11 @@
       "date": "2026-12-16",
       "decision": "rejected",
       "note": "weight-space programming on Atari, games not embodied"
+    },
+    "arxiv:2612.21809": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry pcat"
     },
     "arxiv:2612.21840": {
       "date": "2026-12-16",
@@ -3427,10 +3487,20 @@
       "decision": "added",
       "note": "-> entry emerge-harness"
     },
+    "arxiv:2612.22199": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry emerge-icl"
+    },
     "arxiv:2612.22483": {
       "date": "2026-12-16",
       "decision": "added",
       "note": "-> entry uni-stereox"
+    },
+    "arxiv:2612.22644": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "federated VLA learning, no frontier-model angle"
     },
     "arxiv:2612.22771": {
       "date": "2026-12-16",
@@ -3441,6 +3511,11 @@
       "date": "2026-12-16",
       "decision": "rejected",
       "note": "weight-space programming toolkit, not embodied"
+    },
+    "arxiv:2612.22791": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry bayesian-rua"
     },
     "arxiv:2612.22936": {
       "date": "2026-12-16",
@@ -3456,6 +3531,46 @@
       "date": "2026-12-16",
       "decision": "added",
       "note": "-> entry atomharness"
+    },
+    "arxiv:2612.23741": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "borderline: VLA post-training; LLM planner only as an interface"
+    },
+    "arxiv:2612.23884": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.24235": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry arise-rehearsal"
+    },
+    "arxiv:2612.24624": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.24836": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry agentic-kv-memory"
+    },
+    "arxiv:2612.24933": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "robot world model, no frontier-model angle"
+    },
+    "arxiv:2612.25045": {
+      "date": "2026-12-17",
+      "decision": "rejected",
+      "note": "borderline: step-level VLM navigation QA, not closed loop"
+    },
+    "arxiv:2612.25122": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry roborsibench"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -4127,6 +4242,11 @@
       "decision": "noted",
       "note": "no news since 12-10; top unchanged (HexaShell* 89.80 / 87.52%)"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-15": {
+      "date": "2026-12-17",
+      "decision": "noted",
+      "note": "agent-track batch recorded; board model column backfilled"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#2026-12-16": {
       "date": "2026-12-16",
       "decision": "noted",
@@ -4157,6 +4277,11 @@
       "decision": "rejected",
       "note": "WAM leaderboard row, no frontier model"
     },
+    "url:https://robodojo-benchmark.com/LeaderBoard#HERON-WorldRUA": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry heron-worldrua"
+    },
     "url:https://robodojo-benchmark.com/LeaderBoard#HarnessVLA-2026-12-14": {
       "date": "2026-12-15",
       "decision": "noted",
@@ -4171,6 +4296,11 @@
       "date": "2026-11-28",
       "decision": "rejected",
       "note": "borderline: starred agent-track row, base model and write-up not disclosed"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#HyperBrain-RSI": {
+      "date": "2026-12-17",
+      "decision": "added",
+      "note": "-> entry hyperbrain-rsi"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#JoyAI-VL": {
       "date": "2026-11-28",
@@ -4201,6 +4331,11 @@
       "date": "2026-12-03",
       "decision": "rejected",
       "note": "WAM leaderboard row, no frontier model"
+    },
+    "url:https://robodojo-benchmark.com/LeaderBoard#SOLVE-Base": {
+      "date": "2026-12-17",
+      "decision": "noted",
+      "note": "row added to robodojo-sim, source solve"
     },
     "url:https://robodojo-benchmark.com/LeaderBoard#WALL-WM-2.0-Preview": {
       "date": "2026-12-11",
@@ -4273,9 +4408,9 @@
       "note": "robot foundation model, no frontier angle, secondary"
     },
     "url:https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "decision": "rejected",
-      "note": "robot-specific model, secondary, no benchmarks"
+      "note": "robot foundation model (RM-1), no frontier-model angle"
     },
     "url:https://theaiinsider.tech/2026/11/24/china-physical-ai-roundup-simplexity-robotics-raises-100m-pre-a-plus-x-square-model-oymotion-and-agibot-deployment/": {
       "date": "2026-11-26",

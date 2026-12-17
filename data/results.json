@@ -560,8 +560,8 @@
           "system": "Mibot-RUA*",
           "model": "GPT-6 Astra (per adapter PR)",
           "kind": "frontier: self-improving",
-          "value": "79.33% SR · Score 83.94",
-          "setting": "official leaderboard agent track, Avg. (w/o Open); starred: task-specific briefs, skills, experience and scene priors beyond the official Detail Description",
+          "value": "79.33% SR · Score 83.95",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred: task-specific briefs, skills, experience and scene priors beyond the official Detail Description; the 2026-11-26 news item lists 83.94",
           "measured_by": "RoboDojo leaderboard (contributed by Xiaomi Robotics)",
           "source": "mibot-rua"
         },
@@ -612,7 +612,7 @@
         },
         {
           "system": "HexaShell*",
-          "model": "not stated on the board (README tests GPT-6.2 Astra and GPT-6 Astra)",
+          "model": "GPT-6.2 Astra (per board's agent column, shown from 2026-12-17)",
           "kind": "frontier: agentic",
           "value": "87.52% SR · Score 89.80",
           "setting": "official agent track, Avg. (w/o Open); starred for evaluation-tuned thresholds",
@@ -702,7 +702,7 @@
         },
         {
           "system": "SOLVE*",
-          "model": "not stated on the board (paper: GPT-6 Astra xhigh)",
+          "model": "GPT-6 Astra (per board; paper: GPT-6 Astra xhigh)",
           "kind": "frontier: direct",
           "value": "74.96125% SR · Score 79.4975",
           "setting": "official leaderboard agent track, Avg. (w/o Open); starred: 'Task-specific solution guides in the prompt' beyond the official Detail Description",
@@ -711,7 +711,7 @@
         },
         {
           "system": "Agent-as-Policy*",
-          "model": "not stated on the board",
+          "model": "GPT-6 Astra (per board's agent column)",
           "kind": "frontier: agentic",
           "value": "54.88% SR · Score 62.36",
           "setting": "official leaderboard agent track, Avg.; starred by RoboDojo for task-specific information beyond the official Detail Description",
@@ -738,7 +738,7 @@
         },
         {
           "system": "BennuFork*",
-          "model": "frozen code written by coding agents (not named); 0 LLM/VLM calls at inference",
+          "model": "frozen code written by coding agents; board's agent column lists MiMo-V2.6-Pro; 0 LLM/VLM calls at inference",
           "kind": "frontier-developed code",
           "value": "73.38% SR · Score 80.09",
           "setting": "official leaderboard agent track, Avg. (w/o Open); starred: 'Instruction-routed task-specific skills, controllers, and action graphs'",
@@ -954,7 +954,7 @@
         },
         {
           "system": "HarnessVLA*",
-          "model": "not stated on the board (closed-source planner) + VPP2 WAM",
+          "model": "GPT-6.2 Astra (per board) + VPP2 WAM",
           "kind": "frontier over System 1",
           "value": "71.81% SR · Score 76.85",
           "setting": "official leaderboard agent track, Avg. (w/o Open), added 2026-12-14; starred: hardcoded official step limits guiding chunk selection, and task-routed pre-evaluation memory and raw action recipes from seed-0 exploration with native-success feedback",
@@ -1050,9 +1050,99 @@
           "setting": "same full 54-task held-out sweep as the SPAR rows, non-zero on 7/54; SPAR's direct evaluation of the released checkpoint",
           "measured_by": "Meituan (SPAR)",
           "source": "spar"
+        },
+        {
+          "system": "Emerge-ICL (RUA-ICL)",
+          "model": "GPT-6 Astra + frozen π0.5",
+          "kind": "frontier over System 1",
+          "value": "60% SR (30/50) · progress 69.90",
+          "setting": "10-task subset × 5 episodes (50), not the official 42-task eval; mean progress score 0–100; in the same table GPT-as-Policy Hybrid 62.60, Direct 38.50, π0.5 24.43 (progress)",
+          "measured_by": "Chen et al. (Emerge-ICL)",
+          "source": "emerge-icl"
+        },
+        {
+          "system": "ARISE (InternW0-Δ + GPT-6.2 Astra rehearsal)",
+          "model": "GPT-6.2 Astra",
+          "kind": "frontier over System 1",
+          "value": "58.1% SR / 64.6 Score",
+          "setting": "42 tasks x 10 test seeds; skill tree after 3 RSI rounds on 5 dev seeds per task; high reasoning effort",
+          "measured_by": "Huang et al. (ARISE)",
+          "source": "arise-rehearsal"
+        },
+        {
+          "system": "GPT-6.2 Astra standalone (generates TCP trajectories directly)",
+          "model": "GPT-6.2 Astra",
+          "kind": "frontier: direct",
+          "value": "26.2% SR / 34.5 Score",
+          "setting": "42 tasks x 10 test seeds; high reasoning effort; no robot policy or rehearsal",
+          "measured_by": "Huang et al. (ARISE)",
+          "source": "arise-rehearsal"
+        },
+        {
+          "system": "InternW0-Δ",
+          "model": "InternW0-Δ",
+          "kind": "learned System 1",
+          "value": "24.0% SR / 30.8 Score",
+          "setting": "42 tasks x 10 test seeds; frozen WAM",
+          "measured_by": "Huang et al. (ARISE)",
+          "source": "arise-rehearsal"
+        },
+        {
+          "system": "HERON-WorldRUA",
+          "model": "GPT-6.2 Astra (per board)",
+          "kind": "frontier: agentic",
+          "value": "82.81% SR · Score 85.87",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), added 2026-12-15; unstarred, #1 among rule-compliant agent entries",
+          "measured_by": "RoboDojo leaderboard (contributed by SCALABOT)",
+          "source": "heron-worldrua"
+        },
+        {
+          "system": "HyperBrain-RSI*",
+          "model": "GPT-6.2 Astra (per board)",
+          "kind": "frontier: self-improving",
+          "value": "86.13% SR · Score 89.70",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), added 2026-12-15; starred 'Rules differ'",
+          "measured_by": "RoboDojo leaderboard (contributed by Hyperplane Robotics)",
+          "source": "hyperbrain-rsi"
+        },
+        {
+          "system": "SOLVE-Base",
+          "model": "GPT-6.2 Astra (per board)",
+          "kind": "frontier: direct",
+          "value": "69.52% SR · Score 74.78",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), added 2026-12-15; unstarred (no task-specific guides, unlike SOLVE*)",
+          "measured_by": "RoboDojo leaderboard (contributed by NVIDIA)",
+          "source": "solve"
+        },
+        {
+          "system": "GPT-6 Astra (agent-track baseline)",
+          "model": "GPT-6 Astra",
+          "kind": "frontier: direct",
+          "value": "20.36% SR · Score 27.63",
+          "setting": "official leaderboard agent track, Avg. (w/o Open)",
+          "measured_by": "RoboDojo leaderboard (contributed by RoboDojo Team)",
+          "source": "robodojo"
+        },
+        {
+          "system": "DeepSeek V4.1 Flash (agent-track baseline)",
+          "model": "DeepSeek V4.1 Flash",
+          "kind": "frontier: direct",
+          "value": "0.84% SR · Score 2.12",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), 10 episodes / task (news item lists 0.83%)",
+          "measured_by": "RoboDojo leaderboard (contributed by RoboDojo Team)",
+          "source": "robodojo"
+        },
+        {
+          "system": "GPT-5.5 (agent-track baseline)",
+          "model": "GPT-5.5",
+          "kind": "frontier: direct",
+          "value": "0.42% SR · Score 0.70",
+          "setting": "official leaderboard agent track, Avg. (w/o Open)",
+          "measured_by": "RoboDojo leaderboard (contributed by RoboDojo Team)",
+          "source": "robodojo"
         }
       ],
-      "note": "On the official leaderboard's agent track, HexaFuture's HexaShell* leads at Avg. (w/o Open) 89.80 / 87.52% (added 2026-11-30), ahead of Xiaomi Robotics' Mibot-RUA* (GPT-6 Astra) at 83.94 / 79.33%; RoboDojo stars both for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
+      "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
     },
     {
       "id": "libero-pro",
@@ -1517,6 +1607,24 @@
           "setting": "same 240 episodes, harness and budgets as the APXInf-RACE row; no cloud calls",
           "measured_by": "Li et al. (APXInf-RACE)",
           "source": "apxinf-race"
+        },
+        {
+          "system": "Fast-RUA-27B-RL + Bayesian-RUA (Phase 2)",
+          "model": "Fast-RUA-27B-RL (open, post-trained Qwen; LoRA B-AWR)",
+          "kind": "open model: post-trained agentic",
+          "value": "70.8%",
+          "setting": "Clean regime only, 16 tasks across four suites (spatial_swap, object_swap, goal_task, libero_10_task) × 3 held-out seeds (48 episodes); Fast-RUA-27B-RL baseline 70.8%; 79.2% under injected +6.0 cm depth drift (8 tasks, baseline 45.8%)",
+          "measured_by": "Wu et al. (Bayesian-RUA)",
+          "source": "bayesian-rua"
+        },
+        {
+          "system": "PyRUA-Lean + Bayesian-RUA (Phase 1)",
+          "model": "PyRUA-Lean-Coder-v0.1-4B (open) + frozen RLinf π0.5 + SAM3",
+          "kind": "open model: agentic",
+          "value": "41.7%",
+          "setting": "Clean regime, 12 tasks across the four _swap suites × 3 seeds (36 pairs); same harness without Bayesian-RUA 30.6%",
+          "measured_by": "Wu et al. (Bayesian-RUA)",
+          "source": "bayesian-rua"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
@@ -2305,6 +2413,69 @@
           "setting": "Franka Panda, 3 four-cube tasks × 20 layouts as a stream; zero-shot RoboICL 16 / 60; operator judged success",
           "measured_by": "Zhao et al. (Self-Shot)",
           "source": "self-shot"
+        },
+        {
+          "system": "Emerge-ICL (RUA-ICL)",
+          "model": "GPT-6 Astra + frozen π0.5",
+          "kind": "frontier over System 1",
+          "value": "91 / 100",
+          "setting": "towel folding (fold twice); direct π0.5 baseline 82 / 100; platform and grader not stated",
+          "measured_by": "Chen et al. (Emerge-ICL)",
+          "source": "emerge-icl"
+        },
+        {
+          "system": "Emerge-ICL (RUA-ICL)",
+          "model": "GPT-6 Astra + frozen π0.5",
+          "kind": "frontier over System 1",
+          "value": "92 / 100",
+          "setting": "transfer two test tubes from rack to holder; direct π0.5 baseline 78 / 100",
+          "measured_by": "Chen et al. (Emerge-ICL)",
+          "source": "emerge-icl"
+        },
+        {
+          "system": "ARISE (GPT-6.2 Astra proposes and rehearses TCP trajectories)",
+          "model": "GPT-6.2 Astra",
+          "kind": "frontier: direct",
+          "value": "10/10",
+          "setting": "dual-arm Franka FR3, Hanging Mug + Fold Clothes, 5 trials each; sim-evolved skills, zero-shot",
+          "measured_by": "Huang et al. (ARISE)",
+          "source": "arise-rehearsal"
+        },
+        {
+          "system": "GPT-6.2 Direct (same skills and tools, no rehearsal)",
+          "model": "GPT-6.2 Astra",
+          "kind": "frontier: direct",
+          "value": "3/10",
+          "setting": "dual-arm Franka FR3, Hanging Mug 1/5 + Fold Clothes 2/5",
+          "measured_by": "Huang et al. (ARISE)",
+          "source": "arise-rehearsal"
+        },
+        {
+          "system": "AMiND",
+          "model": "Qwen3.8-27B (frozen) + fine-tuned Fast-WAM",
+          "kind": "open model over System 1",
+          "value": "20 / 20",
+          "setting": "Press (count button presses per cards) on an ARX dual-arm robot; action expert fine-tuned on 145 teleoperated demos",
+          "measured_by": "Wang et al. (AMiND)",
+          "source": "agentic-kv-memory"
+        },
+        {
+          "system": "Fast-WAM",
+          "model": "WAM",
+          "kind": "learned System 1",
+          "value": "0 / 20",
+          "setting": "same Press task, same demonstrations and number of training samples",
+          "measured_by": "Wang et al. (AMiND)",
+          "source": "agentic-kv-memory"
+        },
+        {
+          "system": "AMiND",
+          "model": "Qwen3.8-27B (frozen) + fine-tuned Fast-WAM",
+          "kind": "open model over System 1",
+          "value": "18 / 20",
+          "setting": "Cover (lift cups in color order after blocks are hidden) on an ARX dual-arm robot; Fast-WAM 2 / 20 on the same task",
+          "measured_by": "Wang et al. (AMiND)",
+          "source": "agentic-kv-memory"
         }
       ],
       "note": null

@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-17",
+    "added": [
+      "agentic-kv-memory",
+      "emerge-icl",
+      "pcat",
+      "bayesian-rua",
+      "rtgr",
+      "agencode",
+      "nav-rua",
+      "roborsibench",
+      "arise-rehearsal",
+      "heron-worldrua",
+      "hyperbrain-rsi"
+    ],
+    "updated": [
+      "solve",
+      "agentdexspan",
+      "uni-stereox"
+    ],
+    "screened": 28,
+    "note": "RoboDojo now ranks rule-compliant agent entries on their own, and SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at 85.87 / 82.81%, against 27.63 / 20.36% for the RoboDojo Team's plain GPT-6 Astra baseline."
+  },
+  {
     "date": "2026-12-16",
     "added": [
       "uni-stereox",
