@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-18",
+    "added": [
+      "ruabench",
+      "robodeploy-0",
+      "xr-harness",
+      "rehearsebot",
+      "streamrua",
+      "roborookie",
+      "agentchord",
+      "recap-resumable-cap",
+      "explicit-intelligence",
+      "re-frame-kinematic-reanchoring",
+      "scalpel",
+      "demoevo"
+    ],
+    "updated": [
+      "currentdojo"
+    ],
+    "screened": 31,
+    "note": "RUABench keeps physics running during inference across 73 dynamic tasks: GPT-6.2 Astra falls from 9.77% to 1.46% success from Offline to Online-Real-Time, where the strongest learned policy on each shared embodiment beats every frontier agent."
+  },
+  {
     "date": "2026-12-17",
     "added": [
       "agentic-kv-memory",
