@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-19",
+    "added": [
+      "scale-agentic-robotics",
+      "rac-nav",
+      "grimodex",
+      "cohere-unattended",
+      "bd-atlas-long-horizon",
+      "inspatio-r2s2r",
+      "wisp",
+      "native-rua",
+      "pear-go",
+      "skillgem",
+      "p-cap",
+      "gemini-helium"
+    ],
+    "updated": [
+      "seek"
+    ],
+    "screened": 37,
+    "note": "Scale Labs ran six frontier models zero-shot through pose tool calls on a real bimanual rig (600 human-graded episodes): pooled success rose from 26% to 44% between model generations, led by Gemini 4 Neon (51%) and GPT-6.2 Astra (50%)."
+  },
+  {
     "date": "2026-12-18",
     "added": [
       "ruabench",

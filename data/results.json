@@ -366,6 +366,15 @@
           "setting": "623 / 1200, 10 eps/task; leaderboard Score 67.5; Systems track, submitted 2026-12-12 by WAIV Lab (UW-Madison); VLM not named, no write-up",
           "measured_by": "RoboLab leaderboard",
           "source": "robolab"
+        },
+        {
+          "system": "PEAR-Go",
+          "model": "Qwen3.8-27B (RL-trained on LIBERO only)",
+          "kind": "open model: direct",
+          "value": "26.8%",
+          "setting": "zero-shot, trained only on LIBERO; 120 tasks x 10 episodes (1,200), default instructions, full history; same run: PEAR 20.4%, base Qwen3.8-27B 4.8%; simulator waits for the policy",
+          "measured_by": "Chen et al. (PEAR-Go)",
+          "source": "pear-go"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."
@@ -722,8 +731,8 @@
           "system": "Agent-as-Policy*",
           "model": "GPT-6 Astra (per board's agent column)",
           "kind": "frontier: agentic",
-          "value": "54.88% SR · Score 62.36",
-          "setting": "official leaderboard agent track, Avg.; starred by RoboDojo for task-specific information beyond the official Detail Description",
+          "value": "54.42% SR · Score 63.46",
+          "setting": "official leaderboard agent track, board's Average column = Avg. (w/o Open); starred 'Rules differ'; contributed by Realworld Labs; 2026-11-14 news gives 'Avg. / Avg. w/o Open: 63.46% / 54.42%'; Gen 60.63/56.17%, Precision 51.92/44.75%, LH 52.56/31.75%, Memory 88.75/85.00%",
           "measured_by": "RoboDojo leaderboard (contributed by Realworld Labs)",
           "source": "agent-as-policy"
         },
@@ -1203,9 +1212,153 @@
           "setting": "RoboDojo 42 simulated tasks as reported by COAP (incl. zero-success tasks, no real robot); complete-task success of the frozen policy after offline refinement (SR, not the leaderboard Score / Avg. w/o Open); original ASPIRE refinement 32.5% (271.9 -> 208.3 min per iteration)",
           "measured_by": "Ren et al. (SCALPEL)",
           "source": "scalpel"
+        },
+        {
+          "system": "Native-RUA-9B",
+          "model": "Qwen3.5-9B (CPT + SFT + online GRPO, open)",
+          "kind": "open model: post-trained agentic",
+          "value": "51.3% SR · Score 59.8",
+          "setting": "official 6,300-episode protocol (42 tasks x 3 seeds x 50 eps), five-dimension average; post-trained on RoboDojo training layouts (RoboDojo-Sim setting); w/o Open 52.9% / 61.7",
+          "measured_by": "Wang et al. (Native-RUA)",
+          "source": "native-rua"
+        },
+        {
+          "system": "Native-RUA pure-RGB Python interface (zero-shot)",
+          "model": "DeepSeek-V4.1-Flash (open)",
+          "kind": "open model: agentic",
+          "value": "25.0% SR · Score 31.3",
+          "setting": "same interface and 6,300-episode protocol as the Native-RUA-9B row, five-dimension average; w/o Open 21.4% / 28.6",
+          "measured_by": "Wang et al. (Native-RUA)",
+          "source": "native-rua"
+        },
+        {
+          "system": "KnowinAgent-Uni Lite",
+          "model": "GPT-6.3 Astra (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "83.69% SR · Score 85.45",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), unstarred (rule-compliant), added 2026-12-17, contributed by KNOWIN; ranked #2 by Score behind HERON-WorldRUA (85.87) but highest SR among unstarred entries (83.69% vs 82.81%); Gen 81.84/79.33%, Precision 82.01/81.00%, Long-Horizon 86.76/83.75%, Memory 91.17/90.67%",
+          "measured_by": "RoboDojo leaderboard (contributed by KNOWIN)",
+          "source": "kard"
+        },
+        {
+          "system": "ActBridge v1.0",
+          "model": "GPT-6.2 Sol (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "29.21% SR · Score 43.48",
+          "setting": "official leaderboard agent track, Avg. (w/o Open), unstarred, added 2026-12-16, contributed by Yaowu Tech; #4 of 7 unstarred; Gen 31.54/25.00%, Precision 28.22/14.75%, Long-Horizon 41.20/10.75%, Memory 72.95/66.33%",
+          "measured_by": "RoboDojo leaderboard (contributed by Yaowu Tech)",
+          "source": "robodojo"
+        },
+        {
+          "system": "PyRUA-REAL*",
+          "model": "GPT-6 Astra (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "76.75% SR · Score 81.42",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-12-05, contributed by PKU DAGroup & Engine AI",
+          "measured_by": "RoboDojo leaderboard (contributed by PKU DAGroup & Engine AI)",
+          "source": "robodojo"
+        },
+        {
+          "system": "ME_Brain_RSI*",
+          "model": "GPT-6 Astra (per board's agent column)",
+          "kind": "frontier: self-improving",
+          "value": "68.33% SR · Score 76.89",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-12-01, contributed by Li Auto Inc.",
+          "measured_by": "RoboDojo leaderboard (contributed by Li Auto Inc.)",
+          "source": "robodojo"
+        },
+        {
+          "system": "Q0-Preview*",
+          "model": "Claude Opus 5.5 (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "67.34% SR · Score 73.20",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-30, contributed by Qoo Tech",
+          "measured_by": "RoboDojo leaderboard (contributed by Qoo Tech)",
+          "source": "robodojo"
+        },
+        {
+          "system": "GO-3 Nano Preview*",
+          "model": "Qwen 3.5-2B + WAM (board type AGENT + WAM) (per board's agent column)",
+          "kind": "open model over System 1",
+          "value": "56.71% SR · Score 61.95",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-27, contributed by AGIBOT",
+          "measured_by": "RoboDojo leaderboard (contributed by AGIBOT)",
+          "source": "robodojo"
+        },
+        {
+          "system": "SenseNova-RoboRSI*",
+          "model": "GPT-6 Astra (board type AGENT + VLA) (per board's agent column)",
+          "kind": "frontier over System 1",
+          "value": "49.17% SR · Score 57.10",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-11-14, contributed by SenseNova",
+          "measured_by": "RoboDojo leaderboard (contributed by SenseNova)",
+          "source": "embo-harness"
+        },
+        {
+          "system": "PyRUA-Lean*",
+          "model": "GPT-6 Astra (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "48.37% SR · Score 53.94",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-24, contributed by PKU DAGroup",
+          "measured_by": "RoboDojo leaderboard (contributed by PKU DAGroup)",
+          "source": "robodojo"
+        },
+        {
+          "system": "HexaShell-Preview*",
+          "model": "GPT-6 Astra (per board's agent column)",
+          "kind": "frontier: agentic",
+          "value": "44.75% SR · Score 51.98",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-20, contributed by HexaFuture",
+          "measured_by": "RoboDojo leaderboard (contributed by HexaFuture)",
+          "source": "hexashell"
+        },
+        {
+          "system": "JoyAI-VL*",
+          "model": "JoyAI-VL (per board's agent column)",
+          "kind": "frontier: agentic (in-house VLM)",
+          "value": "41.21% SR · Score 48.67",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-11-14, contributed by Joy Future Academy",
+          "measured_by": "RoboDojo leaderboard (contributed by Joy Future Academy)",
+          "source": "robodojo"
+        },
+        {
+          "system": "WorldScape-R²SI*",
+          "model": "GPT-6 Astra (board type AGENT + WAM) (per board's agent column)",
+          "kind": "frontier over System 1",
+          "value": "37.31% SR · Score 45.93",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-17, contributed by Manifold AI",
+          "measured_by": "RoboDojo leaderboard (contributed by Manifold AI)",
+          "source": "r2si"
+        },
+        {
+          "system": "EmbodiedEvo*",
+          "model": "GPT-6 Astra (per board's agent column)",
+          "kind": "frontier: self-improving",
+          "value": "36.38% SR · Score 43.40",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-10-14, contributed by Einsia.AI",
+          "measured_by": "RoboDojo leaderboard (contributed by Einsia.AI)",
+          "source": "robodojo"
+        },
+        {
+          "system": "PhysicalRSI*",
+          "model": "GPT-6 Astra (board type AGENT + VLA) (per board's agent column)",
+          "kind": "frontier over System 1",
+          "value": "33.00% SR · Score 38.12",
+          "setting": "official leaderboard agent track, Avg. (w/o Open); starred 'Rules differ' (unranked); added 2026-09-28, contributed by HKU MMLab & KAI",
+          "measured_by": "RoboDojo leaderboard (contributed by HKU MMLab & KAI)",
+          "source": "robodojo"
+        },
+        {
+          "system": "Claude Fable 5.1",
+          "model": "Claude Fable 5.1",
+          "kind": "frontier: model launch",
+          "value": "27.6 (board: 27.60/—)",
+          "setting": "listed on the RoboDojo-Sim board as an AGENT row contributed by Anthropic, Average column only (Score slot), no SR or per-dimension numbers; vendor post: 'Fable 5.1 (27.6%)'",
+          "measured_by": "Anthropic (listed on RoboDojo leaderboard)",
+          "source": "claude-fable-5-2"
         }
       ],
-      "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
+      "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of KNOWIN's KnowinAgent-Uni Lite (GPT-6.3 Astra, added 2026-12-17) at 85.45 / 83.69%, the highest SR among unstarred entries, and NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
     },
     {
       "id": "libero-pro",
@@ -1805,6 +1958,24 @@
           "setting": "LIBERO-PRO Object/Goal/Spatial x Swap+Task (60 task-condition combinations); complete-task success of the frozen policy after offline refinement; original ASPIRE refinement 97.9%",
           "measured_by": "Ren et al. (SCALPEL)",
           "source": "scalpel"
+        },
+        {
+          "system": "PEAR-Go",
+          "model": "Qwen3.8-27B (RL-trained on LIBERO only)",
+          "kind": "open model: direct",
+          "value": "63.0%",
+          "setting": "Task perturbation (new goal in the same scene), 40 tasks x 50 initial states (2,000 episodes); PEAR's released checkpoint 56.5% in the same run; all four perturbations 63.3% vs 61.8% (8,000 episodes)",
+          "measured_by": "Chen et al. (PEAR-Go)",
+          "source": "pear-go"
+        },
+        {
+          "system": "Native-RUA-9B",
+          "model": "Qwen3.5-9B (CPT + SFT + online GRPO, open)",
+          "kind": "open model: post-trained agentic",
+          "value": "74.2%",
+          "setting": "four-axis LIBERO-PRO (task, swap, language, object), 7,900 episodes over 158 task variants, equal-weighted across axes; trained only on standard LIBERO; 65.6% on the 4,000 Task + Swap episodes",
+          "measured_by": "Wang et al. (Native-RUA)",
+          "source": "native-rua"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
@@ -2088,7 +2259,7 @@
           "model": "GPT-6.1 Terra (max)",
           "kind": "frontier: direct",
           "value": "42.6%",
-          "setting": "40 calls · cost not listed · time not listed",
+          "setting": "40 calls · $2.17 (estimate) · 6.4 min; fast service tier; run 2026-10-27",
           "measured_by": "Robocurve",
           "source": "robodojo-rc-tier1"
         },
@@ -2097,7 +2268,34 @@
           "model": "Kimi K3.1 Pro (high)",
           "kind": "frontier: direct",
           "value": "9.3%",
-          "setting": "40 calls · cost not listed · time not listed",
+          "setting": "40 calls · $0.35 · 5.6 min; run 2026-10-23/24",
+          "measured_by": "Robocurve",
+          "source": "robodojo-rc-tier1"
+        },
+        {
+          "system": "Antigravity + Robotics plugin",
+          "model": "Gemini Helium (high)",
+          "kind": "frontier: agentic",
+          "value": "33.2%",
+          "setting": "coding agent, no call cap, 10-min limit (116/120 attempts hit it) · $1.34 (estimate) · 10.0 min; run 2026-12-18, 120 attempts; all-runs page only, mean of per-trial scores",
+          "measured_by": "Robocurve",
+          "source": "gemini-helium"
+        },
+        {
+          "system": "Ora",
+          "model": "Ora VLA (Amazon FAR; Robocurve id omni-yam-rl169)",
+          "kind": "learned System 1",
+          "value": "53.5%",
+          "setting": "hosted VLA, 180-s policy limit · ~$0.10 (estimate) · 0.5 min; run 2026-12-05/06, 120 attempts; all-runs page only, mean of per-trial scores",
+          "measured_by": "Robocurve",
+          "source": "robodojo-rc-tier1"
+        },
+        {
+          "system": "Inspect Robots agent",
+          "model": "GPT-5.6 Terra (max, fast)",
+          "kind": "frontier: direct",
+          "value": "11.4%",
+          "setting": "40 calls · $1.82 · 6.4 min; run 2026-10-27, 120 attempts; all-runs page, mean of per-trial scores",
           "measured_by": "Robocurve",
           "source": "robodojo-rc-tier1"
         }
@@ -2692,6 +2890,42 @@
           "setting": "RoboDeploy-0 hardware, 5 industrial tasks on two I2RT YAM arms; per-cell trial count not stated; every VLA tested had no passes",
           "measured_by": "Midcentury (RoboDeploy-0)",
           "source": "robodeploy-0"
+        },
+        {
+          "system": "Code as Policies",
+          "model": "Qwen4-Max (coding agent)",
+          "kind": "frontier: agentic",
+          "value": "81.8%",
+          "setting": "dual-arm AgileX PiPER pick-and-place, 88 in-distribution trials, no real task demos, supervised trials; 59.1% (26/44) under lighting shift, 52.5% on 40 held-out-object trials",
+          "measured_by": "InSpatio",
+          "source": "inspatio-r2s2r"
+        },
+        {
+          "system": "π0.5 (sim-trained)",
+          "model": "VLA",
+          "kind": "learned System 1",
+          "value": "92.0%",
+          "setting": "same tasks, 88 trials; fine-tuned on 4,400 simulated demos; 88.6% lighting shift, 80.0% held-out objects",
+          "measured_by": "InSpatio",
+          "source": "inspatio-r2s2r"
+        },
+        {
+          "system": "INTACT (sim-trained)",
+          "model": "WAM",
+          "kind": "learned System 1",
+          "value": "80.7%",
+          "setting": "same tasks, 88 trials; trained from scratch on the same 4,400 simulated demos; 43.2% lighting shift, 50.0% held-out objects",
+          "measured_by": "InSpatio",
+          "source": "inspatio-r2s2r"
+        },
+        {
+          "system": "SkillGEM (frozen skill library)",
+          "model": "GPT-6 Astra (high)",
+          "kind": "frontier: self-improving",
+          "value": "98 / 105",
+          "setting": "dual-arm xArm7, T-shirt unfolding on 7 unseen garments × 15 (10 automatic + 5 manual resets); skills mined on one source T-shirt; zero-shot base agent 55 / 105 (manual resets 10/35 → 30/35); grader not stated",
+          "measured_by": "Shi et al. (SkillGEM)",
+          "source": "skillgem"
         }
       ],
       "note": null
