@@ -7,6 +7,8 @@
 
 Sources
   arxiv      narrow arXiv searches (scripts/arxiv_watch.py), last --days days
+  listing    the same searches run locally over today's arxiv.org/list/<cat>/new pages, which update at
+             announcement time; the API search can lag them by hours (source_status "arxiv-freshness")
   citations  new papers citing the list's anchor papers (Semantic Scholar, best effort)
   upstream   arXiv ids that appeared in the related awesome lists (data/related.json)
   updates    existing preprints whose arXiv comment / journal-ref now mentions a venue
@@ -211,6 +213,47 @@ def main() -> int:
                 break  # first two failed: the host is unreachable, stop hammering it
         time.sleep(3)
     status["arxiv-search"] = f"{ok}/{len(arxiv_watch.QUERIES)} queries ok"
+
+    # The announcement listing itself: it updates the moment arXiv announces, while the API search above can
+    # lag it by hours. Same QUERIES, matched locally; listing text is kept as fallback metadata.
+    listed_meta, heading, read, new_ids, matched = {}, "", 0, [], set()
+    for cat in arxiv_watch.LISTING_CATS:
+        try:
+            heading, batch = arxiv_watch.listing(cat)
+            read += 1
+        except Exception as ex:  # noqa: BLE001
+            print(f"  arxiv listing failed: {cat}: {ex}", file=sys.stderr)
+            continue
+        for p in batch:
+            if p["kind"] == "new":
+                new_ids.append(p["id"])
+            if p["id"] in matched:  # cross-listed in a category already read
+                continue
+            matched.add(p["id"])
+            for q in arxiv_watch.QUERIES:
+                try:
+                    hit = arxiv_watch.matches(q, p)
+                except ValueError as ex:
+                    print(f"  arxiv listing: {ex}", file=sys.stderr)
+                    continue
+                if hit:
+                    add(p["id"], "arxiv-listing", q)
+                    listed_meta.setdefault(p["id"], p)
+        time.sleep(3)
+    status["arxiv-listing"] = (f"{read}/{len(arxiv_watch.LISTING_CATS)} categories read, listing for {heading}"
+                               if read else "unreachable")
+    # Freshness: is the API search already showing the batch the listing shows?
+    if new_ids:
+        newest = max(new_ids, key=arxiv_watch.id_key)
+        try:
+            api = arxiv_watch.api_newest("cs.RO")
+            behind = [i for i in new_ids if arxiv_watch.id_key(i) > arxiv_watch.id_key(api)] if api else new_ids
+            status["arxiv-freshness"] = (
+                f"API search in sync with the listing (newest {api})" if not behind else
+                f"API search behind the listing: its newest cs.RO paper is {api or 'none'}, the listing goes to "
+                f"{newest}; {len(behind)} listed papers not yet in the API (covered by arxiv-listing)")
+        except Exception as ex:  # noqa: BLE001
+            status["arxiv-freshness"] = f"unknown (API unreachable: {ex})"
     cites = citations(entries)
     status["cites"] = f"{len(cites)} citing papers read" if cites else "unreachable or empty"
     for aid, who in cites.items():
@@ -228,8 +271,12 @@ def main() -> int:
         status["arxiv-metadata"] = f"unreachable ({ex}); papers listed by id only, open them to triage"
     papers = []
     for aid, c in cand.items():
-        m = meta.get(aid) or {"id": aid, "title": "", "date": "", "abstract": "",
-                              "url": f"https://arxiv.org/abs/{aid}"}
+        m = meta.get(aid)
+        if not m and aid in listed_meta:  # announced, but the API doesn't have it yet: use the listing's text
+            lm = listed_meta[aid]
+            m = {"id": aid, "title": lm["title"], "date": "", "abstract": lm["abstract"],
+                 "listed": heading, "url": f"https://arxiv.org/abs/{aid}"}
+        m = m or {"id": aid, "title": "", "date": "", "abstract": "", "url": f"https://arxiv.org/abs/{aid}"}
         text = (m["title"] + " " + m["abstract"]).lower()
         m.update(c, score=sum(text.count(b) for b in arxiv_watch.BOOST) + 3 * len(c["sources"]))
         papers.append(m)

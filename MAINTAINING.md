@@ -23,8 +23,10 @@ in the loop. A human maintainer can follow them too. Schema and editorial rules 
   `validate.py --arxiv` downgrades an unreachable arXiv API to a warning, and the GitHub Action re-runs the
   arXiv title check on every push. Name the unreachable sources in the final report.
 - **Dates are Tokyo dates (Asia/Tokyo), not UTC.** The run starts at 10:31 Tokyo time (01:31 UTC, same
-  date), about 30 minutes after arXiv's 20:00 US Eastern announcement in winter and 90 minutes after it in summer,
-  so that morning's batch is already searchable. Manual runs can start at any hour, so still get today's date with `TZ=Asia/Tokyo date +%F` and use it everywhere a date is written:
+  date), about 30 minutes after arXiv's 20:00 US Eastern announcement in winter and 90 minutes after it in summer.
+  At that hour the arXiv API search usually does not show that morning's batch yet (in December 2026 every run
+  was exactly one batch behind), so `collect.py` also reads the announcement listing pages directly; see step 2.
+  Manual runs can start at any hour, so still get today's date with `TZ=Asia/Tokyo date +%F` and use it everywhere a date is written:
   `"added"`, the changelog `date` and the `daily:` commit message. The scripts already use Tokyo dates.
 - **Limits per run:** up to 60 candidates triaged and up to 12 entries added. Anything left over stays unseen
   and comes back tomorrow.
@@ -54,7 +56,13 @@ GitHub Action, not here.)
 This writes `candidates.json` with:
 
 - `papers`: unseen arXiv papers, highest score first, each tagged with where it came from (`arxiv-search`,
-  `cites`, `related-list`).
+  `arxiv-listing`, `cites`, `related-list`). `arxiv-listing` papers come from that day's
+  `arxiv.org/list/<cat>/new` pages (cs.RO, cs.AI, cs.CL, cs.LG, cs.CV, cs.MA), matched locally against the
+  same queries. A paper the API doesn't have yet carries the listing's title and abstract, an empty `date` and
+  a `listed` field; take its submission date from its abstract page.
+- `source_status.arxiv-freshness`: whether the API search already shows the batch on the listing. If it says
+  "behind", that is expected at 10:31 and the listing covers the gap; mention it in the report only if the
+  listing itself was unreachable.
 - `entry_updates`: existing preprints whose arXiv comment or journal-ref now names a venue.
 
 ### 3. Scan the web for anything not on arXiv
