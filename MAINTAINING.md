@@ -1,6 +1,6 @@
 # Daily maintenance runbook
 
-These are the instructions for the scheduled Claude Code agent that updates this list every day, with no human
+These are the instructions for the scheduled Claude Code agent that updates this list every weekday, with no human
 in the loop. A human maintainer can follow them too. Schema and editorial rules are in
 [CONTRIBUTING.md](CONTRIBUTING.md); read that file first, every run.
 
@@ -23,18 +23,20 @@ in the loop. A human maintainer can follow them too. Schema and editorial rules 
   `validate.py --arxiv` downgrades an unreachable arXiv API to a warning, and the GitHub Action re-runs the
   arXiv title check on every push. Name the unreachable sources in the final report.
 - **Dates are Tokyo dates (Asia/Tokyo), not UTC.** The run starts at 10:31 Tokyo time (01:31 UTC, same
-  date), about 30 minutes after arXiv's 20:00 US Eastern announcement in winter and 90 minutes after it in summer.
+  date), Monday to Friday: arXiv announces Sunday to Thursday evenings US Eastern, which is Monday to Friday
+  morning in Tokyo, so Saturday and Sunday have no new batch. Monday's run also covers the weekend; the web-scan
+  and arXiv windows already reach back to the last `daily:` commit. The start is about 30 minutes after arXiv's 20:00 US Eastern announcement in winter and 90 minutes after it in summer.
   At that hour the arXiv API search usually does not show that morning's batch yet (in December 2026 every run
   was exactly one batch behind), so `collect.py` also reads the announcement listing pages directly; see step 2.
   Manual runs can start at any hour, so still get today's date with `TZ=Asia/Tokyo date +%F` and use it everywhere a date is written:
   `"added"`, the changelog `date` and the `daily:` commit message. The scripts already use Tokyo dates.
-- **Limits per run:** up to 60 candidates triaged and up to 12 entries added. Anything left over stays unseen
-  and comes back tomorrow.
+- **Limits per run:** up to 80 candidates triaged and up to 18 entries added. Anything left over stays unseen
+  and comes back on the next run.
 - **Finish the whole run in one turn.** A scheduled run ends as soon as your turn ends: background agents,
   timers and wake-ups never get to report back, and their work is lost. Run any helper agents in the foreground
   and wait for each result; never use background agents or ScheduleWakeup. Don't end your turn until step 8's
   `daily:` commit is pushed. If time is short, add fewer entries: leave the rest unrecorded in `seen.json` so
-  they come back tomorrow.
+  they come back on the next run.
 
 ## Steps
 
