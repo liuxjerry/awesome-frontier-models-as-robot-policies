@@ -1,17 +1,17 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-18.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-19.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 376,
-      "pushed": "2026-12-17",
+      "stars": 380,
+      "pushed": "2026-12-19",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
       "name": "visitworld123/Awesome-Robot-Use-Agent",
       "url": "https://github.com/visitworld123/Awesome-Robot-Use-Agent",
-      "stars": 116,
+      "stars": 117,
       "pushed": "2026-11-17",
       "angle": "Robot-use agents, a dual-system section, self-evolving agents, runtimes."
     },
@@ -25,7 +25,7 @@
     {
       "name": "showlab/Awesome-Multimodal-Embodied-Agent",
       "url": "https://github.com/showlab/Awesome-Multimodal-Embodied-Agent",
-      "stars": 285,
+      "stars": 273,
       "pushed": "2026-12-15",
       "angle": "Paper list behind Show Lab's computer-use → robot-use survey."
     },
@@ -67,7 +67,7 @@
     {
       "name": "GT-RIPL/Awesome-LLM-Robotics",
       "url": "https://github.com/GT-RIPL/Awesome-LLM-Robotics",
-      "stars": 4515,
+      "stars": 4516,
       "pushed": "2026-10-29",
       "angle": "The classic broad LLM-for-robotics list."
     },
@@ -81,8 +81,8 @@
     {
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
-      "stars": 13,
-      "pushed": "2026-12-18",
+      "stars": 14,
+      "pushed": "2026-12-19",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
