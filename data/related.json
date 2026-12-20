@@ -1,10 +1,10 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-19.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-20.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 380,
+      "stars": 381,
       "pushed": "2026-12-19",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
@@ -18,7 +18,7 @@
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
-      "stars": 1262,
+      "stars": 1266,
       "pushed": "2026-12-14",
       "angle": "GPT-6 Astra only; mostly case-by-case demos (X / RedNote)."
     },

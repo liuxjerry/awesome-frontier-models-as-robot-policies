@@ -3946,13 +3946,13 @@
 
 ## Related lists
 
-<sub>Stars and last push read from the GitHub API on 2026-12-19.</sub>
+<sub>Stars and last push read from the GitHub API on 2026-12-20.</sub>
 
 | List | ★ | Last push | Angle |
 |---|---|---|---|
-| [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) | 380 | 2026-12-19 | The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site. |
+| [kairunwen/Awesome-Robot-Use-Agent](https://github.com/kairunwen/Awesome-Robot-Use-Agent) | 381 | 2026-12-19 | The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site. |
 | [visitworld123/Awesome-Robot-Use-Agent](https://github.com/visitworld123/Awesome-Robot-Use-Agent) | 117 | 2026-11-17 | Robot-use agents, a dual-system section, self-evolving agents, runtimes. |
-| [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) | 1262 | 2026-12-14 | GPT-6 Astra only; mostly case-by-case demos (X / RedNote). |
+| [zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) | 1266 | 2026-12-14 | GPT-6 Astra only; mostly case-by-case demos (X / RedNote). |
 | [showlab/Awesome-Multimodal-Embodied-Agent](https://github.com/showlab/Awesome-Multimodal-Embodied-Agent) | 273 | 2026-12-15 | Paper list behind Show Lab's computer-use → robot-use survey. |
 | [benchflow-ai/awesome-embodied-agents](https://github.com/benchflow-ai/awesome-embodied-agents) | 10 | 2026-10-25 | Strong editorial rules (verbatim numbers, who judged success, trial counts). This list borrows them. |
 | [w-xb/awesome-agentic-robotics](https://github.com/w-xb/awesome-agentic-robotics) | 36 | 2026-12-17 | Memory, planning, world models, verification, failure recovery. |
