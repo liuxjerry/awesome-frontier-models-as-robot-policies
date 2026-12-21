@@ -10556,18 +10556,19 @@
   {
     "id": "heron-worldrua",
     "name": "HERON-WorldRUA",
-    "title": "HERON-WorldRUA: RoboDojo agent-track entry",
+    "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
     "org": "SCALABOT",
     "authors": "SCALABOT",
     "date": "2026-12-15",
     "kind": "project",
-    "status": "post-only",
+    "status": "preprint",
     "section": "agentic",
     "also": [
       "benchmarks"
     ],
     "links": {
-      "data": "https://robodojo-benchmark.com/LeaderBoard"
+      "data": "https://robodojo-benchmark.com/LeaderBoard",
+      "paper": "https://arxiv.org/abs/2612.29099"
     },
     "models": [
       "GPT-6.2 Astra (per the leaderboard's agent column)"
@@ -10579,9 +10580,10 @@
     "judged_by": "RoboDojo simulator checker (official leaderboard)",
     "trials": "official RoboDojo sim agent track; rollout page lists 46 task variants with 6 example videos each",
     "speed": null,
-    "summary": "Robot-use agent from SCALABOT added to the RoboDojo sim leaderboard's agent track on 2026-12-15 at 'Avg. (w/o Open): 85.87 / 82.81%' (score / success rate), ranked #1 among entries that follow the agent-track rules (unstarred), ahead of NVIDIA's SOLVE-Base at 74.78 / 69.52%. Per dimension: Generalization 77.05 / 73.50%, Precision 81.23 / 79.25%, Long-Horizon 87.20 / 80.50%, Memory 98.00 / 98.00%.",
-    "caveats": "No paper, code or method write-up found; the only source is the leaderboard, so the harness, cost and latency are unknown; mode and System 1 here follow only the board's type label 'AGENT' (no VLA or WAM listed), not a documented design. SCALABOT's earlier public HERON announcements (a world model and the HERON-CRA action model) do not describe this agent. Weakest tasks on the rollout page include store_laptop_and_headphones (4% SR) and fold_clothes (24%). Open tasks are not in the leaderboard average.",
-    "added": "2026-12-17"
+    "summary": "Robot-use agent from SCALABOT added to the RoboDojo sim leaderboard's agent track on 2026-12-15 at 'Avg. (w/o Open): 85.87 / 82.81%' (score / success rate), ranked #1 among entries that follow the agent-track rules (unstarred), ahead of NVIDIA's SOLVE-Base at 74.78 / 69.52%. Per dimension: Generalization 77.05 / 73.50%, Precision 81.23 / 79.25%, Long-Horizon 87.20 / 80.50%, Memory 98.00 / 98.00%. The paper (arXiv 2612.29099, 2026-12-17) reports WorldRUA at 71.74% success without hints and 74.44% with hints on RoboDojo, \"surpassing the 68.87% official leader\", and 89.7% zero-shot on 126 unseen RoboVoLo tasks, without practice, per-task programs or depth input.",
+    "caveats": "No paper, code or method write-up found; the only source is the leaderboard, so the harness, cost and latency are unknown; mode and System 1 here follow only the board's type label 'AGENT' (no VLA or WAM listed), not a documented design. SCALABOT's earlier public HERON announcements (a world model and the HERON-CRA action model) do not describe this agent. Weakest tasks on the rollout page include store_laptop_and_headphones (4% SR) and fold_clothes (24%). Open tasks are not in the leaderboard average. Update 2026-12-21: a paper now exists (preprint, code promised, not yet released); it describes a two-level agent that keeps robot, scene and grasped-object state in code and validates trajectories with dry runs. Its 71.74% differs from the leaderboard's 82.81% and the setting match was not checked.",
+    "added": "2026-12-17",
+    "arxiv": "2612.29099"
   },
   {
     "id": "hyperbrain-rsi",
@@ -11484,5 +11486,139 @@
     "summary": "Google DeepMind's successor to Gemini 4 Hydrogen, released 2026-12-18 through the Gemini API, AI Studio and Antigravity ('Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1'). Robocurve's first robot run puts Antigravity + Robotics plugin with Gemini Helium (high) at a 33.2% mean progress score on RoboDojo-RC Tier 1, against 89.7% for the same harness with Gemini 4 Neon.",
     "caveats": "No robotics claim from Google or AA; the score is listed only on Robocurve's all-runs page (not the homepage charts) and is the mean of the 120 per-trial scores in its run data. The 10-min limit was hit on 116 of 120 attempts; Neon's row ran under a 60-min limit, so the two are not like-for-like.",
     "added": "2026-12-19"
+  },
+  {
+    "id": "astra-robomme",
+    "name": "Astra + RoboMME VLA harness",
+    "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+    "org": "Sun Yat-sen University; TengenX",
+    "authors": "Xingping Chen et al.",
+    "date": "2026-12-16",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.26742",
+      "project": "https://legend717.github.io/astra-guide-vla-website/"
+    },
+    "arxiv": "2612.26742",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "Astra reads task history and front/wrist RGB, picks subgoals, sets execution budgets and robot-state monitors for the official RoboMME GroundSG VLA, and can intervene directly with its own control; an experience store is revised across episodes without updating VLA weights",
+    "eval": "sim",
+    "judged_by": "RoboMME simulator success check",
+    "trials": "800 episodes, all 16 RoboMME tasks (50 each)",
+    "speed": {
+      "latency": "Successful-episode completion time falls from 513.2 to 285.6 s (-44.3%) when delegating instead of reviewing every chunk",
+      "cost": "Total input tokens 30.63M -> 12.05M (-60.7%) in the same comparison (10 seeds)"
+    },
+    "summary": "A self-evolving harness lets GPT-6 Astra supervise the RoboMME GroundSG VLA and \"achieves 97.1% success\" over 800 episodes, with 54.9% of control steps executed without additional Astra review. It beats the published direct-Astra result (92.1%) by 5.0 points and three-tier Astra (79.1%) by 18.0.",
+    "caveats": "Simulation only. The authors note sparse history sampling can miss brief events, wrong experience advice can persist until revised, the experience store has no size limit, and each Astra review still adds remote-inference latency. Comparisons are with published numbers, not rerun.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "athena-nav",
+    "name": "ATHENA",
+    "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+    "org": "See paper",
+    "authors": "Zeyuan Yang et al.",
+    "date": "2026-12-17",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27944"
+    },
+    "arxiv": "2612.27944",
+    "models": [
+      "GPT-6 Astra",
+      "Claude Opus 5",
+      "Claude Opus 5.5",
+      "GPT-5.6 Sol",
+      "Qwen3.8-27B",
+      "Qwen3.5-9B"
+    ],
+    "mode": "direct-action",
+    "system1": "analytic",
+    "interface": "The VLM gets only perception tools (observe, detect) and movement tools (e.g. move_to_frontier) plus primitive actions, and chooses when to perceive, move or act directly; no task-specific modules or training",
+    "eval": "sim+real",
+    "judged_by": "benchmark simulators (SR, SPL); real run shown qualitatively",
+    "trials": "six benchmarks across four task families; real-world demo on a Unitree G1",
+    "speed": null,
+    "summary": "A minimal two-tool-type harness for navigation reaches \"86.0% SR on R2R-CE with GPT-6-Astra\" without extra training and outperforms prior agentic harnesses on six benchmarks. It was deployed with Opus 5.5 on a Unitree G1 for multi-room exploration.",
+    "caveats": "Real-world evidence is qualitative (a find-the-orange-trashcan example), not a scored trial set. The authors find evaluation configuration alone can shift success rates by 12 points, perception rather than movement is the main bottleneck for object search, and extra components such as stop verification or backtracking give no consistent gains. Navigation, not manipulation.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "cook-e",
+    "name": "COOK-E",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "org": "Multi-institution (see paper)",
+    "authors": "Jin Hyeon Kim et al.",
+    "date": "2026-12-16",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27404",
+      "project": "https://worv-ai.github.io/COOK-E/"
+    },
+    "arxiv": "2612.27404",
+    "models": [
+      "GPT-6 Astra",
+      "Gemini 4 Argon",
+      "Claude Opus 5.5",
+      "Claude Fable 5.2"
+    ],
+    "mode": "direct-action",
+    "system1": "n/a",
+    "interface": "Frontier agents and zero-shot VLAs (pi0.5, MolmoAct 2) act as the robot partner of a simulated or real human in five long-horizon kitchen tasks; latency-free and latency-aware modes, communication on/off",
+    "eval": "sim+real",
+    "judged_by": "benchmark metrics (episode completion, team efficiency S, human burden B); real trials with human participants",
+    "trials": "Sim: 400 agent episodes + 500 VLA episodes (5 rollouts per task and mode); real: five participants, three trials per task",
+    "speed": {
+      "latency": "Agent response about 5 s for GPT-6 Astra and Claude Opus 5.5, about 24 s for Gemini 4 Argon",
+      "cost": null
+    },
+    "summary": "A human-robot collaboration benchmark where \"human-robot teams perform worse than humans working alone in both simulation and the real world\" for every frontier agent and VLA tested. In simulation, latency-aware episode completion is 58-64% for the agents shown versus 64-72% latency-free.",
+    "caveats": "Failures compound from imprecise manipulation, insufficient planning and inference latency. In the real world the arms hold still during model calls for safety, and participants are told not to approach the robot closely. Only a teleoperated robot beat the participant alone. VLAs complete no subtask on their own.",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "lessons-not-gradients",
+    "name": "Lessons, Not Gradients",
+    "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+    "org": "HKUST",
+    "authors": "See paper",
+    "date": "2026-12-17",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27860"
+    },
+    "arxiv": "2612.27860",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A frozen VLM writes executable control programs and consolidates lessons from past successes and failures (and from video demonstrations) into reusable guidance, with no parameter updates",
+    "eval": "sim",
+    "judged_by": "RoboDojo simulator checker",
+    "trials": "RoboDojo capability suite, 5 seeds per task; also RoboTwin 2.0 and RoboCasa365 against the RPent baseline",
+    "speed": null,
+    "summary": "On RoboDojo the framework \"improves weighted average task score by 5.8 points over PyRUA-Lean\" and reaches a category-balanced average success rate of 57.82% (PyRUA-Lean 50.35%). Video demonstrations add 10.15 task-score points after five in-context iterations.",
+    "caveats": "Simulation only with predefined perception and control interfaces; video-derived knowledge depends on interpretation of sampled frames. Long-horizon success rises only from 43.75% to 44.25%. Experience is acquired on the same task identities it is evaluated on, which the authors say longer, disjoint evaluations should test.",
+    "added": "2026-12-21"
   }
 ]

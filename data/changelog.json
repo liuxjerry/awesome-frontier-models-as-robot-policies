@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "added": [
+      "astra-robomme",
+      "athena-nav",
+      "cook-e",
+      "lessons-not-gradients"
+    ],
+    "updated": [
+      "heron-worldrua"
+    ],
+    "screened": 36,
+    "note": "GPT-6 Astra supervising the RoboMME GroundSG VLA reached 97.1% over 800 simulated episodes, above published direct-Astra (92.1%) and three-tier Astra (79.1%) results."
+  },
+  {
     "date": "2026-12-19",
     "added": [
       "scale-agentic-robotics",

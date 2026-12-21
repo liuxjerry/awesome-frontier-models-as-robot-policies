@@ -1356,6 +1356,24 @@
           "setting": "listed on the RoboDojo-Sim board as an AGENT row contributed by Anthropic, Average column only (Score slot), no SR or per-dimension numbers; vendor post: 'Fable 5.1 (27.6%)'",
           "measured_by": "Anthropic (listed on RoboDojo leaderboard)",
           "source": "claude-fable-5-2"
+        },
+        {
+          "system": "Lessons, Not Gradients",
+          "model": "GPT-6 Astra (frozen)",
+          "kind": "frontier: self-improving",
+          "value": "57.82% category-balanced SR",
+          "setting": "RoboDojo capability suite, 5 seeds/task; PyRUA-Lean 50.35% in the same table",
+          "measured_by": "Authors (HKUST)",
+          "source": "lessons-not-gradients"
+        },
+        {
+          "system": "HERON-WorldRUA (paper)",
+          "model": "frozen VLM (per paper)",
+          "kind": "frontier: agentic",
+          "value": "71.74% SR (74.44% with hints)",
+          "setting": "no practice, per-task programs or depth; paper compares with the 68.87% official leader",
+          "measured_by": "Authors (paper 2612.29099)",
+          "source": "heron-worldrua"
         }
       ],
       "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of KNOWIN's KnowinAgent-Uni Lite (GPT-6.3 Astra, added 2026-12-17) at 85.45 / 83.69%, the highest SR among unstarred entries, and NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
