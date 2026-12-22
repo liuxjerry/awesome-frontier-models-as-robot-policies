@@ -1994,6 +1994,15 @@
           "setting": "four-axis LIBERO-PRO (task, swap, language, object), 7,900 episodes over 158 task variants, equal-weighted across axes; trained only on standard LIBERO; 65.6% on the 4,000 Task + Swap episodes",
           "measured_by": "Wang et al. (Native-RUA)",
           "source": "native-rua"
+        },
+        {
+          "system": "AuroRUA",
+          "model": "open VLM (base not stated in abstract), reflective fine-tuning",
+          "kind": "open model: post-trained agentic",
+          "value": "80.9%",
+          "setting": "all four suites of LIBERO-PRO; trained with LIBERO assets in simulation on a single Franka arm",
+          "measured_by": "AuroRUA authors",
+          "source": "auro-rua"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."

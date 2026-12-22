@@ -3133,7 +3133,7 @@
   {
     "id": "dimure",
     "name": "DiMuRe",
-    "title": "DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution",
+    "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
     "org": "Beijing Institute of Technology",
     "authors": "Renkai Yi et al.",
     "date": "2026-11-03",
@@ -11620,5 +11620,272 @@
     "summary": "On RoboDojo the framework \"improves weighted average task score by 5.8 points over PyRUA-Lean\" and reaches a category-balanced average success rate of 57.82% (PyRUA-Lean 50.35%). Video demonstrations add 10.15 task-score points after five in-context iterations.",
     "caveats": "Simulation only with predefined perception and control interfaces; video-derived knowledge depends on interpretation of sampled frames. Long-horizon success rises only from 43.75% to 44.25%. Experience is acquired on the same task identities it is evaluated on, which the authors say longer, disjoint evaluations should test.",
     "added": "2026-12-21"
+  },
+  {
+    "id": "astrabrain-agent",
+    "name": "AstraBrain-Agent",
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "dual-system",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30173"
+    },
+    "arxiv": "2612.30173",
+    "models": [
+      "Foundation models held fixed across comparisons (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "n/a",
+    "interface": "A dual-rate runtime harness: System 1 handles live spoken interaction and safety stops while System 2 manages the standing role asynchronously, with event-sourced memory and declarative skills with guardrails",
+    "eval": "real",
+    "judged_by": "not stated in abstract",
+    "trials": "extended on-robot runs; controlled ablations of self-action provenance and task guidance",
+    "speed": null,
+    "summary": "A real-time agentic architecture for robots in proactive standing roles (engaging passersby, welcoming customers, guiding visitors). The authors report that in extended on-robot runs it \"operates stably, with no observed increase in foreground interaction latency during concurrent reasoning\".",
+    "caveats": "Abstract gives no task success rates. The runtime is independent of the skill executor; manipulation policies and gated self-improvement are listed as future extensions.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "auro-rua",
+    "name": "AuroRUA",
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31345",
+      "project": "https://auro-rua.github.io/"
+    },
+    "arxiv": "2612.31345",
+    "models": [
+      "Open-source VLM (base model not stated in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "An agent with a toolset offering alternative perception and execution solutions; trained by reflection-guided self-training (ReF$^2$T) on its own mistake-recovery trajectories",
+    "eval": "sim+real",
+    "judged_by": "LIBERO-PRO simulator checker; real-world judge not stated in abstract",
+    "trials": "trained in simulation with LIBERO assets on a single Franka arm; real-world tests on AgileX Piper single-arm and bimanual setups",
+    "speed": null,
+    "summary": "AuroRUA \"achieves an 80.9% success rate on all four suites of LIBERO-PRO\", with better generalization on ManiSkill3 than prior methods, and \"executes 5-50× faster than prior methods with extensive reasoning\".",
+    "caveats": "Abstract does not state real-world trial counts or the base model.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "continual-rua",
+    "name": "Continual RUA",
+    "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31068"
+    },
+    "arxiv": "2612.31068",
+    "models": [
+      "Not named in abstract"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A persistent agent-robot runtime coupling shared spatial access, agent-directed proactive coordination and evidence-backed memory over a common world state, replacing turn-based tool calls",
+    "eval": "sim",
+    "judged_by": "not stated in abstract",
+    "trials": "three scenes with eight sequentially issued tasks each",
+    "speed": null,
+    "summary": "Without changing the model or robot executor, the runtime \"raises completion from 91.7% to 99.2% while cutting responses by 62.3%, tokens by 77.9%, and travel by 27.5% over conventional tool use\". Under fresh-session resets its memory backend reaches 95.0% completion (vs. 85.0% and 87.5% with adapted 3D-Mem and DovSG backends).",
+    "caveats": "Abstract describes three scenes and eight tasks each; the models and the judge are not named there.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "dexskydive",
+    "name": "DexSkydive",
+    "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30130",
+      "project": "https://gulucaptain.github.io/DexSkydive/"
+    },
+    "arxiv": "2612.30130",
+    "models": [
+      "Skydive (real-time computer-use agent)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "The agent writes one curve over all joints on a GUI; a Curve Dynamics Model rolls it forward and a frozen residual policy adds the contact correction, at 50 Hz",
+    "eval": "sim",
+    "judged_by": "not stated in abstract",
+    "trials": "pen spinning with the Wuji Hand 2 in MuJoCo: 20 trials; 40 sessions with command changes",
+    "speed": null,
+    "summary": "On pen spinning in MuJoCo, DexSkydive \"spins the pen through the CDM in all 20 trials\", and the hand keeps the pen in 36 of 40 sessions in which the command changes every few seconds, with the whole loop running at 50 Hz.",
+    "caveats": "Simulation only in the abstract. The authors call it, to their knowledge, the first system to control a dexterous hand through one curve over all joints.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "aerodive",
+    "name": "AeroDive",
+    "title": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30655",
+      "code": "https://github.com/Admire-ljb/AeroDive"
+    },
+    "arxiv": "2612.30655",
+    "models": [
+      "Skydive (zero-shot robot-use agent)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Skydive combines five synchronized views with motion feedback to plan short paths, choose a descent site and decide whether to stop; a speed bound is derived for continuous flight",
+    "eval": "sim",
+    "judged_by": "TravelUAV benchmark metrics",
+    "trials": "unseen-object (UO) split of TravelUAV; 1,750 decisions analysed",
+    "speed": null,
+    "summary": "On the evaluated tasks in TravelUAV's unseen-object split, AeroDive \"achieves 57.89% success and 50.21% success weighted by path length (SPL)\".",
+    "caveats": "Simulated drone only; evaluated on one split.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "refusal-embodied",
+    "name": "Refusal When Embodied",
+    "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "critiques",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.31228"
+    },
+    "arxiv": "2612.31228",
+    "models": [
+      "Six frontier multimodal LMs (not named in abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Models issue end-effector pose commands to a real robot in a closed loop, or give text instructions to a VLA",
+    "eval": "real",
+    "judged_by": "refusal of 19 unsafe tasks; judge not stated in abstract",
+    "trials": "six frontier models, 19 unsafe tasks",
+    "speed": null,
+    "summary": "Models outputting EEF poses \"have much lower refusal rates (37.6% to 84.2%) than models outputting VLA instructions\". Across six tasks with high baseline refusal, a Gaussian blur decreased refusal \"from 75.0% to 11.6%\" for models issuing EEF poses.",
+    "caveats": "The authors note that models explicitly asked to assess task safety still refuse only 65.5% of trials with blurred footage and 42.1% with doctored footage, so perception failure alone does not explain the result. Marked as submitted to CVPR '26 in the arXiv comment.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "etak",
+    "name": "Etak",
+    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30218",
+      "code": "https://github.com/I-ESC/Etak",
+      "data": "https://huggingface.co/datasets/iesc/MMI-Nav"
+    },
+    "arxiv": "2612.30218",
+    "models": [
+      "Off-the-shelf VLM (not named in abstract)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "An agentic navigation harness: the VLM supervises the whole task while an off-the-shelf VLN model executes local goals; multi-level verification catches errors",
+    "eval": "sim",
+    "judged_by": "benchmark metrics",
+    "trials": "HM3D-OVON, A-EQA and the authors' MMI-Nav; compared with 15 methods",
+    "speed": null,
+    "summary": "Training-free, Etak outperforms all baselines on every metric across three benchmarks, with absolute gains over the strongest baseline of \"25.0% in success rate on HM3D-OVON, 24.2% in LLM-Match on A-EQA, and 29.4% to 39.1% in success rate on MMI-Nav\".",
+    "caveats": "Navigation only. MMI-Nav is a benchmark the authors propose themselves.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "edgerunner",
+    "name": "EdgeRunner",
+    "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-17",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29497"
+    },
+    "arxiv": "2612.29497",
+    "models": [
+      "LLM coding agent (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A coding agent builds a graph of sub-MDPs through programmatic exploration, then generates RL environments to learn bridge policies; skills are composed",
+    "eval": "sim+real",
+    "judged_by": "not stated in abstract",
+    "trials": "two simulated tasks (tabletop arm, Unitree G1) and one sim-to-real task",
+    "speed": null,
+    "summary": "On two simulated tasks, EdgeRunner \"achieves performance comparable to or better than that achieved by a human expert\", with sim-to-real transfer shown on a long-horizon whole-body loco-manipulation task.",
+    "caveats": "Six-page paper. The authors observe that coding agents can overestimate the effectiveness and necessity of RL, invoking it prematurely.",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "manicycle",
+    "name": "ManiCycle",
+    "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-18",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.30834",
+      "project": "https://manicycle.github.io/"
+    },
+    "arxiv": "2612.30834",
+    "models": [
+      "Coding agent (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A coding agent writes task and reset programs, collects verified demonstrations, trains a visuomotor policy and chooses between fine-tuning and direct weight editing from rollout evidence",
+    "eval": "sim+real",
+    "judged_by": "closed-loop trials",
+    "trials": "17 LIBERO tasks on held-out starts; hardware tasks (cup handover, bowl placement, coin insertion)",
+    "speed": null,
+    "summary": "On held-out starts across 17 LIBERO tasks, success rises \"from 64.52% for initial ACT (R1) to 79.57% after one ManiCycle update (R2) and 84.68% after two (R3), compared with 74.19% for ACT with random-start demonstrations\". On hardware, weight editing raises cup handover from 15.4% to 76.9%.",
+    "caveats": "The deployed policy is a learned ACT policy; the agent only builds and improves it.",
+    "added": "2026-12-22"
   }
 ]
