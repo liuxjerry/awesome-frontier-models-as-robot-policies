@@ -4,8 +4,8 @@
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 392,
-      "pushed": "2026-12-21",
+      "stars": 401,
+      "pushed": "2026-12-22",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "zjwzcx/Awesome-Astra-Embodied-AI",
       "url": "https://github.com/zjwzcx/Awesome-Astra-Embodied-AI",
-      "stars": 1266,
+      "stars": 1267,
       "pushed": "2026-12-14",
       "angle": "GPT-6 Astra only; mostly case-by-case demos (X / RedNote)."
     },
@@ -75,14 +75,14 @@
       "name": "zchoi/Awesome-Embodied-Robotics-and-Agent",
       "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
       "stars": 1937,
-      "pushed": "2026-12-18",
+      "pushed": "2026-12-22",
       "angle": "Broad embodied AI with LLMs."
     },
     {
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 15,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
