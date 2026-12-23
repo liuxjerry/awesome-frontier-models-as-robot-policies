@@ -402,6 +402,11 @@
       "decision": "rejected",
       "note": "RL skills + predicate invention, no frontier policy"
     },
+    "arxiv:2606.18558": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "motion forecasting, not control"
+    },
     "arxiv:2606.18610": {
       "date": "2026-11-23",
       "decision": "rejected",
@@ -1006,6 +1011,11 @@
       "date": "2026-11-25",
       "decision": "rejected",
       "note": "robot VLA/WAM, no frontier-model angle"
+    },
+    "arxiv:2610.21619": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "language map refinement, not control"
     },
     "arxiv:2610.22020": {
       "date": "2026-11-23",
@@ -4097,6 +4107,121 @@
       "decision": "rejected",
       "note": "borderline: agent generates RL resets"
     },
+    "arxiv:2612.31817": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "LLM weight editing, not robotics"
+    },
+    "arxiv:2612.32182": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> hidden-solver-deps"
+    },
+    "arxiv:2612.32223": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "world action model, no frontier angle"
+    },
+    "arxiv:2612.32225": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "imitation policy input correction"
+    },
+    "arxiv:2612.32395": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> evodex"
+    },
+    "arxiv:2612.32655": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "frozen VLA with VLM disambiguation, open-loop"
+    },
+    "arxiv:2612.32891": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> infinirua"
+    },
+    "arxiv:2612.32909": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> think-slow-act-fast"
+    },
+    "arxiv:2612.32974": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> free-rua"
+    },
+    "arxiv:2612.33569": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> embodied-studio"
+    },
+    "arxiv:2612.33800": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> prime-rl"
+    },
+    "arxiv:2612.33811": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "VLA reward hacking in RL, no frontier-model control"
+    },
+    "arxiv:2612.33875": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "borderline: VLM dense signal for training, not control"
+    },
+    "arxiv:2612.33998": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> embodied-harness-anatomy"
+    },
+    "arxiv:2612.34004": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "borderline: generic embodied-generalization benchmark, models unnamed in abstract"
+    },
+    "arxiv:2612.34071": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> cosit"
+    },
+    "arxiv:2612.34118": {
+      "date": "2026-12-23",
+      "decision": "rejected",
+      "note": "VLA residual RL, no frontier angle"
+    },
+    "arxiv:2612.34811": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> liverua"
+    },
+    "arxiv:2612.35146": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> datum-rua"
+    },
+    "arxiv:2612.35204": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> holoagent-1"
+    },
+    "arxiv:2612.35234": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> asyncrua"
+    },
+    "arxiv:2612.35284": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> aals-1t"
+    },
+    "arxiv:2612.35449": {
+      "date": "2026-12-23",
+      "decision": "added",
+      "note": "-> dexwla"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -4131,6 +4256,11 @@
       "date": "2026-12-12",
       "decision": "noted",
       "note": "retitled v3; title synced, summary appended"
+    },
+    "update:2612.31228:v1": {
+      "date": "2026-12-23",
+      "decision": "noted",
+      "note": "only submitted to CVPR, not accepted"
     },
     "url:https://aiweekly.co/alerts/auriga-harness-tops-robodojo-at-577-doubles-baseline": {
       "date": "2026-12-05",

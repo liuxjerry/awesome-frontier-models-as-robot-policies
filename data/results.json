@@ -375,6 +375,15 @@
           "setting": "zero-shot, trained only on LIBERO; 120 tasks x 10 episodes (1,200), default instructions, full history; same run: PEAR 20.4%, base Qwen3.8-27B 4.8%; simulator waits for the policy",
           "measured_by": "Chen et al. (PEAR-Go)",
           "source": "pear-go"
+        },
+        {
+          "system": "PRIME",
+          "model": "open-weight 27B VLM (RL-trained, multi-turn code)",
+          "kind": "open model: agentic",
+          "value": "46.4%",
+          "setting": "zero-shot after RL on 512 procedural environments with binary rewards; base model not stated here (abstract reports 1.8-5.6x base zero-shot across four benchmarks)",
+          "measured_by": "Qiu et al. (PRIME)",
+          "source": "prime-rl"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."

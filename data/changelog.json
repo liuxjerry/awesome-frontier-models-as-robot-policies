@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-23",
+    "added": [
+      "embodied-harness-anatomy",
+      "think-slow-act-fast",
+      "holoagent-1",
+      "aals-1t",
+      "liverua",
+      "datum-rua",
+      "prime-rl",
+      "dexwla",
+      "evodex",
+      "free-rua",
+      "embodied-studio",
+      "infinirua",
+      "cosit",
+      "asyncrua",
+      "hidden-solver-deps"
+    ],
+    "updated": [],
+    "screened": 26,
+    "note": "PRIME RL-trains an open 27B VLM to write robot-control code and reports 92% on a real xArm7 over 25 matched trials vs 28% for its base model."
+  },
+  {
     "date": "2026-12-22",
     "added": [
       "astrabrain-agent",

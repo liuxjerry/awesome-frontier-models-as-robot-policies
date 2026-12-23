@@ -9904,7 +9904,7 @@
   {
     "id": "atomharness",
     "name": "AtomHarness",
-    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
     "org": "University of Central Florida, University of Arizona",
     "authors": "Wenrui Bao et al.",
     "date": "2026-12-14",
@@ -10053,7 +10053,7 @@
   {
     "id": "spar",
     "name": "SPAR",
-    "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+    "title": "Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment",
     "org": "Meituan",
     "authors": "Manyuan Zhang et al.",
     "date": "2026-12-14",
@@ -11887,5 +11887,465 @@
     "summary": "On held-out starts across 17 LIBERO tasks, success rises \"from 64.52% for initial ACT (R1) to 79.57% after one ManiCycle update (R2) and 84.68% after two (R3), compared with 74.19% for ACT with random-start demonstrations\". On hardware, weight editing raises cup handover from 15.4% to 76.9%.",
     "caveats": "The deployed policy is a learned ACT policy; the agent only builds and improves it.",
     "added": "2026-12-22"
+  },
+  {
+    "id": "embodied-harness-anatomy",
+    "name": "Anatomy of Embodied Agent Harnesses",
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "org": "See paper",
+    "authors": "Runyang Xia et al.",
+    "date": "2026-12-21",
+    "kind": "survey",
+    "status": "preprint",
+    "section": "perspectives",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33998"
+    },
+    "arxiv": "2612.33998",
+    "models": [
+      "Survey; no single model"
+    ],
+    "mode": "survey",
+    "system1": "n/a",
+    "interface": "Survey of the runtime harness between a model's intent and robot action-perception",
+    "eval": "n/a",
+    "judged_by": "n/a",
+    "trials": "n/a",
+    "speed": null,
+    "summary": "Treats the embodied agent harness as an architectural object and organises its design space around three gaps: grounding, continuity and experience. The abstract reports no quantitative results (71 pages).",
+    "caveats": "A survey: the authors note that current benchmarks struggle to separate the contributions of the model from those of the harness.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "think-slow-act-fast",
+    "name": "TSAF",
+    "title": "Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation",
+    "org": "See paper",
+    "authors": "Yu Chan et al.",
+    "date": "2026-12-20",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32909",
+      "project": "https://think-slow-act-fast.github.io/"
+    },
+    "arxiv": "2612.32909",
+    "models": [
+      "Frontier agent (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "The agent demonstrates tasks in a paused simulation; demonstrations are distilled into a real-time visuomotor policy",
+    "eval": "sim+real",
+    "judged_by": "real-world trials (see paper)",
+    "trials": "see paper",
+    "speed": null,
+    "summary": "Pausing the simulation while the agent reasons lets it demonstrate dynamic tasks despite its latency; from a short real-world recording and 20 agent demonstrations per task the distilled policy reports 75%, 65% and 45% real-world success on catching a rolling ball, tossing a cube into a moving basket and catching a bouncing ball.",
+    "caveats": "The deployed policy is a distilled learned policy, not the frontier agent; the agent's demonstrations rely on a paused simulator.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "holoagent-1",
+    "name": "HoloAgent-1",
+    "title": "HoloAgent-1 Technical Report",
+    "org": "See paper",
+    "authors": "Xiaolin Zhou et al.",
+    "date": "2026-12-21",
+    "kind": "report",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35204"
+    },
+    "arxiv": "2612.35204",
+    "models": [
+      "Base LLM not named in abstract"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "A robot-use agent decides to advance, recover or replan from observations, tool feedback and memory; subagents run learned/expert skills per robot",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers; real-world task completion",
+    "trials": "see paper",
+    "speed": null,
+    "summary": "Reports 93% success on the R2R-CE Rand100 development set and 70.83% on HM3D-OVON-120 at a 0.25 m threshold. On the 2,100-episode RoboDojo benchmark it raises mean success from 41.72% to 51.18% over its base model; a real laundry task with five robots of three types coordinates 15 interdependent subtasks.",
+    "caveats": "Abstract only; the base model and per-benchmark protocols are not stated there.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "aals-1t",
+    "name": "AALS-1T",
+    "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+    "org": "See paper",
+    "authors": "Jing Liu et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35284"
+    },
+    "arxiv": "2612.35284",
+    "models": [
+      "Frontier model (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "Agentic manipulation policy generates code/skills; a skill-learning agent mines one teleoperation demonstration and micro-practises skills in simulation",
+    "eval": "sim+real",
+    "judged_by": "see paper",
+    "trials": "7 starting orientations (see paper)",
+    "speed": null,
+    "summary": "On a humanoid tabletop-rotation task, AMP with generated fixed skills turned the tabletop 21° of the required 90° and AMP with adaptive skills reached 57° in its tenth trial, with 96.3% of the tabletop on the bench. AALS-1T reached the target orientation from all seven tested starting orientations.",
+    "caveats": "Preliminary version; one task.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "liverua",
+    "name": "LiveRUA",
+    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "org": "See paper",
+    "authors": "Yixiang Zhu et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34811",
+      "code": "https://github.com/boss-server-ops/LiveRUA"
+    },
+    "arxiv": "2612.34811",
+    "models": [
+      "Frozen VLM planners 9B-27B; JoyAI-VL-8B LoRA monitor"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A frozen planner writes code; an asynchronous telemetry monitor and soft-settle braking harness stop or redirect motion on disturbance or speech",
+    "eval": "sim+real",
+    "judged_by": "simulation checker; real-robot trials",
+    "trials": "40 LIBERO-Live tasks; 42 RoboDojo tasks; 90 real trials",
+    "speed": {
+      "latency": "preemption fires about 157-229 ms in, followed by about 200 ms of soft-settle braking",
+      "cost": null
+    },
+    "summary": "On 40 simulated LIBERO-Live tasks it reports a 0.0% false-positive rate, and 54.2% success on shift tasks and 55.8% on 3D goal-switching tasks, 17.5 points above transcript-forwarding binary stopping. Trained only in simulation, it reports 100% interrupt success over 90 real-robot trials with 0.0% false stops.",
+    "caveats": "Interruption handling only; the abstract notes VLMs up to 32B miss over half of stops without the monitor.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "datum-rua",
+    "name": "Datum",
+    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+    "org": "See paper",
+    "authors": "Chubin Zhang et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "direct",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35146"
+    },
+    "arxiv": "2612.35146",
+    "models": [
+      "Qwen3.5-4B (SFT + RL)",
+      "PEAR 27B (baseline)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "A small open VLM emits text end-effector commands from images, state and instruction",
+    "eval": "sim+real",
+    "judged_by": "LIBERO simulator checker; zero-shot real robot",
+    "trials": "1,952 attempts in the cold-start check",
+    "speed": null,
+    "summary": "Applying PEAR's RL to Qwen3.5-4B on LIBERO succeeded in only 4 of 1,952 attempts; scripted-demonstration SFT lets the 4B model reach 74.3% vs PEAR's 74.4% at about 1/880 of the estimated training compute, and online RL then raises LIBERO success to 80.6%.",
+    "caveats": "The authors conclude that learning new skills from task rewards alone remains difficult; RL mainly improves reliability of demonstration-learned skills. The model is open-weight, not a frontier model.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "prime-rl",
+    "name": "PRIME",
+    "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+    "org": "See paper",
+    "authors": "Xiaowen Qiu et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33800",
+      "project": "https://umass-embodied-agi.github.io/PRIME/"
+    },
+    "arxiv": "2612.33800",
+    "models": [
+      "Open-weight 27B VLM (RL-trained)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "The agent writes and runs Python each turn to measure from RGB-D, compute trajectories and decide when to act",
+    "eval": "sim+real",
+    "judged_by": "procedural environment verifiers; real xArm7",
+    "trials": "512 procedural training environments; 25 matched real trials",
+    "speed": null,
+    "summary": "Using only binary success rewards in simulation, a 27B VLM reaches 1.8 to 5.6 times its base zero-shot success across four held-out benchmarks, 56.5% on LIBERO and 46.4% on RoboLab-120; on a real xArm7 it reports 92% over 25 matched trials vs 28% for the base model.",
+    "caveats": "Open-weight model, not a frontier model; scaling from 32 to 512 environments raised LIBERO success by 25.8 points.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "dexwla",
+    "name": "DexWLA",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "org": "Sharpa",
+    "authors": "Sharpa team (Shuai Chen et al.)",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "dual-system",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35449",
+      "project": "https://dexwla.github.io"
+    },
+    "arxiv": "2612.35449",
+    "models": [
+      "General VLM for reasoning (not named in abstract)",
+      "DexWLA"
+    ],
+    "mode": "dual-system-vla",
+    "system1": "jointly-trained",
+    "interface": "A general VLM handles semantic reasoning; the DexWLA embodied foundation model does reactive dexterous control",
+    "eval": "sim+real",
+    "judged_by": "see paper",
+    "trials": "10 real tasks",
+    "speed": null,
+    "summary": "Scales egocentric video pre-training to 32k hours; on the real Sharpa North platform it reports 25 Hz operation, 65% zero-shot success on 10 tasks and 146.6 ms average reaction time to interruptions. In a puzzle game with disturbances, the system completed 92.1% of puzzles vs 55.6% for a Code as Policy baseline.",
+    "caveats": "Abstract only; the two-level design is argued as a response to the cost and open-loop control of using VLMs directly.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "evodex",
+    "name": "EvoDex",
+    "title": "EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents",
+    "org": "See paper",
+    "authors": "Jiadong Pan et al.",
+    "date": "2026-12-19",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32395",
+      "project": "https://matrix0721.github.io/Evodex_page/"
+    },
+    "arxiv": "2612.32395",
+    "models": [
+      "DeepSeek-V4.1-Flash (low-cost agent)",
+      "other MLLM agents (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A self-evolving agent plans and refines dexterous manipulation and turns diagnosed gaps into practice and accumulated skills",
+    "eval": "sim+real",
+    "judged_by": "simulator checkers (DexJoCo, Bench2Dex, HandsOn)",
+    "trials": "3 real tasks",
+    "speed": null,
+    "summary": "On DexJoCo (Rand-Full) EvoDex reaches 81.8% success, and DeepSeek-V4.1-Flash reaches 65.5%, 38.2 points above its base agent after 16 exploration rounds. It reports 78.3% success across three real-world tasks.",
+    "caveats": "Abstract only; the agents' harness details are in the paper.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "free-rua",
+    "name": "Free-RUA",
+    "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+    "org": "See paper",
+    "authors": "Yansong Lin et al.",
+    "date": "2026-12-20",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32974"
+    },
+    "arxiv": "2612.32974",
+    "models": [
+      "Qwen3.8-27B",
+      "InternVL (frozen)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A frozen VLM predicts action, target and geometry class; a controller computes 3D waypoints from depth and corrects them with execution feedback",
+    "eval": "sim",
+    "judged_by": "LIBERO simulator checker",
+    "trials": "see paper",
+    "speed": null,
+    "summary": "On LIBERO, Free-RUA with Qwen3.8-27B reports success comparable to a strong post-trained agent while reducing mean episode time by 31.7%; on LIBERO-PRO Object it reaches at least 80% success with both Qwen and InternVL without further adaptation.",
+    "caveats": "Open-weight VLMs, simulation only in the abstract.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "embodied-studio",
+    "name": "Embodied Studio / RoboCha-40",
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "org": "See paper",
+    "authors": "Shuai Yang et al.",
+    "date": "2026-12-20",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.33569",
+      "project": "https://ys-imtech.github.io/projects/EmbodiedStudio/",
+      "code": "https://github.com/YS-IMTech/EmbodiedStudio"
+    },
+    "arxiv": "2612.33569",
+    "models": [
+      "10 configurations from five MLLM families (not named in abstract)"
+    ],
+    "mode": "benchmark",
+    "system1": "n/a",
+    "interface": "An agent writes scene, physics and scoring code for new simulated tasks, refined by independent critics",
+    "eval": "sim",
+    "judged_by": "generated scoring code",
+    "trials": "40 tasks, 3 difficulty levels",
+    "speed": null,
+    "summary": "Builds RoboCha-40 (40 tasks: reasoning and precision, dynamic manipulation, heterogeneous multi-robot cooperation) and evaluates 10 configurations from five MLLM families; the strongest succeeds in 55.0% of episodes overall and 30.0% of episodes on cooperation tasks.",
+    "caveats": "Tasks and scoring code are agent-written and critic-refined; the abstract does not name the models.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "infinirua",
+    "name": "InfiniRUA",
+    "title": "InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use",
+    "org": "See paper",
+    "authors": "Yihan Xia et al.",
+    "date": "2026-12-20",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32891"
+    },
+    "arxiv": "2612.32891",
+    "models": [
+      "Not named in abstract"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A runtime separates active working memory from completed-task history and compacts older history in the background",
+    "eval": "sim",
+    "judged_by": "LIBERO simulator checker",
+    "trials": "one ten-hour LIBERO session per configuration",
+    "speed": null,
+    "summary": "In ten-hour LIBERO sessions both hierarchical configurations solved 56 of the first 80 matched instances vs 49 for both flat configurations; across full sessions InfiniRUA used 13.4% fewer logical tokens per success than Flat APEC, but completed fewer tasks per hour (7.40 vs 8.30).",
+    "caveats": "In a four-block instruction-retention test, InfiniRUA placed a bowl correctly but cited an outdated instruction.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "cosit",
+    "name": "CoSiT",
+    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "org": "See paper",
+    "authors": "Yongwei Chen et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34071",
+      "project": "https://cyw-3d.github.io/projects/CoSiT/"
+    },
+    "arxiv": "2612.34071",
+    "models": [
+      "Vision-language agent (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A VLM agent writes code to build a simulated scene; its simulated trial record guides the same fixed policy on the real robot",
+    "eval": "sim+real",
+    "judged_by": "real-robot execution counts",
+    "trials": "4 real tasks; 191 test episodes for rendering",
+    "speed": null,
+    "summary": "On real hardware the same fixed policy, run with the simulation trial record, reduced total action segments by 62.0% and total active execution time by 39.7% across four tasks.",
+    "caveats": "Rendering uses an autoregressive video diffusion model trained on 3,944 paired episodes; success rates are not stated in the abstract.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "asyncrua",
+    "name": "AsyncRUA",
+    "title": "Keep Moving, Robot",
+    "org": "See paper",
+    "authors": "Shihua Zhang et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35234",
+      "project": "https://suhzhang.github.io/AsyncRUA/"
+    },
+    "arxiv": "2612.35234",
+    "models": [
+      "Native VLM robot-use agents (not named in abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "The VLM drafts the next end-effector command while the robot executes the current one, then corrects it with new observations",
+    "eval": "sim",
+    "judged_by": "LIBERO simulator checker",
+    "trials": "LIBERO, LIBERO-Plus, LIBERO-PRO",
+    "speed": null,
+    "summary": "Speculative forecasting, command correction and motion blending make native robot-use agents faster and smoother on LIBERO, LIBERO-Plus and LIBERO-PRO while keeping success rates comparable. The abstract reports no numbers.",
+    "caveats": "Simulation only in the abstract; no figures quoted.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "hidden-solver-deps",
+    "name": "Hidden Solver Dependencies",
+    "title": "Hidden Solver Dependencies in LLM-Generated Manipulation Controllers",
+    "org": "See paper",
+    "authors": "Zijian Yang et al.",
+    "date": "2026-12-19",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "critiques",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32182"
+    },
+    "arxiv": "2612.32182",
+    "models": [
+      "LLM (not named in abstract)"
+    ],
+    "mode": "analysis",
+    "system1": "analytic",
+    "interface": "LLM-written bimanual programs, frozen, rerun under different IK solver configurations",
+    "eval": "sim",
+    "judged_by": "simulator checker",
+    "trials": "160 and 135 held-out layouts (see paper)",
+    "speed": null,
+    "summary": "Switching the secondary objective of a damped least-squares IK solver cut mean drawer-task success from 82.8% to 47.5%; in the reverse switch, 27 of 135 previously successful cases failed, all 135 passing again under the original setting.",
+    "caveats": "Simulation only; the authors recommend retesting successful program-layout pairs after IK updates.",
+    "added": "2026-12-23"
   }
 ]
