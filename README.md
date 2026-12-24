@@ -1,6 +1,6 @@
 # Awesome Frontier Models (LLMs / VLMs) as Robot Policies [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![entries](https://img.shields.io/badge/entries-374-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--22-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
+![entries](https://img.shields.io/badge/entries-375-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--22-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
 
 > **Can a general-purpose frontier model (GPT, Claude, Gemini, Qwen…) *be* the robot policy, and if so, what is left for the learned System 1?**
 >
@@ -47,7 +47,7 @@
 - [🧑‍💻 Agentic & Code-Writing Policies](#agentic) (72)
 - [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (55)
 - [📈 Getting Better Without Weight Updates](#self-improving) (64)
-- [⚡ Making It Fast & Cheap](#fast) (32)
+- [⚡ Making It Fast & Cheap](#fast) (33)
 - [🧠 The Incumbent: Dual-System VLAs](#dual-system) (22)
 - [📊 Benchmarks & Evaluation Reports](#benchmarks) (69)
 - [🔍 Analyses, Critiques & Reproducibility](#critiques) (18)
@@ -494,6 +494,7 @@
 | [TempoPlan](#tempoplan) | 2026-12-22 | GPT-6-luna (high), DeepSeek4.1-Flash (high) | agentic / code | analytic (IK / waypoints / scripted) | sim | native task evaluator and visual checks |
 | [HomeBody](#homebody) | 2026-12-22 | Frontier VLMs (not named in abstract) | agentic / code | frozen learned policy | real | not stated in abstract |
 | [AgenDexGrasp](#agendexgrasp) | 2026-12-22 | Frontier LLM/VLM (not named in abstract) | agentic / code | analytic (IK / waypoints / scripted) | sim | simulation verification |
+| [StreamingRUA](#streamingrua) | 2026-12-22 | Gemini Live Duplex 1, Gemini Live Robotics ER 2 Streaming Preview, GPT-6.3 Astra, Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, OLMo-2-0425-1B-Instruct, SmolLM2-1.7B-Instruct | direct | analytic (IK / waypoints / scripted) | sim | MuJoCo simulator checks (final position within tolerance; stable seat with no force violation for insertion) |
 | [HoloAgent-1](#holoagent-1) | 2026-12-21 | Base LLM not named in abstract | orchestrator | frozen learned policy | sim+real | benchmark checkers; real-world task completion |
 | [AALS-1T](#aals-1t) | 2026-12-21 | Frontier model (not named in abstract) | self-improving | analytic (IK / waypoints / scripted) | sim+real | see paper |
 | [LiveRUA](#liverua) | 2026-12-21 | Frozen VLM planners 9B-27B; JoyAI-VL-8B LoRA monitor | agentic / code | analytic (IK / waypoints / scripted) | sim+real | simulation checker; real-robot trials |
@@ -2835,7 +2836,14 @@
 
 *Latency and dollar cost are the main open problem. Distillation into small models, open-weight harnesses, asynchronous planning/execution. Thin on purpose: this is the research gap.*
 
-<details open><summary><b>32 entries</b> + 41 cross-listed</summary>
+<details open><summary><b>33 entries</b> + 41 cross-listed</summary>
+
+<a id="streamingrua"></a>
+- **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)**
+  Rutgers University · *Paper* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37232)] [[Code](https://github.com/mikamikasuki/StreamingRUA)] [[Data](https://github.com/mikamikasuki/StreamingRUA/tree/main/data)] ![stars](https://img.shields.io/github/stars/mikamikasuki/StreamingRUA?style=flat-square&label=%E2%98%85)  
+  A separation law predicts when one motion can still serve two requests while the model is answering: "On seven simulated arms, one motion serves two requests in 92.5% of cases on one side of the predicted boundary and in 2.4% on the other." With a full-duplex model that hears a correction while it speaks, the controller keeps the final request reachable 0.78 s longer than following the latest command. In 384 insertions Gemini Live named the correct side every time; 0 of 64 succeeded at real time and 57 of 64 when each simulated second lasted eight wall seconds.  
+  <sub>**Model:** Gemini Live Duplex 1, Gemini Live Robotics ER 2 Streaming Preview, GPT-6.3 Astra, Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, OLMo-2-0425-1B-Instruct, SmolLM2-1.7B-Instruct · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** The model names the requested target or correction while the arm is moving; an analytic reachability controller keeps the most probable set of requests that one motion can still serve and aims for the center of their shared region · **Eval:** sim · **Judged by:** MuJoCo simulator checks (final position within tolerance; stable seat with no force violation for insertion) · **Trials:** 64 layouts per arm on seven arms for the boundary test; 512 Panda layouts and 14,195 request branches for the margin test; 112 spoken-correction scenarios with a full-duplex model; 384 Gemini Live insertion sessions · **Speed/cost:** 7.5 ms planning per episode against 61.9 ms for exhaustive MPC</sub>  
 
 <a id="liverua"></a>
 - **[LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811)**
