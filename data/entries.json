@@ -12347,5 +12347,530 @@
     "summary": "Switching the secondary objective of a damped least-squares IK solver cut mean drawer-task success from 82.8% to 47.5%; in the reverse switch, 27 of 135 previously successful cases failed, all 135 passing again under the original setting.",
     "caveats": "Simulation only; the authors recommend retesting successful program-layout pairs after IK updates.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "rua-arena",
+    "name": "RUA-Arena",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37516",
+      "project": "https://xwzhang221.github.io/RUA-Arena/",
+      "code": "https://github.com/xwzhang221/RUA-Arena"
+    },
+    "arxiv": "2612.37516",
+    "models": [
+      "Three base models (not named in abstract)"
+    ],
+    "mode": "benchmark",
+    "system1": "n/a",
+    "interface": "Seven agent harnesses (code, skills, memory) on three base models, scored under Practice → Freeze → Transfer",
+    "eval": "n/a",
+    "judged_by": "isolated verification",
+    "trials": "4,410 evaluation episodes from 539 verified instances; four robots, eight indoor scenes",
+    "speed": null,
+    "summary": "Harness-centric benchmark comparing seven harnesses on three base models. \"Self-improvement transfers strongly on capable base models, where the best adaptive harness reaches 68.9% held-out success, but stalls on weaker ones.\" The leading harness also shifts across base models and under wall-clock time constraints.",
+    "caveats": "Abstract does not state which environments are real vs simulated; RGB-only observation.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "longrua-mech",
+    "name": "LongRua-Mech",
+    "title": "LongRua-Mech: Agency Above, Accountability Below for Compositional Robot-Use Agents",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36158"
+    },
+    "arxiv": "2612.36158",
+    "models": [
+      "GPT-6.3 Astra",
+      "GPT-6.2 Sol"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Episode-local Python composition under a contract-governed runtime; deterministic physical accountability below, 25 Hz residual-monitored contact servo",
+    "eval": "sim",
+    "judged_by": "simulator checker (local; official verification pending)",
+    "trials": "1,700 episodes on RoboDojo-Sim Agent Track, single seed; 10,610 scored episodes across ablations",
+    "speed": null,
+    "summary": "On the RoboDojo-Sim Agent Track, GPT-6.3 Astra high achieves 90.43 Score / 88.27% equal-dimension SR (87.18% pooled) locally. Matched ablations show +30.54 pp (GPT-6.2 Sol) and +19.25 pp (Astra) over minimal stepwise control.",
+    "caveats": "Local result with default guards off, pending official verification (XPolicyLab#292); single seed; the authors note evaluator port-closure effects on finish declarations. Open not evaluated on this track.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "simon",
+    "name": "SIMON",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35514"
+    },
+    "arxiv": "2612.35514",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "Coding agent writes 50 Hz whole-body motion programs, executed and verified by the HERO-S tracker; distills skills into context",
+    "eval": "sim+real",
+    "judged_by": "physical verifier / benchmark checkers",
+    "trials": "1,856 simulated scenes; 53/60 real sim-to-real trials; 60.0% over 10 trials/task on six real two-stage tasks",
+    "speed": null,
+    "summary": "From language specs with no motion priors, SIMON solves 98.4% of 1,856 simulated scenes in one session/group vs 76.5% (learned-walking agent) and 56.6% (local tracker). Reaches 48.3% on 40-task HumanoidDojo vs 30.8% best 50-demo policy; 48.8% vs 4.8% GPT-6-Astra on default starts.",
+    "caveats": "HumanoidDojo result is under disclosed low-level control; the abstract does not name the coding-agent model.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "wbc-agent",
+    "name": "WBC-Agent",
+    "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-20",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32725"
+    },
+    "arxiv": "2612.32725",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "Skill-development agent writes skill programs specifying body-part goals; a promptable whole-body foundation policy coordinates in real time",
+    "eval": "sim+real",
+    "judged_by": "simulation feedback / agent-generated success criteria",
+    "trials": "1,300 agent-hours of self-improvement; ~200 skills; real demos on a Unitree G1",
+    "speed": null,
+    "summary": "Over 1,300 agent-hours of self-improvement, WBC-Agent acquires around 200 individual and long-horizon skills, evaluated on the WBC-Bench benchmark. Real-world demonstrations on a Unitree G1 show perception-based execution of whole-body skills.",
+    "caveats": "Real-world results are demonstrations; the abstract gives no trial counts and does not name the agent models.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "robonemesis",
+    "name": "RoboNemesis",
+    "title": "RoboNemesis: Active Testing of Agentic Robotics",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "critiques",
+    "also": [
+      "benchmarks",
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35259",
+      "project": "https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/"
+    },
+    "arxiv": "2612.35259",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "analysis",
+    "system1": "analytic",
+    "interface": "Coding agent inspects a fixed robot program and its rollouts, builds valid failing instances; an independent solver validates solvability",
+    "eval": "sim",
+    "judged_by": "independent solver (validator)",
+    "trials": "Preliminary experiments on LIBERO-Plus and KinDER",
+    "speed": null,
+    "summary": "Coding agents writing robot programs are saturating fixed benchmarks. In preliminary experiments on LIBERO-Plus and KinDER, RoboNemesis \"breaks most programs with a 100% success rate\"; failures rarely transfer across programs and stem from recurring physical assumptions of the coding agent.",
+    "caveats": "Preliminary experiments (the authors' words); simulation only.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "forceduplex",
+    "name": "ForceDuplex",
+    "title": "ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36391"
+    },
+    "arxiv": "2612.36391",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "VLM steers a fast local controller via versioned, revocable commands; force feedback enters the VLM context during decoding; a 2.6 MB pointer head selects actions",
+    "eval": "sim+real",
+    "judged_by": "simulation task checker; supervised hardware trial",
+    "trials": "432 paired MuJoCo tasks; one supervised UR5 hardware trial",
+    "speed": null,
+    "summary": "Across 432 paired MuJoCo tasks, full ForceDuplex achieves 90.0% completion vs 38.9% for a half-duplex agent and 49.3% for an admittance baseline. Recovers 48/48 jammed insertions; median simulated command revocation time is 4 ms vs 2.4 s for the half-duplex agent.",
+    "caveats": "Real-robot evidence is a single supervised trial; the pointer-head accuracy (97.8%) is offline. The abstract does not name the VLM.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "vsap",
+    "name": "VSAP",
+    "title": "VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36946"
+    },
+    "arxiv": "2612.36946",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Offline agent builds a digital twin, selects image features and compiles a declarative task spec; a fixed MPC with disturbance observer runs it in real time",
+    "eval": "sim+real",
+    "judged_by": "benchmark checker (LIBERO-Dynamic)",
+    "trials": "not stated in abstract",
+    "speed": null,
+    "summary": "An offline agent supplies visual targets and constraints so a classical controller closes the loop in milliseconds. With task specifications scripted from one human demonstration, VSAP achieves state-of-the-art performance on LIBERO-Dynamic.",
+    "caveats": "The agent is out of the loop at run time; task specs derive from one human demonstration; no numbers in the abstract.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "agentic-ultrasound",
+    "name": "Agentic Robotic Ultrasound",
+    "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37225"
+    },
+    "arxiv": "2612.37225",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "General-purpose coding agent with shell access writes perception, calibration and force-control code; reads ultrasound images to choose probe motions",
+    "eval": "real",
+    "judged_by": "success criteria on an upper-abdominal phantom",
+    "trials": "15 runs, phantom repositioned each run",
+    "speed": null,
+    "summary": "A general-purpose coding agent without task-specific training completed three scan tasks without user guidance and met the success criteria in 12 of 15 runs (80%).",
+    "caveats": "Phantom only, not patients; successful procedures were added to a skill plugin after human approval; the abstract does not name the agent model.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "body-of-thought",
+    "name": "Body-of-Thought",
+    "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37604"
+    },
+    "arxiv": "2612.37604",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Coding agents compose whole-body skills over control abstractions; BoTSys ROS2 stack refines via real feedback on a Unitree G1",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers",
+    "trials": "20 humanoid task domains; fixed budget",
+    "speed": null,
+    "summary": "Coding agents can compose whole-body skills with strong motion controllers and show promise in synthesizing new end-to-end controllers, yet physical generalization and contact-rich interaction remain challenging. On hardware, iterative test-time refinement is critical for long-horizon whole-body reasoning.",
+    "caveats": "The abstract gives no scores or agent names.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "touchicl",
+    "name": "TouchICL",
+    "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37035"
+    },
+    "arxiv": "2612.37035",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "self-improving",
+    "system1": "none",
+    "interface": "Training-free tactile in-context learning: contact-segmented demonstrations, adaptive VLM call granularity, tactile interrupts and a self-evolving skill library",
+    "eval": "sim+real",
+    "judged_by": "not stated in abstract",
+    "trials": "not stated in abstract",
+    "speed": null,
+    "summary": "Evaluations on GPT-6 Astra across UniVTAC, OpenViTac, TacMind and real-world tasks show TouchICL \"consistently outperforms existing tactile ICL baselines in success rate, inference efficiency, and physical reliability\".",
+    "caveats": "The abstract gives no numbers; local high-frequency tactile monitoring interrupts the VLM mid-chunk.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "cross-embodiment-humanoid-agent",
+    "name": "Cross-Embodiment Humanoid Agent",
+    "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35138"
+    },
+    "arxiv": "2612.35138",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "GPT-6.3 Astra issues direct commands or writes sensor-responsive programs on simulated bipedal humanoids and wheeled robots",
+    "eval": "sim",
+    "judged_by": "benchmark task predicates under local budgets",
+    "trials": "145 tasks across 10 simulation benchmarks, one seed per task",
+    "speed": null,
+    "summary": "With no VLA policy, the agent passed 72 of 145 tasks (49.66%). Programs accounted for 96.0% of tool calls; in 5,315 action receipts, 30 successful episodes had evidence contradicting at least one expected effect. In a LocoMan study without programs or task skills it passed 3 of 6 trials with a balance controller.",
+    "caveats": "Local budgets and termination rules differ from published protocols; one seed per task; simulation only.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "tempoplan",
+    "name": "TempoPlan",
+    "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36513"
+    },
+    "arxiv": "2612.36513",
+    "models": [
+      "GPT-6-luna (high)",
+      "DeepSeek4.1-Flash (high)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A high-capability coding agent synthesizes a task program in simulation; it is frozen at first success and cheaper agents execute it with module selection and grounding",
+    "eval": "sim",
+    "judged_by": "native task evaluator and visual checks",
+    "trials": "11 manipulation tasks across LabUtopia, AutoBio and Pipette",
+    "speed": null,
+    "summary": "GPT-6-luna (high) and DeepSeek4.1-Flash (high) achieve macro-average success rates of 50.8% and 72.0%, respectively, across 11 lab-manipulation tasks.",
+    "caveats": "Simulation only; programs are frozen at the first episode passing the evaluator before held-out evaluation.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "labatlas",
+    "name": "LabAtlas",
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-21",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35038"
+    },
+    "arxiv": "2612.35038",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Frontier coding agents run prescribed experiments on simulated robots and instruments",
+    "eval": "sim",
+    "judged_by": "independent verification",
+    "trials": "45 simulated experiments across eight disciplines; eight coding agents",
+    "speed": null,
+    "summary": "The leading system completes 57.8% of protocols (26 of 45). Of trials meeting all object-handling and apparatus-control criteria on observation protocols, 29.6% lack at least one required observation; pooling all eight agents covers 29 protocols.",
+    "caveats": "Simulation only; the abstract does not name the agents.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "roambench",
+    "name": "RoamBench",
+    "title": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36406"
+    },
+    "arxiv": "2612.36406",
+    "models": [
+      "GPT-6 Astra",
+      "Gemini 4 Argon"
+    ],
+    "mode": "benchmark",
+    "system1": "n/a",
+    "interface": "General VLMs submit routes and revisit places in 3D Gaussian Splatting scenes",
+    "eval": "sim",
+    "judged_by": "closed-loop benchmark scoring",
+    "trials": "1,755 runs, eight models, 26 scenes",
+    "speed": null,
+    "summary": "GPT-6 Astra and Gemini 4 Argon each reach the named store in 19 of 21 single-goal episodes. On a separate shortest-route task Astra submits valid routes in 75% of episodes and Argon in 15%; three of seven models submit none. Highest mean floor-plan IoU is 44.09% (Astra).",
+    "caveats": "Reconstructed scenes, not real robots; navigation, not manipulation; none of seven models reliably handles all four request categories.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "homebody",
+    "name": "HomeBody",
+    "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36163"
+    },
+    "arxiv": "2612.36163",
+    "models": [
+      "Frontier VLMs (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "frozen-learned",
+    "interface": "Off-the-shelf frontier VLMs compose reusable robot skills from self-collected scene context and adapt through execution feedback",
+    "eval": "real",
+    "judged_by": "not stated in abstract",
+    "trials": "not stated in abstract",
+    "speed": null,
+    "summary": "Combining spatial and semantic context improves task completion, and the method generalizes more effectively to diverse multi-step tasks than a vision-language-action baseline, on a real Unitree G1. Evaluating various VLMs shows a trade-off between task performance and inference cost.",
+    "caveats": "The abstract gives no numbers; skills are pre-built.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "agendexgrasp",
+    "name": "AgenDexGrasp",
+    "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37328"
+    },
+    "arxiv": "2612.37328",
+    "models": [
+      "Frontier LLM/VLM (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Coding agent develops and refines a library of closed-loop code policies through simulation feedback",
+    "eval": "sim",
+    "judged_by": "simulation verification",
+    "trials": "not stated in abstract",
+    "speed": null,
+    "summary": "A coding agent builds closed-loop code policies covering many grasp categories; geometry-conditioned policies generalize zero-shot to unseen hands, arms and mounting configurations.",
+    "caveats": "The abstract gives no numbers or agent names.",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "ring-nav",
+    "name": "RING-Nav",
+    "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+    "org": "See paper",
+    "authors": "See paper",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34244"
+    },
+    "arxiv": "2612.34244",
+    "models": [
+      "Frozen VLM (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "none",
+    "interface": "Frozen VLM orchestrates shared navigation tools over a contextualized state; an experience graph guides later tool decisions",
+    "eval": "sim",
+    "judged_by": "not stated in abstract",
+    "trials": "not stated in abstract",
+    "speed": null,
+    "summary": "A training-free harness for generalist navigation that \"achieves higher success rates than representative baselines across both single-task and heterogeneous multi-stage navigation\".",
+    "caveats": "The abstract gives no numbers; navigation rather than manipulation.",
+    "added": "2026-12-24"
   }
 ]

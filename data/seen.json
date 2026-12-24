@@ -4132,10 +4132,30 @@
       "decision": "added",
       "note": "-> evodex"
     },
+    "arxiv:2612.32566": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not robotics: pruning"
+    },
     "arxiv:2612.32655": {
       "date": "2026-12-23",
       "decision": "rejected",
       "note": "frozen VLA with VLM disambiguation, open-loop"
+    },
+    "arxiv:2612.32725": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry wbc-agent"
+    },
+    "arxiv:2612.32829": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: LLM repair"
+    },
+    "arxiv:2612.32888": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: world-model code co-evolution"
     },
     "arxiv:2612.32891": {
       "date": "2026-12-23",
@@ -4172,6 +4192,11 @@
       "decision": "rejected",
       "note": "borderline: VLM dense signal for training, not control"
     },
+    "arxiv:2612.33947": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: GUI app building"
+    },
     "arxiv:2612.33998": {
       "date": "2026-12-23",
       "decision": "added",
@@ -4192,15 +4217,50 @@
       "decision": "rejected",
       "note": "VLA residual RL, no frontier angle"
     },
+    "arxiv:2612.34237": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "social HRI runtime, no policy evaluation"
+    },
+    "arxiv:2612.34244": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry ring-nav"
+    },
+    "arxiv:2612.34417": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: WAM harness, no frontier model named"
+    },
     "arxiv:2612.34811": {
       "date": "2026-12-23",
       "decision": "added",
       "note": "-> liverua"
     },
+    "arxiv:2612.34830": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: VLA with teacher agent, RL token policy"
+    },
+    "arxiv:2612.35038": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry labatlas"
+    },
+    "arxiv:2612.35138": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry cross-embodiment-humanoid-agent"
+    },
     "arxiv:2612.35146": {
       "date": "2026-12-23",
       "decision": "added",
       "note": "-> datum-rua"
+    },
+    "arxiv:2612.35187": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not robot-policy scope"
     },
     "arxiv:2612.35204": {
       "date": "2026-12-23",
@@ -4212,15 +4272,160 @@
       "decision": "added",
       "note": "-> asyncrua"
     },
+    "arxiv:2612.35259": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry robonemesis"
+    },
     "arxiv:2612.35284": {
       "date": "2026-12-23",
       "decision": "added",
       "note": "-> aals-1t"
     },
+    "arxiv:2612.35333": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: forecasting"
+    },
+    "arxiv:2612.35352": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "VLA benchmark, no frontier angle"
+    },
     "arxiv:2612.35449": {
       "date": "2026-12-23",
       "decision": "added",
       "note": "-> dexwla"
+    },
+    "arxiv:2612.35476": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: alignment weights"
+    },
+    "arxiv:2612.35479": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: RSI weights"
+    },
+    "arxiv:2612.35514": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry simon"
+    },
+    "arxiv:2612.35592": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "world-model RL, no frontier angle"
+    },
+    "arxiv:2612.35965": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "BEHAVIOR challenge solution, VLA"
+    },
+    "arxiv:2612.36153": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not robot-policy scope"
+    },
+    "arxiv:2612.36158": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry longrua-mech"
+    },
+    "arxiv:2612.36163": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry homebody"
+    },
+    "arxiv:2612.36214": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: weight-space editing"
+    },
+    "arxiv:2612.36361": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: evaluation toolkit, agentic VLM only a baseline"
+    },
+    "arxiv:2612.36391": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry forceduplex"
+    },
+    "arxiv:2612.36406": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry roambench"
+    },
+    "arxiv:2612.36461": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "open VLM policy latency, no frontier model"
+    },
+    "arxiv:2612.36513": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry tempoplan"
+    },
+    "arxiv:2612.36946": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry vsap"
+    },
+    "arxiv:2612.37035": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry touchicl"
+    },
+    "arxiv:2612.37123": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "interaction synthesis, no frontier angle"
+    },
+    "arxiv:2612.37225": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry agentic-ultrasound"
+    },
+    "arxiv:2612.37328": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry agendexgrasp"
+    },
+    "arxiv:2612.37432": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: weight-space backdoor"
+    },
+    "arxiv:2612.37502": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "not embodied: weight-space unlearning"
+    },
+    "arxiv:2612.37516": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry rua-arena"
+    },
+    "arxiv:2612.37522": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: mobile-manipulation survey, passing RUA mention"
+    },
+    "arxiv:2612.37604": {
+      "date": "2026-12-24",
+      "decision": "added",
+      "note": "-> entry body-of-thought"
+    },
+    "arxiv:2612.37610": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: VLA task-switching harness, agent models unnamed"
+    },
+    "arxiv:2612.37685": {
+      "date": "2026-12-24",
+      "decision": "rejected",
+      "note": "borderline: driving agent, not robot"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",

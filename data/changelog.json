@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-24",
+    "added": [
+      "rua-arena",
+      "longrua-mech",
+      "simon",
+      "wbc-agent",
+      "robonemesis",
+      "forceduplex",
+      "vsap",
+      "agentic-ultrasound",
+      "body-of-thought",
+      "touchicl",
+      "cross-embodiment-humanoid-agent",
+      "tempoplan",
+      "labatlas",
+      "roambench",
+      "homebody",
+      "agendexgrasp",
+      "ring-nav"
+    ],
+    "updated": [],
+    "screened": 42,
+    "note": "RUA-Arena compares seven self-improving harnesses on three base models over 4,410 episodes; the best adaptive harness reaches 68.9% held-out success."
+  },
+  {
     "date": "2026-12-23",
     "added": [
       "embodied-harness-anatomy",
