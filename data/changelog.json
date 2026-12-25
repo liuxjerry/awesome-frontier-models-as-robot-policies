@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-25",
+    "added": [
+      "worldrua",
+      "robo-pi",
+      "the-harness",
+      "foco-wam"
+    ],
+    "updated": [],
+    "screened": 21,
+    "note": "WorldRUA rehearses robot-use agent programs in a built-in world model and reports 90.6% on RoboTwin 2.0 against 85.0% for the strongest baseline with the same model."
+  },
+  {
     "date": "2026-12-24",
     "added": [
       "rua-arena",

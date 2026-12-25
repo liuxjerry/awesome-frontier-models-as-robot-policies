@@ -12872,5 +12872,145 @@
     "summary": "A training-free harness for generalist navigation that \"achieves higher success rates than representative baselines across both single-task and heterogeneous multi-stage navigation\".",
     "caveats": "The abstract gives no numbers; navigation rather than manipulation.",
     "added": "2026-12-24"
+  },
+  {
+    "id": "worldrua",
+    "name": "WorldRUA",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "org": "See paper",
+    "authors": "Guangyang Wu et al.",
+    "date": "2026-12-23",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38306",
+      "project": "https://wuro-ai.github.io/WorldRUA/"
+    },
+    "arxiv": "2612.38306",
+    "models": [
+      "Claude Opus 5.5",
+      "DeepSeek v4.1-Flash"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A language-model agent writes programs that are first rehearsed in a world model the agent grows while acting; only steps the rehearsal certifies as safe run on the robot",
+    "eval": "sim+real",
+    "judged_by": "each simulator benchmark's own criteria; on the real robot, the authors (all four stages complete, no human intervention)",
+    "trials": "RoboTwin 2.0: 500 episodes (50 tasks x 5 seeds x clean/randomized); LIBERO-PRO (LIBERO-10): 500 episodes; real dual-arm robot: 3 tasks x 4 trials = 12 per agent",
+    "speed": {
+      "latency": "Mean time per episode on RoboTwin 2.0: 8.0 min (Opus 5.5) and 9.5 min (DeepSeek) vs 12.7 and 16.7 min for ORA; simulator overhead excluded",
+      "cost": null
+    },
+    "summary": "A zero-shot robot-use agent that rehearses each program in a built-in world model and executes only certified steps. RoboTwin 2.0 average success is 90.6% vs 85.0% for ORA with the same model; LIBERO-PRO 82.0% vs 80.6%; real robot 8 of 12 trials vs 5 for ORA and 3 for OpenRUA; scene memory made later tasks 1.7x faster.",
+    "caveats": "The visible text has no dedicated limitations section. Real-robot sample is 12 trials per agent, scored by the authors. Reported time excludes simulator overhead. Its LIBERO-PRO number for OpenRUA (60.4%) is the authors' own rerun and differs from OpenRUA's own 87.0%; the best trained policy listed is pi0.5 at 8.0%.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "robo-pi",
+    "name": "Robo-Pi",
+    "title": "What Makes a Good Harness for Robot-Use Agents?",
+    "org": "See paper",
+    "authors": "Hengyi Liu et al.",
+    "date": "2026-12-23",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38661",
+      "project": "https://henryliu0405.github.io/robo-pi/"
+    },
+    "arxiv": "2612.38661",
+    "models": [
+      "GPT-6.1 Sol (high effort)",
+      "GPT-6.3 Astra",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Gemini 4 Argon",
+      "Qwen4-35B-A3B"
+    ],
+    "mode": "agentic-code",
+    "system1": "frozen-learned",
+    "interface": "The model writes code in a persistent Python workspace; a scheduled controller adjusts commands while it reasons, depth-based collision checks run before motion, plain-text skills guide checks, and learned policies are callable as tools",
+    "eval": "sim",
+    "judged_by": "EFE verifier",
+    "trials": "481 EFE Standard core tasks (trials per task not clearly stated); one-hour limit counts as failure",
+    "speed": {
+      "latency": "Robo-Pi across 481 tasks: 110.9 logical model requests and 61.9 minutes delay per trial",
+      "cost": "$2.55 per trial across 481 tasks; 35.1% lower than Codex on the 480 tasks with complete logs"
+    },
+    "summary": "A simple harness for robot-use agents, compared with Codex. \"With GPT-6.1 Sol at high reasoning effort, Robo-Pi closely matched Codex's success rate across all 481 EFE Standard core tasks\": 33.3% (160/481) vs 33.9% (163/481), with 48.8% fewer input tokens per trial (exact McNemar p = 0.85).",
+    "caveats": "Runs used different provider routes (Codex gateway vs Azure); for Sol the shift from 37 to 47 successes on 129 tasks was reported as not significant (p = 0.052). Rate limits and infrastructure failures affected some trials; Gemini trials often ended in request failures. Token savings partly come from early stops in failed runs; the authors cannot isolate how much comes from reusing views. Robo-Pi's gain over Codex is not significant.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "the-harness",
+    "name": "The Harness",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "org": "EvolvingLMMs-Lab",
+    "authors": "Sihan Xu et al.",
+    "date": "2026-12-23",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.39739",
+      "code": "https://github.com/EvolvingLMMs-Lab/the-harness"
+    },
+    "arxiv": "2612.39739",
+    "models": [
+      "DeepSeek V4.1 Flash (medium effort)",
+      "Claude Fable 5.2 (Minecraft)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "Every decision ordered code, then learned policy, then language model: the model writes programs that perceive, act and check results; programs call learned action models as bounded skills; agent-written guards react every step without querying the model; a fixed shield checks every command",
+    "eval": "sim",
+    "judged_by": "RoboDojo's own evaluators (agent never sees outcomes)",
+    "trials": "RoboDojo: 50 episodes per task; Max figures from one seed",
+    "speed": {
+      "latency": "Median model decision 34.2 s in the reactive-layer table (the paper does not reconcile this with a 2.25 s median model reply in Minecraft); reflex tree 0.001 s median",
+      "cost": "About $0.006 and 3.3 model calls per episode (Fast); $0.18 per episode (Max, local estimate)"
+    },
+    "summary": "One open harness turns a foundation model into a policy for robots, desktops and games. \"In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks\" using compiled skill programs with SAM 3 perception and joint control and no runtime LLM calls; the measured default (Fast) scores 39.59 (33.54% SR) on 42 tasks. It also reports 59.4% on OSWorld and an Ender Dragon kill in Minecraft.",
+    "caveats": "Authors state: Max is a compiled-program ceiling, not a verified benchmark entry, with the 8 Open tasks and multi-seed averages not yet done; RoboDojo policies were trained on RoboDojo demonstrations; high-level decisions take seconds; model-written reactive code runs without model oversight; the shield cannot certify contact forces without force sensing; evaluation is tabletop manipulation and one desktop OS in VMs. Human teleoperation scores 79.25 on the non-Open tasks.",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "foco-wam",
+    "name": "FoCo-WAM",
+    "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+    "org": "OriginFlow; Peking University; UC San Diego",
+    "authors": "Jiachen Zhang et al.",
+    "date": "2026-12-21",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.34891"
+    },
+    "arxiv": "2612.34891",
+    "models": [
+      "GPT-6.1 Sol"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "An LLM planner proposes a motion; a force-aware counterfactual world action model predicts contact outcomes (jamming, slip, obstruction) so the planner can refine the action before execution",
+    "eval": "sim+real",
+    "judged_by": "RoboDojo official completion rules with a four-stage progress rubric; real-robot judge not stated",
+    "trials": "Five contact-rich bimanual tasks, 20 paired layouts per task in the main table; real dual-arm robot: 10 matched initial poses per method",
+    "speed": {
+      "latency": "Median server-side query latency 47.2 ms (mean 486 ms over 134 live queries)",
+      "cost": null
+    },
+    "summary": "Gives an LLM robot agent physical foresight about contact forces. \"Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100)\"; on a physical dual-arm robot it lifts task success from 30% to 70%.",
+    "caveats": "Authors state: new platforms need curated synchronized force data; normal-force channels lack the shear and torque sensing needed for e.g. turning an inserted key; surfacing contact diagnostics during free-space planning can distract multi-step sequencing. Code and models are promised, not yet released. Simulation is Isaac Sim on an ARX X5 dual-arm robot.",
+    "added": "2026-12-25"
   }
 ]

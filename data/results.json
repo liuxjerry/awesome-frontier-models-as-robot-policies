@@ -1383,6 +1383,33 @@
           "setting": "no practice, per-task programs or depth; paper compares with the 68.87% official leader",
           "measured_by": "Authors (paper 2612.29099)",
           "source": "heron-worldrua"
+        },
+        {
+          "system": "The Harness (Max)",
+          "model": "compiled skill programs, SAM 3 perception, no runtime LLM",
+          "kind": "frontier over System 1",
+          "value": "64.58% SR · Score 72.12",
+          "setting": "34 non-Open tasks, seed 3; not a verified benchmark entry; learned policies trained on RoboDojo demonstrations",
+          "measured_by": "Xu et al. (own run, RoboDojo evaluators)",
+          "source": "the-harness"
+        },
+        {
+          "system": "The Harness (Fast)",
+          "model": "DeepSeek V4.1 Flash (medium)",
+          "kind": "frontier over System 1",
+          "value": "33.54% SR · Score 39.59",
+          "setting": "all 42 tasks; its learned policy alone scores 27.96% SR / 33.95",
+          "measured_by": "Xu et al. (own run, RoboDojo evaluators)",
+          "source": "the-harness"
+        },
+        {
+          "system": "FoCo-WAM + LLM agent",
+          "model": "GPT-6.1 Sol",
+          "kind": "frontier over System 1",
+          "value": "42.2 / 100 stage progress",
+          "setting": "five contact-rich bimanual tasks; vision-only agent 20.8, reactive force feedback 24.1",
+          "measured_by": "Zhang et al. (FoCo-WAM)",
+          "source": "foco-wam"
         }
       ],
       "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of KNOWIN's KnowinAgent-Uni Lite (GPT-6.3 Astra, added 2026-12-17) at 85.45 / 83.69%, the highest SR among unstarred entries, and NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."
@@ -2012,6 +2039,24 @@
           "setting": "all four suites of LIBERO-PRO; trained with LIBERO assets in simulation on a single Franka arm",
           "measured_by": "AuroRUA authors",
           "source": "auro-rua"
+        },
+        {
+          "system": "WorldRUA",
+          "model": "Claude Opus 5.5",
+          "kind": "frontier: agentic",
+          "value": "82.0%",
+          "setting": "LIBERO-10, 500 episodes, zero-shot (ORA 80.6% and OpenRUA 60.4% in the same table; pi0.5 8.0%)",
+          "measured_by": "Wu et al. (WorldRUA)",
+          "source": "worldrua"
+        },
+        {
+          "system": "WorldRUA",
+          "model": "DeepSeek v4.1-Flash",
+          "kind": "open model: agentic",
+          "value": "71.4%",
+          "setting": "LIBERO-10, 500 episodes, zero-shot (ORA with the same model 66.4%)",
+          "measured_by": "Wu et al. (WorldRUA)",
+          "source": "worldrua"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."
