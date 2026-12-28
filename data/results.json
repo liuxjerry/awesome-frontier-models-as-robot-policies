@@ -384,6 +384,15 @@
           "setting": "zero-shot after RL on 512 procedural environments with binary rewards; base model not stated here (abstract reports 1.8-5.6x base zero-shot across four benchmarks)",
           "measured_by": "Qiu et al. (PRIME)",
           "source": "prime-rl"
+        },
+        {
+          "system": "ProDigi (RoboLab-Dex)",
+          "model": "agentic policy, model not stated in abstract",
+          "kind": "frontier: agentic",
+          "value": "91.7%",
+          "setting": "110 / 120 tasks (94.2% with scoring corrections); simulated 57-joint Proception 1 robot, not the standard DROID-style arm",
+          "measured_by": "Authors (ProDigi)",
+          "source": "prodigi"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."
@@ -2057,6 +2066,24 @@
           "setting": "LIBERO-10, 500 episodes, zero-shot (ORA with the same model 66.4%)",
           "measured_by": "Wu et al. (WorldRUA)",
           "source": "worldrua"
+        },
+        {
+          "system": "RUA-R1",
+          "model": "Qwen3.8-27B, RL post-trained",
+          "kind": "open model: post-trained agentic",
+          "value": "88.3%",
+          "setting": "zero-shot LIBERO-PRO",
+          "measured_by": "Authors (RUA-R1)",
+          "source": "rua-r1"
+        },
+        {
+          "system": "η0",
+          "model": "η0 27B agentic model",
+          "kind": "open model: post-trained agentic",
+          "value": "81.0%",
+          "setting": "trials where the task changes; published VLA rates 0.0-0.8%",
+          "measured_by": "Authors (η0)",
+          "source": "eta0-emergence"
         }
       ],
       "note": "Papers use different LIBERO-PRO conditions and subsets. Treat as indicative, not a single leaderboard."

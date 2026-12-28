@@ -4332,6 +4332,11 @@
       "decision": "rejected",
       "note": "not embodied: forecasting"
     },
+    "arxiv:2612.35350": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "sandbox infrastructure, no frontier-policy scores"
+    },
     "arxiv:2612.35352": {
       "date": "2026-12-24",
       "decision": "rejected",
@@ -4412,6 +4417,16 @@
       "decision": "added",
       "note": "-> entry tempoplan"
     },
+    "arxiv:2612.36576": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "humanoid benchmark, no frontier-model scores in abstract"
+    },
+    "arxiv:2612.36600": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "borderline: brain-body model trained end to end, no frontier comparison"
+    },
     "arxiv:2612.36946": {
       "date": "2026-12-24",
       "decision": "added",
@@ -4477,6 +4492,11 @@
       "decision": "rejected",
       "note": "borderline: driving agent, not robot"
     },
+    "arxiv:2612.38068": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "WAM failure monitor, no frontier angle"
+    },
     "arxiv:2612.38163": {
       "date": "2026-12-25",
       "decision": "rejected",
@@ -4492,6 +4512,11 @@
       "decision": "added",
       "note": "-> entry worldrua"
     },
+    "arxiv:2612.38342": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry coco-citynav"
+    },
     "arxiv:2612.38354": {
       "date": "2026-12-25",
       "decision": "rejected",
@@ -4502,6 +4527,11 @@
       "decision": "rejected",
       "note": "borderline: trained non-frontier decision model, not a frontier model"
     },
+    "arxiv:2612.38553": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "point cloud completion, not robot control"
+    },
     "arxiv:2612.38661": {
       "date": "2026-12-25",
       "decision": "added",
@@ -4511,6 +4541,11 @@
       "date": "2026-12-25",
       "decision": "rejected",
       "note": "borderline: agent guides RL training, not the policy"
+    },
+    "arxiv:2612.38776": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "VLA instruction-following benchmark, no frontier angle"
     },
     "arxiv:2612.39037": {
       "date": "2026-12-25",
@@ -4527,6 +4562,126 @@
       "decision": "added",
       "note": "-> entry the-harness"
     },
+    "arxiv:2612.40243": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry oce-general-agents"
+    },
+    "arxiv:2612.40251": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "omni-agent simulator, not robot policy"
+    },
+    "arxiv:2612.40330": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry stars-disassembly"
+    },
+    "arxiv:2612.40507": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "borderline: screen agents operating lab software, not a robot policy"
+    },
+    "arxiv:2612.40532": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry wedex"
+    },
+    "arxiv:2612.40549": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry looprua"
+    },
+    "arxiv:2612.40577": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry sctc-task-compilers"
+    },
+    "arxiv:2612.40608": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry auriga-atom"
+    },
+    "arxiv:2612.40615": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "borderline: VLM trained to emit policy weights, not general-purpose control"
+    },
+    "arxiv:2612.40699": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "physics engine, no frontier-model control"
+    },
+    "arxiv:2612.40783": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry obs2act"
+    },
+    "arxiv:2612.40796": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "robot pretraining, no frontier angle"
+    },
+    "arxiv:2612.40954": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "efficiency benchmark of embodied policies, no frontier angle"
+    },
+    "arxiv:2612.40964": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "world-model simulator"
+    },
+    "arxiv:2612.40976": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry eta0-emergence"
+    },
+    "arxiv:2612.41035": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "VLA weight editing, no frontier-as-policy"
+    },
+    "arxiv:2612.41040": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "synthetic data generation, not a policy"
+    },
+    "arxiv:2612.41074": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "borderline: safety guard for embodied agents, no policy results"
+    },
+    "arxiv:2612.41181": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry rua-forget"
+    },
+    "arxiv:2612.41209": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "humanoid benchmark, no frontier-model angle"
+    },
+    "arxiv:2612.41331": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry groundedrua"
+    },
+    "arxiv:2612.41434": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry prodigi"
+    },
+    "arxiv:2612.41437": {
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry rua-r1"
+    },
+    "arxiv:2612.41439": {
+      "date": "2026-12-28",
+      "decision": "rejected",
+      "note": "place-history benchmark, no frontier-policy angle"
+    },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
       "decision": "noted",
@@ -4541,6 +4696,11 @@
       "date": "2026-11-21",
       "decision": "noted",
       "note": "venue recorded (IROS 2026)"
+    },
+    "update:2607.13429:v4": {
+      "date": "2026-12-28",
+      "decision": "noted",
+      "note": "venue recorded"
     },
     "update:2611.31715:v2": {
       "date": "2026-12-01",

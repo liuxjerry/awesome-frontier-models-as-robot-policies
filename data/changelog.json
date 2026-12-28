@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-28",
+    "added": [
+      "stars-disassembly",
+      "rua-r1",
+      "sctc-task-compilers",
+      "wedex",
+      "rua-forget",
+      "looprua",
+      "auriga-atom",
+      "groundedrua",
+      "prodigi",
+      "obs2act",
+      "oce-general-agents",
+      "coco-citynav",
+      "eta0-emergence"
+    ],
+    "updated": [
+      "representation-anchoring"
+    ],
+    "screened": 31,
+    "note": "WEDex benchmarks seven frontier models on a real bimanual dexterous-hand robot: the best, GPT-6.3 Astra, succeeds in 45.2% of 4,305 trials, with success rarely repeating across ten tries."
+  },
+  {
     "date": "2026-12-25",
     "added": [
       "worldrua",

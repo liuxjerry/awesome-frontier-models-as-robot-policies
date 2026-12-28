@@ -1204,11 +1204,12 @@
     "authors": "Dwip Dalal et al.",
     "date": "2026-07-15",
     "kind": "paper",
-    "status": "preprint",
+    "status": "peer-reviewed",
     "section": "dual-system",
     "also": [],
     "links": {
-      "paper": "https://arxiv.org/abs/2607.13429"
+      "paper": "https://arxiv.org/abs/2607.13429",
+      "code": "https://github.com/dwipddalal/Anchor-Align"
     },
     "arxiv": "2607.13429",
     "models": [],
@@ -1220,7 +1221,8 @@
     "trials": null,
     "speed": null,
     "summary": "Another fix for VLM forgetting during VLA fine-tuning.",
-    "caveats": null
+    "caveats": null,
+    "venue": "ICLR 2027"
   },
   {
     "id": "instructvla",
@@ -6097,7 +6099,7 @@
   {
     "id": "kard",
     "name": "KARD (KnowinAgent-for-RoboDojo)",
-    "title": "KnowinAgent-for-RoboDojo Technical Report",
+    "title": "KARD: A Systematic Design of Robot-Use Agents for Complex Bimanual Manipulation Tasks",
     "authors": "Chenxu Wang, Chunyang Zhang, Haojian Huang, Yehang Zhang et al.",
     "date": "2026-12-01",
     "kind": "report",
@@ -12817,7 +12819,7 @@
   {
     "id": "agendexgrasp",
     "name": "AgenDexGrasp",
-    "title": "AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills",
+    "title": "AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills",
     "org": "See paper",
     "authors": "See paper",
     "date": "2026-12-22",
@@ -13012,5 +13014,437 @@
     "summary": "Gives an LLM robot agent physical foresight about contact forces. \"Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100)\"; on a physical dual-arm robot it lifts task success from 30% to 70%.",
     "caveats": "Authors state: new platforms need curated synchronized force data; normal-force channels lack the shear and torque sensing needed for e.g. turning an inserted key; surfacing contact diagnostics during free-space planning can distract multi-step sequencing. Code and models are promised, not yet released. Simulation is Isaac Sim on an ARX X5 dual-arm robot.",
     "added": "2026-12-25"
+  },
+  {
+    "id": "stars-disassembly",
+    "name": "STARS*",
+    "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40330"
+    },
+    "arxiv": "2612.40330",
+    "models": [
+      "GPT-6.2 Astra",
+      "Claude Fable 5.2"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "GPT-6.2 Astra writes and recursively revises a library of notes and code routines from RGB views and robot state; a frozen library then drives approach to the start pose of a code-based skill generated from one human demonstration. Claude Fable 5.2 audits the process for information leakage before freezing.",
+    "eval": "real",
+    "judged_by": "not stated in abstract",
+    "trials": "Real-robot motherboard disassembly; practice on one source board, tested on five unseen boards",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model.\"",
+    "caveats": "Abstract states the authors target precise, contact-rich industrial work where direct frontier control is described as slow, costly and inaccurate. No simulation used; the contact-rich skills depend on one human demonstration per component kind.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "rua-r1",
+    "name": "RUA-R1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41437",
+      "project": "https://rua-r1.github.io",
+      "code": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1",
+      "data": "https://huggingface.co/RLinf/RUA-R1"
+    },
+    "arxiv": "2612.41437",
+    "models": [
+      "Qwen3.8-27B"
+    ],
+    "mode": "agentic-code",
+    "system1": "none",
+    "interface": "A Qwen3.8-27B vision-language model trained by online RL alone acts as a robot-use agent through RUA-Harness (3D geometric perception, action chunking, shared coordinate frame).",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers; real-robot judge not stated in abstract",
+    "trials": "13,890 training scenarios across seven simulators, five physics engines, ten embodiments; evaluated on LIBERO, LIBERO-PRO, RoboLab-120, RoboTwin 2.0; paired real trials on four robot platforms",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO\"; it transfers zero-shot to four physical platforms, \"matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.\"",
+    "caveats": "Open model post-trained for robot use, not an off-the-shelf frontier model; compare with the frontier rows accordingly. Abstract reports simulator diversity helps while uniform fixed-domain training plateaus at scale.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "sctc-task-compilers",
+    "name": "SCTC",
+    "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40577"
+    },
+    "arxiv": "2612.40577",
+    "models": [
+      "Astra (version not stated in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "trained-by-agent",
+    "interface": "A coding agent compiles a task specification once into a frozen specialist (task-state/memory module, visual encoder, control policy) that then runs without online model calls.",
+    "eval": "sim",
+    "judged_by": "not stated in abstract",
+    "trials": "Manipulation tasks (object pushing), Craftax, Minecraft",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"In Craftax, a specialist compiled by Astra achieves similar mean reward to Astra playing the game directly, with about 70x shorter episode runtime.\" In Minecraft, frozen specialists \"craft a stone pickaxe within five minutes in unseen worlds.\"",
+    "caveats": "Mixes games and manipulation tasks; robotics evidence in the abstract is limited to object pushing (updating only the visual encoder restores success under visual perturbations).",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "wedex",
+    "name": "WEDex",
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "date": "2026-12-24",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40532",
+      "project": "https://worldengine.ai/wedex/",
+      "code": "https://github.com/worldEngineDev/WEDex-Harness"
+    },
+    "arxiv": "2612.40532",
+    "models": [
+      "GPT-6.3 Astra",
+      "Claude Opus 5.5",
+      "Gemini 4 Neon"
+    ],
+    "mode": "benchmark",
+    "system1": "analytic",
+    "interface": "Seven frontier models share one harness: three camera images and a text state report in, tool calls out that locate points, move the arms and shape the hands.",
+    "eval": "real",
+    "judged_by": "human judge scoring each trial against a step rubric",
+    "trials": "33 tasks, 4,305 trials (plus 1,045 at other reasoning settings)",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%\"; the best model \"solves 22 tasks at least once but only 5 in all ten.\" Claude Opus 5.5's done-declarations are wrong in 14 of 33 cases versus 3% and 5% for Gemini 4 Neon and GPT-6.3 Astra.",
+    "caveats": "Authors report over 40% of full-harness trials complete no rubric step and failures cluster where a held object must act on another (e.g. key into lock). Higher reasoning settings made two models spend most trial time waiting and succeed less often.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "rua-forget",
+    "name": "Anchor Preemption",
+    "title": "When Should Robot-Use Agents Forget?",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "critiques",
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41181",
+      "code": "https://github.com/yikise/RUA-Forget"
+    },
+    "arxiv": "2612.41181",
+    "models": [
+      "Not stated in abstract"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Counterfactual post-grasp branching compares retaining vs clearing dialogue history from identical states; Anchor Preemption uses frozen vision to halt motion and clear stale dialogue mid-move.",
+    "eval": "sim",
+    "judged_by": "simulator (grasp holds or slips)",
+    "trials": "Balanced mix of physics-driven slips and intact holds; scheduled slip episodes",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Clearing dialogue changes overall success by just 1.15 percentage points, masking a 44.3-point gain after slips and a 42.0-point loss on intact grasps\"; Anchor Preemption raises closed-loop success on scheduled slip episodes \"from 12.1% to 64.3%.\"",
+    "caveats": "Uses grasp validity as a deliberately narrow testbed; the cost of clearing on intact grasps varies widely across models and agent families.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "looprua",
+    "name": "LoopRUA",
+    "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40549"
+    },
+    "arxiv": "2612.40549",
+    "models": [
+      "Not stated in abstract (coding agent with fixed weights)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A fixed-weight coding agent forms hypotheses, tests them on simulated robots under human supervision, verifies each change, and revises the program, its tools and memory for a two-mobile-manipulator T-shirt dressing task.",
+    "eval": "sim",
+    "judged_by": "challenge scoring (ICRA 2027 PhyRC Phase 1)",
+    "trials": "Hidden layouts of the PhyRC Phase 1 task",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Won Phase 1 of the ICRA 2027 PhyRC challenge, obtaining the full 50 points on every hidden layout at 0.39 points per second, compared to 0.16 for the only other team with full points.\"",
+    "caveats": "Improvement loop runs under human supervision; single task, simulated robots.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "auriga-atom",
+    "name": "Auriga-Atom",
+    "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "dual-system",
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40608"
+    },
+    "arxiv": "2612.40608",
+    "models": [
+      "Not stated in abstract"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "Four-layer hierarchy composing a frozen System 2 planner with frozen System 1 action models via structured conditioning with epoch memory, runtime supervision with confidence gating, and parameter-free trajectory refinement.",
+    "eval": "sim",
+    "judged_by": "RoboDojo completion rules",
+    "trials": "16 RoboDojo tasks, 800 aligned episodes per system; independent probe N=45",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Auriga + Auriga-Atom achieves 52.3% completion (418/800, Score 58.04) versus 49.5% (396/800, Score 55.51) for System 2 alone while cutting total tokens by 14.1%\"; on RoboAtomic Auriga-Atom ranks first (45.97 vs. 38.95 for WALL-OSS).",
+    "caveats": "Gain over System 2 alone is under 3 points of completion. Planner-swap result comes from a small gate-disabled probe (N=45). Simulation only.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "groundedrua",
+    "name": "GroundedRUA",
+    "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41331"
+    },
+    "arxiv": "2612.41331",
+    "models": [
+      "GPT-6.2 Sol"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A frozen GPT-6.2 Sol is given lightweight deterministic physical computation (feasibility grounding, deviation diagnosis, progress continuity) from onboard observations and robot state, with no policy training or privileged state.",
+    "eval": "sim+real",
+    "judged_by": "BEHAVIOR-1K task success and progress score",
+    "trials": "300 BEHAVIOR-1K episodes spanning all 100 tasks; 20-task ablation; physical wheeled dual-arm robots",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"70.7% success rate and a 0.809 mean progress score, reaching 78.0% Pass@2\", \"outperforming prior generalist robot-use agents by 21.0 percentage points at matched reasoning effort.\" Removing action-level grounding and progress continuity drops 20-task completion from 75.0% to 30.0%.",
+    "caveats": "Real-robot transfer is stated qualitatively in the abstract; numbers are simulation.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "prodigi",
+    "name": "ProDigi",
+    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41434"
+    },
+    "arxiv": "2612.41434",
+    "models": [
+      "Not stated in abstract"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "An agent writes and tests its own perception, motion-planning and grasping code in a one-time preparation phase, then plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements.",
+    "eval": "sim+real",
+    "judged_by": "RoboLab-Dex scoring (with and without scoring corrections); real-robot judge not stated",
+    "trials": "RoboLab-Dex = the 120 RoboLab-120 tasks with a simulated Proception 1; 15 real trials over five tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120\"; real robot: \"12 of 15 trials across five tasks\" zero-shot.",
+    "caveats": "Not like-for-like with the 89.2% baseline: that used the original single-arm parallel-jaw robot, ProDigi a simulated 57-joint dexterous robot. Ablations: preparation and a movable waist contribute most; a newer model helps more than extra reasoning.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "obs2act",
+    "name": "Obs2Act",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40783"
+    },
+    "arxiv": "2612.40783",
+    "models": [
+      "Qwen3.8 Flash Next (transfer test); main model not stated in abstract"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A text memory for task strategies plus validated, self-checking executable perception tools co-evolve across episodes; a shared Blackboard forwards compact state cues instead of multi-image histories.",
+    "eval": "real",
+    "judged_by": "not stated in abstract",
+    "trials": "Three real-robot tasks, three co-evolution rounds",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline\"; frozen stores \"raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion.\"",
+    "caveats": "Only three real-robot tasks; trial counts not given in the abstract.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "oce-general-agents",
+    "name": "OCE",
+    "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "perspectives",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40243"
+    },
+    "arxiv": "2612.40243",
+    "models": [
+      "Not stated in abstract"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A general-purpose agent is given access to a robot and a goal; it may operate the robot directly, adapt open-source software, develop new methods or train specialized models, and retain solutions as programs.",
+    "eval": "sim",
+    "judged_by": "inspection requirements checked on the agent's solutions; judge not stated in abstract",
+    "trials": "27 development sessions across three robots",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"The same agent obtained working solutions in 24 of 27 development sessions across three robots.\"",
+    "caveats": "Simulation only; the authors present individual solutions as possibly highly specific, with generality claimed for the ability to obtain them.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "coco-citynav",
+    "name": "CoCo",
+    "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+    "date": "2026-12-23",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38342",
+      "project": "https://sii-esilab.github.io/coco",
+      "code": "https://github.com/SII-ESILab/CoCo"
+    },
+    "arxiv": "2612.38342",
+    "models": [
+      "Not stated in abstract (offline coding agent)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "An offline coding agent revises executable functions via recursive self-improvement; on the street the code predicts gap occupancy, verifies ground support and constrains a continuous planner with no online language calls.",
+    "eval": "sim",
+    "judged_by": "CityNav and ABotN-Bench scoring",
+    "trials": "CityNav shared-clock benchmark; ABotN-Bench real reconstructions",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On CityNav, CoCo achieves 33.60% safe success and outperforms the strongest online vision language agent by 2.10x while using only 27% of its per-step compute\"; \"89.8% outdoor PointBench success\" zero-shot on ABotN-Bench.",
+    "caveats": "Urban navigation rather than manipulation; benchmark introduced by the same authors.",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "eta0-emergence",
+    "name": "η0",
+    "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+    "date": "2026-12-24",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40976",
+      "project": "https://openmoss.ai/OpenETA/index.html",
+      "code": "https://github.com/OpenMOSS/OpenETA",
+      "data": "https://huggingface.co/collections/OpenMOSS-Team/openeta"
+    },
+    "arxiv": "2612.40976",
+    "models": [
+      "η0 (27B, base model not stated in abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "A 27B agentic model controls simulated and physical robots through the OpenETA interface: it decides what to measure, moves, and revises its plan from each motion's result.",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers; real-robot judge not stated in abstract",
+    "trials": "LIBERO, RoboCasa (24 tasks), LIBERO-Pro; real Franka (30 trials) and Piper platform",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On LIBERO-Pro, η0 succeeds in 81.0% of trials where the task changes, compared with published rates of 0.0-0.8% for three vision-language-action (VLA) models.\" Completes \"29 of 30 Franka trials.\"",
+    "caveats": "Fine-tuned on robot trajectories (2,083 from 38 LIBERO tasks for the simulation-only variant), so not an off-the-shelf frontier model. The VLA comparison uses published rates, not a same-evaluator run.",
+    "added": "2026-12-28"
   }
 ]
