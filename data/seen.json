@@ -4448,9 +4448,9 @@
       "note": "-> entry agentic-ultrasound"
     },
     "arxiv:2612.37232": {
-      "date": "2026-12-25",
-      "decision": "rejected",
-      "note": "borderline: theory of streaming latency, mostly sim controllers"
+      "date": "2026-12-28",
+      "decision": "added",
+      "note": "-> entry streamingrua (PR #2, manual review; simulation-only closed-loop frontier model)"
     },
     "arxiv:2612.37328": {
       "date": "2026-12-24",

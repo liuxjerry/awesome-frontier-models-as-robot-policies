@@ -14,13 +14,14 @@
       "obs2act",
       "oce-general-agents",
       "coco-citynav",
-      "eta0-emergence"
+      "eta0-emergence",
+      "streamingrua"
     ],
     "updated": [
       "representation-anchoring"
     ],
     "screened": 31,
-    "note": "WEDex benchmarks seven frontier models on a real bimanual dexterous-hand robot: the best, GPT-6.3 Astra, succeeds in 45.2% of 4,305 trials, with success rarely repeating across ten tries."
+    "note": "WEDex benchmarks seven frontier models on a real bimanual dexterous-hand robot: the best, GPT-6.3 Astra, succeeds in 45.2% of 4,305 trials, with success rarely repeating across ten tries. PR #2: StreamingRUA added after manual review; closed-loop frontier-model experiments are simulation-only."
   },
   {
     "date": "2026-12-25",

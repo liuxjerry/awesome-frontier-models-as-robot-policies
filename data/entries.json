@@ -13446,5 +13446,44 @@
     "summary": "\"On LIBERO-Pro, η0 succeeds in 81.0% of trials where the task changes, compared with published rates of 0.0-0.8% for three vision-language-action (VLA) models.\" Completes \"29 of 30 Franka trials.\"",
     "caveats": "Fine-tuned on robot trajectories (2,083 from 38 LIBERO tasks for the simulation-only variant), so not an off-the-shelf frontier model. The VLA comparison uses published rates, not a same-evaluator run.",
     "added": "2026-12-28"
+  },
+  {
+    "id": "streamingrua",
+    "name": "StreamingRUA",
+    "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+    "org": "Rutgers University",
+    "authors": "Ruotong Wang",
+    "date": "2026-12-22",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.37232",
+      "code": "https://github.com/mikamikasuki/StreamingRUA",
+      "data": "https://github.com/mikamikasuki/StreamingRUA/tree/main/data"
+    },
+    "arxiv": "2612.37232",
+    "models": [
+      "Gemini Live Duplex 1",
+      "Gemini Live Robotics ER 2 Streaming Preview",
+      "GPT-6.3 Astra",
+      "Qwen2.5-0.5B-Instruct",
+      "Qwen2.5-1.5B-Instruct",
+      "OLMo-2-0425-1B-Instruct",
+      "SmolLM2-1.7B-Instruct"
+    ],
+    "mode": "direct-action",
+    "system1": "analytic",
+    "interface": "The model names the requested target or correction while the arm is moving; an analytic reachability controller keeps the most probable set of requests that one motion can still serve and aims for the center of their shared region",
+    "eval": "sim",
+    "judged_by": "MuJoCo simulator checks (final position within tolerance; stable seat with no force violation for insertion)",
+    "trials": "64 layouts per arm on seven arms for the boundary test; 512 Panda layouts and 14,195 request branches for the margin test; 112 spoken-correction scenarios with a full-duplex model; 384 Gemini Live insertion sessions; 256 live GPT-6.3 Astra requests at two clocks",
+    "speed": {
+      "latency": "7.5 ms planning per episode against 61.9 ms for exhaustive MPC",
+      "cost": null
+    },
+    "summary": "A reachability-based controller preserves multiple possible requests while a model is still answering: on seven simulated arms, joint success is 92.5% below the predicted separation boundary and 2.4% above it. With Gemini Live Duplex 1 in the loop, StreamingRUA extends the final request’s reachable window by 0.78 s compared with pursuit; in simulated insertions Gemini Live chose the correct side every time, yet completed 0/64 at real time and 57/64 at eight wall seconds per simulated second. With the same 1.22 s action gate, starting GPT-6.3 Astra inference early rather than at the gate completed 61/64 vs 0/64 at that slower clock.",
+    "added": "2026-12-28",
+    "caveats": "Simulation only; the boundary comparison conditions on individually achievable target pairs. In the live full-duplex voice correction test (112 scenarios) StreamingRUA completed 1/112, pursuit 1/112 and rolling MPC 3/112; larger completion gains use replay with earlier or correct commands. The 7.5 vs 61.9 ms figures are controller computation per episode, not end-to-end inference latency; eight wall seconds per simulated second is not real-time robot performance."
   }
 ]
