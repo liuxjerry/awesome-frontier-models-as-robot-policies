@@ -1,6 +1,6 @@
 # Awesome Frontier Models (LLMs / VLMs) as Robot Policies [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![entries](https://img.shields.io/badge/entries-391-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--24-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
+![entries](https://img.shields.io/badge/entries-392-blue?style=flat-square) ![newest](https://img.shields.io/badge/newest%20entry-2026--12--24-green?style=flat-square) ![license](https://img.shields.io/badge/license-CC0--1.0-lightgrey?style=flat-square)
 
 > **Can a general-purpose frontier model (GPT, Claude, Gemini, Qwen…) *be* the robot policy, and if so, what is left for the learned System 1?**
 >
@@ -28,7 +28,7 @@
 <a id="latest-updates"></a>
 ## 📰 Latest updates
 
-- **2026-12-28** · ➕ [STARS*](#stars-disassembly), [RUA-R1](#rua-r1), [SCTC](#sctc-task-compilers), [WEDex](#wedex), [Anchor Preemption](#rua-forget), [LoopRUA](#looprua), [Auriga-Atom](#auriga-atom), [GroundedRUA](#groundedrua), [ProDigi](#prodigi), [Obs2Act](#obs2act), [OCE](#oce-general-agents), [CoCo](#coco-citynav), [η0](#eta0-emergence) · ✏️ [Representation Anchoring](#representation-anchoring) · WEDex benchmarks seven frontier models on a real bimanual dexterous-hand robot: the best, GPT-6.3 Astra, succeeds in 45.2% of 4,305 trials, with success rarely repeating across ten tries. · <sub>31 candidates screened</sub>
+- **2026-12-28** · ➕ [STARS*](#stars-disassembly), [RUA-R1](#rua-r1), [SCTC](#sctc-task-compilers), [WEDex](#wedex), [Anchor Preemption](#rua-forget), [LoopRUA](#looprua), [Auriga-Atom](#auriga-atom), [GroundedRUA](#groundedrua), [ProDigi](#prodigi), [Obs2Act](#obs2act), [OCE](#oce-general-agents), [CoCo](#coco-citynav), [η0](#eta0-emergence), [StreamingRUA](#streamingrua) · ✏️ [Representation Anchoring](#representation-anchoring) · WEDex benchmarks seven frontier models on a real bimanual dexterous-hand robot: the best, GPT-6.3 Astra, succeeds in 45.2% of 4,305 trials, with success rarely repeating across ten tries. PR #2: StreamingRUA added after manual review; closed-loop frontier-model experiments are simulation-only. · <sub>31 candidates screened</sub>
 - **2026-12-25** · ➕ [WorldRUA](#worldrua), [Robo-Pi](#robo-pi), [The Harness](#the-harness), [FoCo-WAM](#foco-wam) · WorldRUA rehearses robot-use agent programs in a built-in world model and reports 90.6% on RoboTwin 2.0 against 85.0% for the strongest baseline with the same model. · <sub>21 candidates screened</sub>
 - **2026-12-24** · ➕ [RUA-Arena](#rua-arena), [LongRua-Mech](#longrua-mech), [SIMON](#simon), [WBC-Agent](#wbc-agent), [RoboNemesis](#robonemesis), [ForceDuplex](#forceduplex), [VSAP](#vsap), [Agentic Robotic Ultrasound](#agentic-ultrasound), [Body-of-Thought](#body-of-thought), [TouchICL](#touchicl), [Cross-Embodiment Humanoid Agent](#cross-embodiment-humanoid-agent), [TempoPlan](#tempoplan), [LabAtlas](#labatlas), [RoamBench](#roambench), [HomeBody](#homebody), [AgenDexGrasp](#agendexgrasp), [RING-Nav](#ring-nav) · RUA-Arena compares seven self-improving harnesses on three base models over 4,410 episodes; the best adaptive harness reaches 68.9% held-out success. · <sub>42 candidates screened</sub>
 - **2026-12-23** · ➕ [Anatomy of Embodied Agent Harnesses](#embodied-harness-anatomy), [TSAF](#think-slow-act-fast), [HoloAgent-1](#holoagent-1), [AALS-1T](#aals-1t), [LiveRUA](#liverua), [Datum](#datum-rua), [PRIME](#prime-rl), [DexWLA](#dexwla), [EvoDex](#evodex), [Free-RUA](#free-rua), [Embodied Studio / RoboCha-40](#embodied-studio), [InfiniRUA](#infinirua), [CoSiT](#cosit), [AsyncRUA](#asyncrua), [Hidden Solver Dependencies](#hidden-solver-deps) · PRIME RL-trains an open 27B VLM to write robot-control code and reports 92% on a real xArm7 over 25 matched trials vs 28% for its base model. · <sub>26 candidates screened</sub>
@@ -47,7 +47,7 @@
 - [🧑‍💻 Agentic & Code-Writing Policies](#agentic) (79)
 - [🎛️ Frontier Model over a Learned System 1 / System 0](#orchestrated) (58)
 - [📈 Getting Better Without Weight Updates](#self-improving) (68)
-- [⚡ Making It Fast & Cheap](#fast) (33)
+- [⚡ Making It Fast & Cheap](#fast) (34)
 - [🧠 The Incumbent: Dual-System VLAs](#dual-system) (22)
 - [📊 Benchmarks & Evaluation Reports](#benchmarks) (70)
 - [🔍 Analyses, Critiques & Reproducibility](#critiques) (18)
@@ -2992,7 +2992,7 @@
 
 *Latency and dollar cost are the main open problem. Distillation into small models, open-weight harnesses, asynchronous planning/execution. Thin on purpose: this is the research gap.*
 
-<details open><summary><b>33 entries</b> + 42 cross-listed</summary>
+<details open><summary><b>34 entries</b> + 42 cross-listed</summary>
 
 <a id="sctc-task-compilers"></a>
 - **[Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577)**
@@ -3002,6 +3002,14 @@
   <sub>**Model:** Astra (version not stated in abstract) · **Below it:** trained by the agent · **Interface:** A coding agent compiles a task specification once into a frozen specialist (task-state/memory module, visual encoder, control policy) that then runs without online model calls. · **Eval:** sim · **Judged by:** not stated in abstract · **Trials:** Manipulation tasks (object pushing), Craftax, Minecraft</sub>  
   ⚠️ <sub>Mixes games and manipulation tasks; robotics evidence in the abstract is limited to object pushing (updating only the visual encoder restores success under visual perturbations).</sub>  
   <sub>↪ also in: [Getting Better Without Weight Updates](#self-improving)</sub>
+
+<a id="streamingrua"></a>
+- **[StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](https://arxiv.org/abs/2612.37232)**
+  Rutgers University · *Paper* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37232)] [[Code](https://github.com/mikamikasuki/StreamingRUA)] [[Data](https://github.com/mikamikasuki/StreamingRUA/tree/main/data)] ![stars](https://img.shields.io/github/stars/mikamikasuki/StreamingRUA?style=flat-square&label=%E2%98%85)  
+  A reachability-based controller preserves multiple possible requests while a model is still answering: on seven simulated arms, joint success is 92.5% below the predicted separation boundary and 2.4% above it. With Gemini Live Duplex 1 in the loop, StreamingRUA extends the final request’s reachable window by 0.78 s compared with pursuit; in simulated insertions Gemini Live chose the correct side every time, yet completed 0/64 at real time and 57/64 at eight wall seconds per simulated second. With the same 1.22 s action gate, starting GPT-6.3 Astra inference early rather than at the gate completed 61/64 vs 0/64 at that slower clock.  
+  <sub>**Model:** Gemini Live Duplex 1, Gemini Live Robotics ER 2 Streaming Preview, GPT-6.3 Astra, Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, OLMo-2-0425-1B-Instruct, SmolLM2-1.7B-Instruct · **Below it:** analytic (IK / waypoints / scripted) · **Interface:** The model names the requested target or correction while the arm is moving; an analytic reachability controller keeps the most probable set of requests that one motion can still serve and aims for the center of their shared region · **Eval:** sim · **Judged by:** MuJoCo simulator checks (final position within tolerance; stable seat with no force violation for insertion) · **Trials:** 64 layouts per arm on seven arms for the boundary test; 512 Panda layouts and 14,195 request branches for the margin test; 112 spoken-correction scenarios with a full-duplex model; 384 Gemini Live insertion sessions; 256 live GPT-6.3 Astra requests at two clocks · **Speed/cost:** 7.5 ms planning per episode against 61.9 ms for exhaustive MPC</sub>  
+  ⚠️ <sub>Simulation only; the boundary comparison conditions on individually achievable target pairs. In the live full-duplex voice correction test (112 scenarios) StreamingRUA completed 1/112, pursuit 1/112 and rolling MPC 3/112; larger completion gains use replay with earlier or correct commands. The 7.5 vs 61.9 ms figures are controller computation per episode, not end-to-end inference latency; eight wall seconds per simulated second is not real-time robot performance.</sub>  
 
 <a id="liverua"></a>
 - **[LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents](https://arxiv.org/abs/2612.34811)**
