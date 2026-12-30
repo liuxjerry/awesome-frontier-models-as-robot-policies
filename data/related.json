@@ -1,10 +1,10 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-29.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2026-12-30.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "stars": 441,
+      "stars": 446,
       "pushed": "2026-12-29",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
@@ -75,14 +75,14 @@
       "name": "zchoi/Awesome-Embodied-Robotics-and-Agent",
       "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
       "stars": 1940,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "angle": "Broad embodied AI with LLMs."
     },
     {
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 16,
-      "pushed": "2026-12-29",
+      "pushed": "2026-12-30",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
