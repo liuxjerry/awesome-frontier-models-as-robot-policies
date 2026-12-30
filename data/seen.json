@@ -4547,6 +4547,11 @@
       "decision": "rejected",
       "note": "VLA instruction-following benchmark, no frontier angle"
     },
+    "arxiv:2612.38929": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: offline coding agent plus frozen policies, API-free at run time"
+    },
     "arxiv:2612.39037": {
       "date": "2026-12-25",
       "decision": "rejected",
@@ -4681,6 +4686,196 @@
       "date": "2026-12-28",
       "decision": "rejected",
       "note": "place-history benchmark, no frontier-policy angle"
+    },
+    "arxiv:2612.41662": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry uni-memrsi"
+    },
+    "arxiv:2612.41682": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.41875": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry joybench"
+    },
+    "arxiv:2612.41881": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry verifiable-experience"
+    },
+    "arxiv:2612.41919": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.41945": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry imiagent"
+    },
+    "arxiv:2612.41997": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "VLA benchmark statistics"
+    },
+    "arxiv:2612.42047": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "WAM, no frontier angle"
+    },
+    "arxiv:2612.42242": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: frozen VLA memory, no frontier model"
+    },
+    "arxiv:2612.42300": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry dexharness"
+    },
+    "arxiv:2612.42510": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: navigation model trained for the task, not frontier"
+    },
+    "arxiv:2612.42551": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry masonry-dojo"
+    },
+    "arxiv:2612.42555": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "VLA robustness benchmark"
+    },
+    "arxiv:2612.42814": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry lazyrua"
+    },
+    "arxiv:2612.42826": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry dive2sky"
+    },
+    "arxiv:2612.42946": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry crane"
+    },
+    "arxiv:2612.43021": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: mid-training corpus for embodied coding agents, no frontier-model control"
+    },
+    "arxiv:2612.43061": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry rua-rsi"
+    },
+    "arxiv:2612.43096": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry agent2body"
+    },
+    "arxiv:2612.43209": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "video generation"
+    },
+    "arxiv:2612.43366": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry e5prit"
+    },
+    "arxiv:2612.43622": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry sage-phyrua"
+    },
+    "arxiv:2612.43849": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry regain"
+    },
+    "arxiv:2612.44012": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.44088": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "humanoid benchmark, no frontier-model angle"
+    },
+    "arxiv:2612.44211": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "robot-specific generalist model"
+    },
+    "arxiv:2612.44245": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied, weight editing"
+    },
+    "arxiv:2612.44284": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.44337": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "robot-specific VLA"
+    },
+    "arxiv:2612.44558": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry actbridge-agent"
+    },
+    "arxiv:2612.44596": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "VLA safety benchmark"
+    },
+    "arxiv:2612.44628": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry goodrua"
+    },
+    "arxiv:2612.44693": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "not embodied"
+    },
+    "arxiv:2612.45040": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "robot-specific VLA"
+    },
+    "arxiv:2612.45193": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry ora-open-rua"
+    },
+    "arxiv:2612.45239": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: full-duplex model, no robot task numbers read"
+    },
+    "arxiv:2612.45317": {
+      "date": "2026-12-30",
+      "decision": "added",
+      "note": "-> entry eta0-rl"
+    },
+    "arxiv:2612.45377": {
+      "date": "2026-12-30",
+      "decision": "rejected",
+      "note": "borderline: small 2B VLM trained on robot data, no frontier model"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",

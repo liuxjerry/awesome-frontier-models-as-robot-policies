@@ -393,6 +393,15 @@
           "setting": "110 / 120 tasks (94.2% with scoring corrections); simulated 57-joint Proception 1 robot, not the standard DROID-style arm",
           "measured_by": "Authors (ProDigi)",
           "source": "prodigi"
+        },
+        {
+          "system": "Synthoid RSI",
+          "model": "frontier-model agent (not stated in abstract)",
+          "kind": "frontier: self-improving",
+          "value": "80.08%",
+          "setting": "RoboLab-120; protocol not read",
+          "measured_by": "Chen et al. (Synthoid)",
+          "source": "verifiable-experience"
         }
       ],
       "note": "π0.5 appears twice: 49.2% (leaderboard, cited by AMP1) vs 28.0% (Astranomy's own run). That 21-point gap on one benchmark is why every row says who measured it. Top of the board since 2026-12-11: TabTabTab's silos-0 (off-the-shelf GPT-6.1 Sol with analytic motion tools) at 89.2% (10 eps/task), ahead of AMP1 at 86.0% (25 eps/task)."
@@ -1419,6 +1428,33 @@
           "setting": "five contact-rich bimanual tasks; vision-only agent 20.8, reactive force feedback 24.1",
           "measured_by": "Zhang et al. (FoCo-WAM)",
           "source": "foco-wam"
+        },
+        {
+          "system": "Uni-MemRSI-Base",
+          "model": "Astra planner (version not stated)",
+          "kind": "frontier: self-improving",
+          "value": "93.15% SR · Score 94.35",
+          "setting": "RoboDojo, mean over four capabilities; compliance with agent-track rules not checked",
+          "measured_by": "Feng et al. (Uni-MemRSI)",
+          "source": "uni-memrsi"
+        },
+        {
+          "system": "ActBridge Agent",
+          "model": "gpt-6.2-sol",
+          "kind": "frontier: agentic",
+          "value": "43.48",
+          "setting": "50 episodes per task on 34 tasks; task-agnostic, rule-conforming; board of 16 December 2026",
+          "measured_by": "RoboDojo benchmark committee",
+          "source": "actbridge-agent"
+        },
+        {
+          "system": "Synthoid RSI",
+          "model": "frontier-model agent (not stated in abstract)",
+          "kind": "frontier: self-improving",
+          "value": "86.6%",
+          "setting": "RoboDojo; protocol not read",
+          "measured_by": "Chen et al. (Synthoid)",
+          "source": "verifiable-experience"
         }
       ],
       "note": "The agent track now ranks rule-compliant entries separately: SCALABOT's HERON-WorldRUA (GPT-6.2 Astra) leads at Avg. (w/o Open) 85.87 / 82.81% (added 2026-12-15), ahead of KNOWIN's KnowinAgent-Uni Lite (GPT-6.3 Astra, added 2026-12-17) at 85.45 / 83.69%, the highest SR among unstarred entries, and NVIDIA's SOLVE-Base at 74.78 / 69.52% and the RoboDojo Team's own GPT-6 Astra baseline at 27.63 / 20.36%. Among starred (unranked) entries, HexaFuture's HexaShell* leads at 89.80 / 87.52%, just ahead of Hyperplane Robotics' HyperBrain-RSI* at 89.70 / 86.13%; RoboDojo stars entries for evaluation-tuned or task-specific information beyond the agent-track rules. The Astra direct-policy entry ranked above all 40 public policies at the time. See Critiques for leaderboard entries that did not survive retesting."

@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-30",
+    "added": [
+      "dexharness",
+      "rua-rsi",
+      "ora-open-rua",
+      "agent2body",
+      "imiagent",
+      "sage-phyrua",
+      "verifiable-experience",
+      "uni-memrsi",
+      "masonry-dojo",
+      "dive2sky",
+      "joybench",
+      "lazyrua",
+      "crane",
+      "actbridge-agent",
+      "eta0-rl",
+      "goodrua",
+      "e5prit",
+      "regain"
+    ],
+    "updated": [],
+    "screened": 39,
+    "milestones": [
+      {
+        "id": "dexharness",
+        "change": "added",
+        "why": "authors' controlled before/after: a harness alone lifted GPT-6.3 Astra on DexBench 44.7% to 76.3%"
+      }
+    ],
+    "note": "DexHarness lifts GPT-6.3 Astra's mean DexBench success from 44.7% to 76.3% with a learned harness and no weight updates; Agent2Body's Codex-driven GPT-6.3 Astra solves 163 of 234 LocoManiLab tasks against 129 for the best VLA."
+  },
+  {
     "date": "2026-12-28",
     "added": [
       "stars-disassembly",

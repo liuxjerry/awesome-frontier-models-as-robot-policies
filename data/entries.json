@@ -13485,5 +13485,576 @@
     "summary": "A reachability-based controller preserves multiple possible requests while a model is still answering: on seven simulated arms, joint success is 92.5% below the predicted separation boundary and 2.4% above it. With Gemini Live Duplex 1 in the loop, StreamingRUA extends the final request’s reachable window by 0.78 s compared with pursuit; in simulated insertions Gemini Live chose the correct side every time, yet completed 0/64 at real time and 57/64 at eight wall seconds per simulated second. With the same 1.22 s action gate, starting GPT-6.3 Astra inference early rather than at the gate completed 61/64 vs 0/64 at that slower clock.",
     "added": "2026-12-28",
     "caveats": "Simulation only; the boundary comparison conditions on individually achievable target pairs. In the live full-duplex voice correction test (112 scenarios) StreamingRUA completed 1/112, pursuit 1/112 and rolling MPC 3/112; larger completion gains use replay with earlier or correct commands. The 7.5 vs 61.9 ms figures are controller computation per episode, not end-to-end inference latency; eight wall seconds per simulated second is not real-time robot performance."
+  },
+  {
+    "id": "dexharness",
+    "name": "DexHarness",
+    "title": "DexHarness: Harness Learning for Dexterous Manipulation",
+    "authors": "Dongjae Jeon et al.",
+    "date": "2026-12-25",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42300",
+      "project": "https://krafton.ai/blog/dexharness/"
+    },
+    "arxiv": "2612.42300",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A coding agent builds a harness (shared manipulation principles, reusable tools, a skill library) around a frozen frontier model that controls dexterous hands; no weights are updated.",
+    "eval": "sim+real",
+    "judged_by": "not stated in the abstract",
+    "trials": "15 DexBench tasks; transfer to other embodiments in simulation and the real world",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Across all 15 DexBench tasks, DexHarness improves the mean success rate of GPT-6.3 Astra from 44.7% to 76.3%, substantially outperforming previously reported robot action models.\" The gains carry over to an earlier version of Astra without further harness optimization.",
+    "caveats": "Abstract only; per-task numbers, trial counts and real-robot results were not read. Comparison with action models uses previously reported numbers.",
+    "added": "2026-12-30",
+    "milestone": "A trained harness with no weight updates lifted GPT-6.3 Astra's mean DexBench success from 44.7% to 76.3% over 15 dexterous tasks, above previously reported robot action models."
+  },
+  {
+    "id": "rua-rsi",
+    "name": "RUA-RSI",
+    "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+    "authors": "Yunbei Zhang et al.",
+    "date": "2026-12-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43061"
+    },
+    "arxiv": "2612.43061",
+    "models": [
+      "Claude Opus 5.5"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "The agent turns first frames into a physics simulation, rehearses and perturbs the task there, and writes a harness (playbook of steps, checks, repairs) that a new agent follows on the real robot.",
+    "eval": "sim+real",
+    "judged_by": "benchmark success criteria (LIBERO-based); real-robot trials",
+    "trials": "640 held-out scenes over three LIBERO-based robustness benchmarks; 10 trials on a Franka arm",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "On 640 held-out scenes, RUA-RSI raises Claude Opus 5.5 \"from 63.3% for a program written once and 67.8% for a live agent to 79.7%, and to 83.6% when rehearsal starts from a harness improved on earlier tasks, ahead of a fine-tuned π0.5 policy (72.7%).\" On a Franka arm it \"succeeds in all 10 trials, against 5 for a live agent and 0 for a program written once.\"",
+    "caveats": "Abstract only. The real-robot result is 10 trials on one arm.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "ora-open-rua",
+    "name": "ORA",
+    "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+    "authors": "Yuanbo Yang et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45193",
+      "code": "https://github.com/fast-rua/ORA",
+      "project": "https://fastrua.ai/ora"
+    },
+    "arxiv": "2612.45193",
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "An open modular harness gives an open-weight model calibrated 3D measurements and tools; the model acts through short programs over those tools.",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers (RoboDojo, RoboTwin 2.0, LIBERO-Pro); physical two-arm robot",
+    "trials": "RoboDojo, RoboTwin 2.0, LIBERO-Pro; one physical two-arm robot",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"With ORA, an open-weight model solves 40% of the cases on RoboDojo within its decision budget, 80% on RoboTwin 2.0, and 88% on LIBERO-Pro\", with fewer tokens than an existing harness. Open models act best through short programs over tools, \"whereas a frontier model performs similarly with every interface.\"",
+    "caveats": "Abstract only; the open-weight model is not named there. RoboDojo number is within the model's own decision budget, not the leaderboard setting.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "agent2body",
+    "name": "Agent2Body",
+    "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+    "authors": "Yan Gong et al.",
+    "date": "2026-12-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "direct",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43096"
+    },
+    "arxiv": "2612.43096",
+    "models": [
+      "GPT-6.3 Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "frozen-learned",
+    "interface": "An off-the-shelf CLI coding agent (Codex) issues short whole-body commands through Agent2Body, a platform in front of a whole-body controller; it returns images, distances and a receipt after every motion.",
+    "eval": "sim",
+    "judged_by": "LocoManiLab benchmark",
+    "trials": "234 LocoManiLab tasks; 76 unseen tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On all 234 tasks of the LocoManiLab benchmark, GPT-6.3 Astra, running in the Codex CLI agent, solves 163 tasks, against 129 for XR-1, the best vision-language-action (VLA) model.\" From seen to unseen tasks XR-1 falls from 86.0% to 33.3% while the agent stays at 70.0% and 68.3%; it solves 49 of the 76 unseen tasks that none of the four VLAs can.",
+    "caveats": "Abstract only; simulation and real-robot split not confirmed. 113 of 163 successes include a self-made correction. Also works with an open-weight model run locally.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "imiagent",
+    "name": "ImiAgent",
+    "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
+    "authors": "Hung Mai et al.",
+    "date": "2026-12-25",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41945"
+    },
+    "arxiv": "2612.41945",
+    "models": [
+      "GPT-6 Sol",
+      "GPT-6 Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "An agent transfers demonstrated relations to the current scene through geometric tools and refines its harness by practice.",
+    "eval": "sim",
+    "judged_by": "RoboDojo checkers",
+    "trials": "four RoboDojo tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Our initial experiments on four RoboDojo tasks show that ImiAgent backed by GPT-6 Sol outperforms agent systems powered by GPT-6 Astra while preserving demonstrated interaction constraints.\"",
+    "caveats": "Very short abstract; initial experiments on four tasks only, no numbers quoted.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "sage-phyrua",
+    "name": "SAGE-PhyRUA",
+    "title": "SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control",
+    "authors": "Wei Xiao et al.",
+    "date": "2026-12-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43622"
+    },
+    "arxiv": "2612.43622",
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "The agent writes code against a programmatic robot and instrument interface, reads multimodal feedback, diagnoses failures from traces and revises its own skills through physical trials.",
+    "eval": "real",
+    "judged_by": "optical power measured; human-defined interventions",
+    "trials": "22-round pick-and-place series; screw assembly; single-mode fiber coupling",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "In the 22-round pick-and-place series the agent intervened 9 times in the first complete round and once in the last. In fiber coupling, mean post-release optical power rose \"from 1.224 mW in the first successful round to 3.467 mW in the best round, close to the manual reference of approximately 3.5 mW.\"",
+    "caveats": "Abstract only; the foundation model used is not named there. Optical-lab tasks, not a shared benchmark.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "verifiable-experience",
+    "name": "Synthoid RSI",
+    "title": "Scaling Physical Intelligence through Verifiable Experience",
+    "authors": "Wei Chen et al.",
+    "date": "2026-12-25",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41881",
+      "project": "https://synthoid.cn/verifiable-experience-rsi"
+    },
+    "arxiv": "2612.41881",
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A frontier-model agent evolves policies in physics-calibrated simulation scenes rebuilt from real captures, using only hardware-available sensors under injected noise; converged policies run on-device with lightweight perception and no cloud inference.",
+    "eval": "sim+real",
+    "judged_by": "benchmark checkers; zero-shot hardware deployment",
+    "trials": "LIBERO, LIBERO-Plus, LIBERO-PRO, RoboLab-120, RoboDojo, RoboTwin 2.0, NAVSIM",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "The pipeline \"reaches 100.0% on LIBERO (87.7% on LIBERO-Plus, 87.6% on LIBERO-PRO 1.0, and 79.3% on Pro 2.0), 80.08% on NVIDIA RoboLab-120, 86.6% on RoboDojo, and 94.80% on RoboTwin 2.0\", and 95.84 PDMS on NAVSIM v1.",
+    "caveats": "Vendor technical report; abstract only. The frontier model and the evaluation protocol per benchmark were not read.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "uni-memrsi",
+    "name": "Uni-MemRSI",
+    "title": "Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents",
+    "authors": "Zefan Feng et al.",
+    "date": "2026-12-25",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41662"
+    },
+    "arxiv": "2612.41662",
+    "models": [
+      "GPT Astra (version not stated)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "An Astra planner composes parameterized tools in a persistent Python session; across episodes it keeps the latest successful workflow and a separate failure diagnosis, and rebinds parameters to each new scene.",
+    "eval": "sim",
+    "judged_by": "RoboDojo",
+    "trials": "RoboDojo, four capabilities averaged equally",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On RoboDojo, Uni-MemRSI-Base achieves a mean score of 94.35 and a success rate of 93.15%, averaged equally across four capabilities.\" Task-level memory reduces runtime on repeated tasks with planner weights fixed.",
+    "caveats": "Abstract only; the exact Astra version and whether the run is leaderboard-compliant (starred entries use tuned information) were not checked.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "masonry-dojo",
+    "name": "Masonry Dojo",
+    "title": "Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction",
+    "authors": "Kichang Choi et al.",
+    "date": "2026-12-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42551"
+    },
+    "arxiv": "2612.42551",
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Two LLMs select actions from observations and a fixed instruction; five learned policies trained on 100 expert demonstrations are the baselines.",
+    "eval": "sim",
+    "judged_by": "simulator placement tolerances",
+    "trials": "20 main scenes; 40 adjacent brick pairs",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Claude Opus 5.6 placed all three brick centers within 5 mm of their targets along both wall axes in all 20 main scenes. The best-performing learned policy, Diffusion Policy, succeeded only once.\" Opus 5.6 met the 5 mm center spacing tolerance for all 40 adjacent pairs.",
+    "caveats": "Simulation; demonstrations for the learned policies were generated with ground-truth coordinates. The second LLM is not named in the abstract.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "dive2sky",
+    "name": "Dive2Sky",
+    "title": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+    "authors": "Rui Jin et al.",
+    "date": "2026-12-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42826"
+    },
+    "arxiv": "2612.42826",
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A general-purpose computer-use agent requests a skill at an image pixel; the aerial vehicle decides how to act, checks rotor clearance and verifies the outcome, so every request starts and ends in hover.",
+    "eval": "sim",
+    "judged_by": "AM-Bench and CrossFly checkers",
+    "trials": "AM-Bench four tasks (40 episodes); 48 CrossFly navigation questions",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On public benchmarks, it completed 39 of 40 episodes across four AM-Bench tasks under a 15-min limit and reached both goals in 36 of 48 CrossFly navigation questions with zero rotor contact.\"",
+    "caveats": "Real-time simulation only; one demonstration episode of 16 requests. Agent model not named in the abstract.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "joybench",
+    "name": "JoyBench",
+    "title": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
+    "authors": "Dongjiang Li et al.",
+    "date": "2026-12-25",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "benchmarks",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.41875"
+    },
+    "arxiv": "2612.41875",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "direct-action",
+    "system1": "n/a",
+    "interface": "Simulation benchmark of 20 multistage household tasks; π0.5, GR00T-N1.7 and a closed-loop GPT-6-Astra agent are evaluated.",
+    "eval": "sim",
+    "judged_by": "FastSim physics-based evaluation (whole-task success, subgoals, execution quality)",
+    "trials": "20 tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"The strongest baseline (π0.5) reaches only 15.1% overall success rate, the agentic model excels at simple pick-and-place but struggles with precision-critical manipulation, and no method completes any mobile manipulation task.\"",
+    "caveats": "Abstract only; the agent's own score was not read. Benchmark and dataset paper; agent is one baseline.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "lazyrua",
+    "name": "LazyRUA",
+    "title": "LazyRUA: Why Plan Again When You Can Act?",
+    "authors": "Waikit Xiu et al.",
+    "date": "2026-12-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42814"
+    },
+    "arxiv": "2612.42814",
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A lightweight controller updates a compact planner representation after each tool result, so one planner call guides several rounds of sensing and action; the planner is queried only when no local program passes execution checks.",
+    "eval": "sim",
+    "judged_by": "LIBERO success criterion",
+    "trials": "400 paired LIBERO episodes",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Across 400 paired LIBERO episodes, LazyRUA retains 355 of Fast-RUA's 359 successes while reducing planner calls by 26.3% and active time per episode by 11.0%.\"",
+    "caveats": "Abstract only. Trains a controller and planner supervision, so not a frozen frontier model.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "crane",
+    "name": "CRANE",
+    "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "authors": "Sunny Raj et al.",
+    "date": "2026-12-26",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.42946",
+      "code": "https://github.com/sunnyraj10411/CRANE"
+    },
+    "arxiv": "2612.42946",
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "An off-the-shelf VLM plans, guides the gripper from wrist-camera feedback and checks progress through a small set of high-level functions; deterministic code handles IK, safe motion and replay of one demonstrated interaction per object.",
+    "eval": "real",
+    "judged_by": "VLA-REPLICA protocol",
+    "trials": "150 trials on a low-cost SO-101 arm (10 tasks); 35 trials on a second arm; 50 trials on a kitchen counter",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Over the benchmark's ten tasks, CRANE succeeds in 120 of 150 trials (0.80), compared with 0.53 for the best fine-tuned VLA, and it scores highest on nine of the ten.\" A second arm succeeds in 27 of 35 trials on seven shared tasks, and 41 of 50 (0.82) after moving to a kitchen counter.",
+    "caveats": "Comparison uses published results for fine-tuned VLAs; needs one demonstration per object. VLM not named in the abstract.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "actbridge-agent",
+    "name": "ActBridge Agent",
+    "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+    "authors": "Honggang Jiang et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "critiques",
+      "benchmarks"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44558"
+    },
+    "arxiv": "2612.44558",
+    "models": [
+      "GPT-6.2 Sol"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A task-agnostic LLM agent writes Python against a small perception (SAM 3) and IK-checked motion API; the only task-dependent input is the official task description, following the RoboDojo Agent Track rules of November 2026.",
+    "eval": "sim",
+    "judged_by": "RoboDojo benchmark committee evaluation",
+    "trials": "50 episodes per task on 34 tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"In the benchmark committee's own evaluation (50 episodes per task on 34 tasks) it scores 43.48 with gpt-6.2-sol, third among the conforming entries on the board of 16 December 2026.\" Removing task notes, per-task programs and tuning from layout rollouts lowered the same-seed score by 22.3 points, with losses on 19 of 34 tasks.",
+    "caveats": "The authors report that an earlier version scoring 63.29 had read the episode's step limit and been tuned from layout rollouts; run-to-run standard deviation is 22.9 points per task-seed unit at two episodes.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "eta0-rl",
+    "name": "η0-RL",
+    "title": "η0-RL Towards General Embodied Intelligence",
+    "authors": "OpenETA Team",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45317"
+    },
+    "arxiv": "2612.45317",
+    "models": [
+      "Qwen3.8-27B"
+    ],
+    "mode": "agentic-code",
+    "system1": "none",
+    "interface": "A Robot-Use Agent trained from Qwen3.8-27B purely by simulation RL with verifiable rewards and no human demonstrations, acting through coding harnesses in closed loop.",
+    "eval": "sim+real",
+    "judged_by": "verifiable simulator rewards",
+    "trials": "multiple simulators; unseen simulators and physical robots incl. an unseen dual-arm",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"η0-RL lifts multi-simulator success from 11.2% to 79.3%, generalizes zero-shot across perturbations, coding harnesses, unseen simulators, and physical robot platforms\", with emergent physical self-debugging.",
+    "caveats": "Tech report, abstract only. The model is RL-trained on robotics tasks, so it sits at the edge of scope.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "goodrua",
+    "name": "GoodRUA",
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "authors": "Jianlei Chang et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44628"
+    },
+    "arxiv": "2612.44628",
+    "mode": "agentic-code",
+    "system1": "none",
+    "interface": "Online RL post-training of a vision-language-model robot-use agent with adaptive rollout budgets, corrective on-policy distillation and visual augmentation.",
+    "eval": "sim",
+    "judged_by": "LIBERO family success criteria",
+    "trials": "LIBERO, LIBERO-PRO, LIBERO-Plus",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"GoodRUA achieves success rates of 98.50%, 88.12%, and 86.79% on LIBERO, LIBERO-PRO, and LIBERO-Plus, outperforming Fast-RUA by 6.50, 3.75, and 2.86 percentage points\"; informative rollout groups rise from 17.9% to 51.0%.",
+    "caveats": "Abstract only; the base model is not named there. Training recipe paper, at the edge of scope.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "e5prit",
+    "name": "E5prit",
+    "title": "E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",
+    "authors": "Lingwei Dang et al.",
+    "date": "2026-12-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43366",
+      "project": "https://e5prit.github.io"
+    },
+    "arxiv": "2612.43366",
+    "mode": "orchestrates-learned-policy",
+    "system1": "jointly-trained",
+    "interface": "A 4D world action model generates actions and predicts the resulting 4D state; a Critic checks physical criteria before and after execution, and the LLM is invoked only when the program cannot resolve a violation.",
+    "eval": "sim",
+    "judged_by": "RoboDojo",
+    "trials": "RoboDojo",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Both with and without RSI, E5prit achieves state-of-the-art performance on RoboDojo.\" No score is given in the abstract.",
+    "caveats": "Abstract only; no numbers read, so no benchmark row added.",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "regain",
+    "name": "REGAIN",
+    "title": "REGAIN: Understanding Failure Handling in Robot Foundation Models",
+    "authors": "Jiajun Liu et al.",
+    "date": "2026-12-27",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43849",
+      "project": "https://regain-robotics.github.io/"
+    },
+    "arxiv": "2612.43849",
+    "models": [
+      "GPT-6 Astra"
+    ],
+    "mode": "direct-action",
+    "system1": "n/a",
+    "interface": "12,368 failure-recovery records from nine source policies over 38 tasks in four simulators; failure detection, recovery and online rescue are scored, with frontier models as recovery agents.",
+    "eval": "sim+real",
+    "judged_by": "benchmark recovery success",
+    "trials": "750 failures; 193 tasks needing action; single- and dual-arm Franka robots",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"GPT-6 Astra, the strongest recovery agent, repairs only 33.1% of 750 failures. After handoff, the source policy completes only 37.8% of the 193 tasks that still require action.\"",
+    "caveats": "Abstract only; frontier models are one family of recovery agents in a broader benchmark.",
+    "added": "2026-12-30"
   }
 ]
