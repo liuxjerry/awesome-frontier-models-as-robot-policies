@@ -3532,6 +3532,11 @@
       "decision": "added",
       "note": "-> entry nav-rua"
     },
+    "arxiv:2612.20742": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "borderline: VLM plans once per episode, trained controller executes"
+    },
     "arxiv:2612.20788": {
       "date": "2026-12-16",
       "decision": "added",
@@ -4797,6 +4802,11 @@
       "decision": "added",
       "note": "-> entry sage-phyrua"
     },
+    "arxiv:2612.43759": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "borderline: lab instrument computer-use platform, weak robot-policy angle"
+    },
     "arxiv:2612.43849": {
       "date": "2026-12-30",
       "decision": "added",
@@ -4822,6 +4832,11 @@
       "decision": "rejected",
       "note": "not embodied, weight editing"
     },
+    "arxiv:2612.44265": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "VLA/WAM with no frontier-model angle"
+    },
     "arxiv:2612.44284": {
       "date": "2026-12-30",
       "decision": "rejected",
@@ -4831,6 +4846,16 @@
       "date": "2026-12-30",
       "decision": "rejected",
       "note": "robot-specific VLA"
+    },
+    "arxiv:2612.44514": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "attack on VLA, no frontier-model control"
+    },
+    "arxiv:2612.44553": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry grasp-detectors-opus"
     },
     "arxiv:2612.44558": {
       "date": "2026-12-30",
@@ -4852,6 +4877,16 @@
       "decision": "rejected",
       "note": "not embodied"
     },
+    "arxiv:2612.44926": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "world action model, no frontier-model angle"
+    },
+    "arxiv:2612.44968": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry vlmotion"
+    },
     "arxiv:2612.45040": {
       "date": "2026-12-30",
       "decision": "rejected",
@@ -4872,10 +4907,85 @@
       "decision": "added",
       "note": "-> entry eta0-rl"
     },
+    "arxiv:2612.45318": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "sim asset pipeline, no frontier-model policy"
+    },
     "arxiv:2612.45377": {
       "date": "2026-12-30",
       "decision": "rejected",
       "note": "borderline: small 2B VLM trained on robot data, no frontier model"
+    },
+    "arxiv:2612.45578": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry mapnavbench"
+    },
+    "arxiv:2612.45610": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry law-weights"
+    },
+    "arxiv:2612.45857": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "video generation, not a policy"
+    },
+    "arxiv:2612.45878": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry schemarua"
+    },
+    "arxiv:2612.45923": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "LLM weight editing, not embodied"
+    },
+    "arxiv:2612.45929": {
+      "date": "2026-12-31",
+      "decision": "rejected",
+      "note": "LLM self-editing, not embodied"
+    },
+    "arxiv:2612.46056": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry embsocialbench"
+    },
+    "arxiv:2612.46069": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry v2w"
+    },
+    "arxiv:2612.46234": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry rs2r"
+    },
+    "arxiv:2612.46251": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry cgpl"
+    },
+    "arxiv:2612.46256": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry rosta-0-1"
+    },
+    "arxiv:2612.46283": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry instant-rua"
+    },
+    "arxiv:2612.46308": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry robota-pd"
+    },
+    "arxiv:2612.46803": {
+      "date": "2026-12-31",
+      "decision": "added",
+      "note": "-> entry duorua"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",
@@ -4921,6 +5031,11 @@
       "date": "2026-12-23",
       "decision": "noted",
       "note": "only submitted to CVPR, not accepted"
+    },
+    "update:2612.37232:v2": {
+      "date": "2026-12-31",
+      "decision": "noted",
+      "note": "venue recorded"
     },
     "url:https://aiweekly.co/alerts/auriga-harness-tops-robodojo-at-577-doubles-baseline": {
       "date": "2026-12-05",

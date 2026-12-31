@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "added": [
+      "cgpl",
+      "robota-pd",
+      "schemarua",
+      "rs2r",
+      "embsocialbench",
+      "duorua",
+      "instant-rua",
+      "grasp-detectors-opus",
+      "rosta-0-1",
+      "vlmotion",
+      "mapnavbench",
+      "law-weights",
+      "v2w"
+    ],
+    "updated": [
+      "streamingrua"
+    ],
+    "screened": 22,
+    "note": "Code-Guided Policy Learning has coding agents build programmatic teachers and distill them into 3.1-4.5M-parameter CNN-MLP policies, reporting 98.4% on DexJoCo and 94.4% on EmbodiedSWE."
+  },
+  {
     "date": "2026-12-30",
     "added": [
       "dexharness",

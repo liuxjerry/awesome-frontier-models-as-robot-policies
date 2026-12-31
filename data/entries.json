@@ -12987,7 +12987,7 @@
   {
     "id": "foco-wam",
     "name": "FoCo-WAM",
-    "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+    "title": "PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool",
     "org": "OriginFlow; Peking University; UC San Diego",
     "authors": "Jiachen Zhang et al.",
     "date": "2026-12-21",
@@ -13455,7 +13455,7 @@
     "authors": "Ruotong Wang",
     "date": "2026-12-22",
     "kind": "paper",
-    "status": "preprint",
+    "status": "peer-reviewed",
     "section": "fast",
     "links": {
       "paper": "https://arxiv.org/abs/2612.37232",
@@ -13484,7 +13484,8 @@
     },
     "summary": "A reachability-based controller preserves multiple possible requests while a model is still answering: on seven simulated arms, joint success is 92.5% below the predicted separation boundary and 2.4% above it. With Gemini Live Duplex 1 in the loop, StreamingRUA extends the final request’s reachable window by 0.78 s compared with pursuit; in simulated insertions Gemini Live chose the correct side every time, yet completed 0/64 at real time and 57/64 at eight wall seconds per simulated second. With the same 1.22 s action gate, starting GPT-6.3 Astra inference early rather than at the gate completed 61/64 vs 0/64 at that slower clock.",
     "added": "2026-12-28",
-    "caveats": "Simulation only; the boundary comparison conditions on individually achievable target pairs. In the live full-duplex voice correction test (112 scenarios) StreamingRUA completed 1/112, pursuit 1/112 and rolling MPC 3/112; larger completion gains use replay with earlier or correct commands. The 7.5 vs 61.9 ms figures are controller computation per episode, not end-to-end inference latency; eight wall seconds per simulated second is not real-time robot performance."
+    "caveats": "Simulation only; the boundary comparison conditions on individually achievable target pairs. In the live full-duplex voice correction test (112 scenarios) StreamingRUA completed 1/112, pursuit 1/112 and rolling MPC 3/112; larger completion gains use replay with earlier or correct commands. The 7.5 vs 61.9 ms figures are controller computation per episode, not end-to-end inference latency; eight wall seconds per simulated second is not real-time robot performance.",
+    "venue": "MultiRobust@AAAI 2027 (workshop)"
   },
   {
     "id": "dexharness",
@@ -14056,5 +14057,458 @@
     "summary": "\"GPT-6 Astra, the strongest recovery agent, repairs only 33.1% of 750 failures. After handoff, the source policy completes only 37.8% of the 193 tasks that still require action.\"",
     "caveats": "Abstract only; frontier models are one family of recovery agents in a broader benchmark.",
     "added": "2026-12-30"
+  },
+  {
+    "id": "cgpl",
+    "name": "CGPL",
+    "title": "Code-Guided Policy Learning",
+    "org": "Not stated in the abstract",
+    "authors": "Yaoyutong Shen et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46251",
+      "project": "https://yutong021.github.io/CGPL"
+    },
+    "arxiv": "2612.46251",
+    "models": [
+      "Coding agents (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "Coding agents write closed-loop programmatic teachers over privileged simulator states; on-policy distillation turns them into RGB neural policies, and agents revise teachers after diagnosing student failures.",
+    "eval": "sim+real",
+    "judged_by": "simulator success rate",
+    "trials": "three real-world tasks (count not stated in abstract)",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"CGPL achieves average success rates of 98.4% on DexJoCo and 94.4% on EmbodiedSWE with simple CNN--MLP policies of only 3.1--4.5M parameters, outperforming the strongest learning-based baselines by 23.2 and 28.1 percentage points.\"",
+    "caveats": "Abstract only. Teachers rely on privileged simulator states; the models used are not named in the abstract.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "robota-pd",
+    "name": "Robota-PD",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "org": "Not stated in the abstract",
+    "authors": "Peiran Wu et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46308"
+    },
+    "arxiv": "2612.46308",
+    "models": [
+      "VLM family not named in the abstract"
+    ],
+    "mode": "direct-action",
+    "system1": "trained-by-agent",
+    "interface": "A VLM sits in the control loop and is trained with RL; a frozen teacher from the same VLM family with higher reasoning effort or simulator ground truth shapes rewards and advantages.",
+    "eval": "sim",
+    "judged_by": "simulator success rate",
+    "trials": "LIBERO, zero-shot RoboDojo",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn.\"",
+    "caveats": "Abstract only. The agent is RL-trained for robotics, so it sits at the edge of scope.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "schemarua",
+    "name": "SchemaRUA",
+    "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+    "org": "Not stated in the abstract",
+    "authors": "Dongze He et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45878"
+    },
+    "arxiv": "2612.45878",
+    "models": [
+      "Frozen foundation model (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "analytic",
+    "interface": "A frozen foundation model writes a library of local joint-control programs that run at hundreds of steps per second; between trials it rewrites and archives gaits from motion reports only when stored skills fail.",
+    "eval": "sim",
+    "judged_by": "simulator trials; external scoring in the feedback setting",
+    "trials": "simulated quadruped, biped and hexapod; 960 five-phase quadruped trials",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"SchemaRUA passes 951/960 five-phase quadruped trials and recovers 745/768 returning trials on replayed 20-phase histories (vs. 435/768 keeping the current program).\"",
+    "caveats": "Abstract only. Simulation only; the strongest feedback result uses estimated pose and external scoring.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rs2r",
+    "name": "RS2R",
+    "title": "Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement",
+    "org": "Not stated in the abstract",
+    "authors": "Hanjiang Hu et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46234",
+      "project": "https://persimlabs.ai/blog/announcement/#closing-loop"
+    },
+    "arxiv": "2612.46234",
+    "models": [
+      "Claude Opus 5.5",
+      "GPT-6.3-Astra"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "LLM coding agents operate a loop that alternates safe-RL residual policy training in a simulator with re-fitting the simulator's physical parameters to the robot's played trajectories.",
+    "eval": "real",
+    "judged_by": "keyboard MIDI output, a verifiable score for every run",
+    "trials": "bimanual robot with two 20-DoF hands; Mozart's Turkish March, Canon in C, Jingle Bells, Fur Elise",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On its first attempt at Mozart's Turkish March, our robot makes 245 note errors in 45 seconds. After RS2R, it plays the same 368-note passage without a single wrong note.\" A code-as-policy baseline editing the same Canon trajectory directly \"gets no lower than 38 errors in 22 further versions.\"",
+    "caveats": "Abstract only. Piano playing with a self-resetting piano and a MIDI checker.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "embsocialbench",
+    "name": "EmbSocialBench",
+    "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+    "org": "Not stated in the abstract",
+    "authors": "Yuto Shibata et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46056",
+      "project": "https://yutoshibata07.github.io/EmbSocialBench/"
+    },
+    "arxiv": "2612.46056",
+    "models": [
+      "Five frontier VLMs (not named in abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "n/a",
+    "interface": "A VLM controls a humanoid in a simulated home through 121 scenarios with recorded human motion; the agent must respond appropriately to nearby people without being asked.",
+    "eval": "sim",
+    "judged_by": "human-annotated appropriate responses",
+    "trials": "121 scenarios",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On average over five frontier VLMs, the agents show appropriate social behavior in only 32% of the scenarios that call for a response.\" The rate is 12 points lower when agents control the robot than when they only describe what they would do.",
+    "caveats": "Abstract only. Simulated humanoid with recorded human motion.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "duorua",
+    "name": "DuoRUA",
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "org": "Not stated in the abstract",
+    "authors": "Yicheng Shi et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46803"
+    },
+    "arxiv": "2612.46803",
+    "models": [
+      "VLM (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "A VLM writes a versioned agenda of steps; the robot announces its next step, listens while it speaks and moves, and changes only the step the answer refers to.",
+    "eval": "sim",
+    "judged_by": "simulator success with simulated people and synthetic voices",
+    "trials": "120 changed requests for the Fast-RUA test",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%\"; with Fast-RUA, \"44 of 120 changed requests end on time instead of 1.\"",
+    "caveats": "Abstract only. Simulation with synthetic voices, simulated people and, in most tests, known object positions.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "instant-rua",
+    "name": "Instant-RUA",
+    "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+    "org": "Not stated in the abstract",
+    "authors": "Kangjie Chen et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "fast",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46283",
+      "code": "https://github.com/chenkangjie1123/Instant-RUA",
+      "project": "https://chenkangjie1123.github.io/Instant-RUA/"
+    },
+    "arxiv": "2612.46283",
+    "models": [
+      "Language model (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "Reuses successful programs by aligning each contact independently and calls a language model only when transfer or local repair fails.",
+    "eval": "sim",
+    "judged_by": "simulator success rate",
+    "trials": "six simulation suites plus LIBERO",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%.\" Building the library online gives a 3.70x speedup with success \"from 95.8% to 95.1%.\"",
+    "caveats": "Abstract only. Speedups use wall time on shared successes.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "grasp-detectors-opus",
+    "name": "Do We Still Need Grasp Detectors?",
+    "title": "Do We Still Need Grasp Detectors? Investigating the Capabilities and Expert Overreliance of Multimodal Foundation Models",
+    "org": "Not stated in the abstract",
+    "authors": "Chuan Qin et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "critiques",
+    "also": [
+      "benchmarks",
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44553"
+    },
+    "arxiv": "2612.44553",
+    "models": [
+      "Opus 5.6",
+      "Astra 6.3",
+      "Gemini 4 Carbon",
+      "Qwen4-Max"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Models generate grasps with and without proposals from the AnyGrasp and GraspGen-X detectors, across four simulated benchmarks plus real-robot tests.",
+    "eval": "sim+real",
+    "judged_by": "grasp success rate",
+    "trials": "four simulated benchmarks; real-robot experiments (count not stated in abstract)",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"On every benchmark, Opus and Astra independently achieve higher grasp success rates than either detector using its top-ranked grasp.\" Revealing detector scores raises agreement with the detector's first choice, which helps when it succeeds and hurts when it fails.",
+    "caveats": "Abstract only. Grasping only; in real robot tests Qwen gains from guidance while Opus performs equally well under both conditions.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "rosta-0-1",
+    "name": "RoSTA-0.1",
+    "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
+    "org": "Not stated in the abstract",
+    "authors": "Yechan Seo et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46256"
+    },
+    "arxiv": "2612.46256",
+    "models": [
+      "Multimodal model with frozen weights (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "analytic",
+    "interface": "From stereo endoscope images the agent writes continuous-time six-DoF trajectories for both da Vinci Research Kit arms as mathematics; safety checks can refuse a motion.",
+    "eval": "sim",
+    "judged_by": "pre-fixed scoring; a clean pass means no safety violation",
+    "trials": "12 new scenes, one attempt each",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"RoSTA-0.1 completed all twelve steps on 9 and a clean pass, without any safety violation, on 6 (50%; exact 95% interval 21--79%).\"",
+    "caveats": "The authors state the study covers one model and one rule-based simulator and does not show performance on a physical robot.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "vlmotion",
+    "name": "VLMotion",
+    "title": "VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation",
+    "org": "Not stated in the abstract",
+    "authors": "Yichen Liu et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "direct"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.44968"
+    },
+    "arxiv": "2612.44968",
+    "models": [
+      "Frozen pretrained VLMs (not named in abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "A single VLM call produces a verified 3D trajectory plan from RGB-D grounding; Active Visual Focus crops near contact with no extra VLM calls, and the closed-loop VLM agent refines actions.",
+    "eval": "sim+real",
+    "judged_by": "benchmark success",
+    "trials": "142 tasks on three benchmarks, plus real-robot trials",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"+5.2 percentage points\" on RoboTwin 2.0 and \"+2.4 percentage points\" on RoboDojo over native closed-loop VLM agents, and \"97.2% overall success and 97.5% success on unseen tasks in RoboCasa365.\"",
+    "caveats": "Abstract only.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "mapnavbench",
+    "name": "MapNavBench",
+    "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+    "org": "Not stated in the abstract",
+    "authors": "Muxin Zhou et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45578",
+      "code": "https://muxin-zhou.github.io/MapNavBench"
+    },
+    "arxiv": "2612.45578",
+    "models": [
+      "Frontier VLMs (not named in abstract)"
+    ],
+    "mode": "agentic-code",
+    "system1": "none",
+    "interface": "A VLM calls MCP tools for looking and moving to navigate nine robot embodiments with a human-made map.",
+    "eval": "sim",
+    "judged_by": "benchmark success rate",
+    "trials": "1,120 episodes; 75 ladder maps, 68 worlds",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"The success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%\", which the authors read as frontier models lacking grounding rather than navigation itself.",
+    "caveats": "Abstract only. Navigation, not manipulation.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "law-weights",
+    "name": "LAW",
+    "title": "Can Large Language Models Directly Construct Neural Robot Policies?",
+    "org": "Not stated in the abstract",
+    "authors": "Qian Ye et al.",
+    "date": "2026-12-28",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45610"
+    },
+    "arxiv": "2612.45610",
+    "models": [
+      "Several LLMs (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "An LLM designs a network architecture and sets its weights directly or by explicit rules, refining them from closed-loop execution traces; the resulting policy needs no LLM at inference.",
+    "eval": "sim",
+    "judged_by": "LIBERO and LIBERO-Plus success",
+    "trials": "all 40 LIBERO tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"The best artificial neural network (ANN) and spiking neural network (SNN) policies achieve average success rates of 91.60% and 94.25%, respectively\" on official LIBERO, with one frozen parameter set across all tasks.",
+    "caveats": "Abstract only. Policies degrade under changed viewpoints and instructions on LIBERO-Plus.",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "v2w",
+    "name": "V2W",
+    "title": "V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming",
+    "org": "Not stated in the abstract",
+    "authors": "Haochen Liu et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "self-improving",
+    "also": [
+      "agentic"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46069"
+    },
+    "arxiv": "2612.46069",
+    "models": [
+      "Multimodal foundation model (not named in abstract)"
+    ],
+    "mode": "self-improving",
+    "system1": "trained-by-agent",
+    "interface": "A foundation model synthesizes a stateful neural policy's architecture and weights over a frozen visual front end, then revises them offline from execution feedback, outside the online control loop.",
+    "eval": "real",
+    "judged_by": "blind insertion success",
+    "trials": "physical 6-DoF manipulator; three-prong power-plug insertion",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"A single frozen V2W controller achieves an 80.0% blind insertion success rate by round five and 95.5% by round fourteen.\"",
+    "caveats": "Abstract only. One task on one manipulator.",
+    "added": "2026-12-31"
   }
 ]
