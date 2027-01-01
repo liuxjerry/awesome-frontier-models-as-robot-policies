@@ -3792,6 +3792,11 @@
       "decision": "rejected",
       "note": "borderline: real-to-sim framework, coding agent only a side test"
     },
+    "arxiv:2612.26234": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
     "arxiv:2612.26252": {
       "date": "2026-12-18",
       "decision": "added",
@@ -4892,6 +4897,11 @@
       "decision": "rejected",
       "note": "robot-specific VLA"
     },
+    "arxiv:2612.45130": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: VLM steering of pi0.5 on LIBERO, small gains"
+    },
     "arxiv:2612.45193": {
       "date": "2026-12-30",
       "decision": "added",
@@ -4957,6 +4967,11 @@
       "decision": "added",
       "note": "-> entry v2w"
     },
+    "arxiv:2612.46224": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: broad physical-AI eval framework, no frontier-control angle in abstract"
+    },
     "arxiv:2612.46234": {
       "date": "2026-12-31",
       "decision": "added",
@@ -4982,10 +4997,160 @@
       "decision": "added",
       "note": "-> entry robota-pd"
     },
+    "arxiv:2612.46700": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
     "arxiv:2612.46803": {
       "date": "2026-12-31",
       "decision": "added",
       "note": "-> entry duorua"
+    },
+    "arxiv:2612.46910": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry robox"
+    },
+    "arxiv:2612.47147": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "video generation"
+    },
+    "arxiv:2612.47164": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: robot-trained 9B VLM; frontier number is context only"
+    },
+    "arxiv:2612.47170": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "evaluator validation, no frontier angle"
+    },
+    "arxiv:2612.47702": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: single trained model, no frontier model named"
+    },
+    "arxiv:2612.47752": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: industrial scheduling runtime, not policy"
+    },
+    "arxiv:2612.47757": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "VLA protocol, no frontier angle"
+    },
+    "arxiv:2612.47800": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "VLA benchmark, no frontier angle"
+    },
+    "arxiv:2612.47906": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "federated learning"
+    },
+    "arxiv:2612.47917": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "hierarchical planner with primitive skills, open-loop-ish"
+    },
+    "arxiv:2612.47920": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
+    "arxiv:2612.47921": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "frozen VLM hidden-state decoding, not frontier control"
+    },
+    "arxiv:2612.47935": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry reflex-rua"
+    },
+    "arxiv:2612.47970": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry robomurphy"
+    },
+    "arxiv:2612.47997": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "navigation benchmark"
+    },
+    "arxiv:2612.48047": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "real2sim reconstruction"
+    },
+    "arxiv:2612.48085": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "world action model, no frontier angle"
+    },
+    "arxiv:2612.48092": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry thinktime-bench"
+    },
+    "arxiv:2612.48142": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "not robotics"
+    },
+    "arxiv:2612.48312": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "simulation environment generation"
+    },
+    "arxiv:2612.48327": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "borderline: LM correcting frozen VLA, models not named"
+    },
+    "arxiv:2612.48582": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry robodb"
+    },
+    "arxiv:2612.48606": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "robot memory, no frontier angle"
+    },
+    "arxiv:2612.48608": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "hardware architecture"
+    },
+    "arxiv:2612.48670": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "dual-system VLA with no frontier angle"
+    },
+    "arxiv:2612.48731": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "code-world reconstruction, not control"
+    },
+    "arxiv:2612.48877": {
+      "date": "2027-01-01",
+      "decision": "added",
+      "note": "-> entry phaserua"
+    },
+    "arxiv:2612.49047": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "game agent, not embodied"
+    },
+    "arxiv:2612.49133": {
+      "date": "2027-01-01",
+      "decision": "rejected",
+      "note": "navigation agents to graph, not manipulation policy"
     },
     "update:2502.19417:v2": {
       "date": "2026-11-21",

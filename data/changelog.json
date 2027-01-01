@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "added": [
+      "reflex-rua",
+      "robox",
+      "robodb",
+      "phaserua",
+      "robomurphy",
+      "thinktime-bench"
+    ],
+    "updated": [],
+    "screened": 33,
+    "note": "RoboX reports GPT-6-Astra zero-shot success rising from 75.8% to 90.0% across four simulators by changing the scaffold."
+  },
+  {
     "date": "2026-12-31",
     "added": [
       "cgpl",

@@ -14510,5 +14510,209 @@
     "summary": "\"A single frozen V2W controller achieves an 80.0% blind insertion success rate by round five and 95.5% by round fourteen.\"",
     "caveats": "Abstract only. One task on one manipulator.",
     "added": "2026-12-31"
+  },
+  {
+    "id": "reflex-rua",
+    "name": "Reflex-RUA",
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "org": "Not stated in the abstract",
+    "authors": "Weifeng Lin et al.",
+    "date": "2026-12-30",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47935"
+    },
+    "arxiv": "2612.47935",
+    "models": [
+      "Frontier VLM (System 2; not named in the abstract)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "A frontier VLM (System 2) routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M subtasks, and takes over for error recovery, stalls and precision steps; two lightweight VLM wrappers cut VLM calls.",
+    "eval": "n/a",
+    "judged_by": "Not stated in the abstract",
+    "trials": "Not stated in the abstract",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "On RoboDojo, Reflex-RUA-Turbo reports 80.1% success and an 83.5 progress score, with API cost cut by 86.9% relative to RoboProbe and 31.9% relative to HexaShell. Reflex-RUA-Flash reports 71.5% success and a 77.6 progress score, with API cost cut by 69.7% and runtime cut by 31.6% relative to HexaShell.",
+    "caveats": "Abstract only. The abstract does not name the frontier VLM, the RoboDojo track or setting, or how success is judged, so no row is added to the RoboDojo table.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "robox",
+    "name": "RoboX",
+    "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+    "org": "Not stated in the abstract",
+    "authors": "Zixing Lei et al.",
+    "date": "2026-12-29",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "self-improving"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46910"
+    },
+    "arxiv": "2612.46910",
+    "models": [
+      "GPT-6-Astra"
+    ],
+    "mode": "agentic-code",
+    "system1": "none",
+    "interface": "A scaffold keeps perception-to-action decisions inside one trainable VLM, with closed-loop planning, batched geometric tools and feedback-driven skills; compared against Codex and Claude Code scaffolds and CaP-X.",
+    "eval": "sim+real",
+    "judged_by": "Not stated in the abstract",
+    "trials": "four simulators and one real robot; trial counts not stated in the abstract",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "Compared with Codex, RoboX raises GPT-6-Astra's zero-shot success \"from 75.8% to 90.0% across four simulators\" and from 60.0% to 88.0% on a real robot. End-to-end RL gains are 21.6 points under RoboX versus 8.5 under Claude Code on in-distribution tasks, and 7.4 versus 2.9 on unseen-category tasks.",
+    "caveats": "Abstract only. Judging and trial counts not read.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "robodb",
+    "name": "RoboDB (Robot RAG)",
+    "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
+    "org": "Not stated in the abstract",
+    "authors": "Wenqi Jiang, Qi Wen",
+    "date": "2026-12-30",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "agentic",
+    "also": [
+      "orchestrated"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48582"
+    },
+    "arxiv": "2612.48582",
+    "models": [
+      "Robot-use agent built on a frontier model (not named in the abstract; GPT-6 Astra and Claude Opus 5.6 cited as motivation)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "A robot-use agent queries RoboDB (episodes cleaned and indexed from more than 11K Hugging Face datasets) with the task and a scene photo, selects useful retrieved episodes from other robots and reasons about how to apply them.",
+    "eval": "real",
+    "judged_by": "Not stated in the abstract",
+    "trials": "SO-101 arm; trial counts not stated in the abstract",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "On a real SO-101 arm, retrieved internet demonstrations raised task success \"from 47% to 67%\" and mean progress score from 70 to 84.",
+    "caveats": "Abstract only. The abstract does not name the model behind the agent or give trial counts.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "phaserua",
+    "name": "PhaseRUA",
+    "title": "Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents",
+    "org": "Not stated in the abstract",
+    "authors": "Jinghong Xu et al.",
+    "date": "2026-12-30",
+    "kind": "paper",
+    "status": "preprint",
+    "section": "orchestrated",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48877"
+    },
+    "arxiv": "2612.48877",
+    "models": [
+      "Generic VLM (not named in the abstract)"
+    ],
+    "mode": "orchestrates-learned-policy",
+    "system1": "frozen-learned",
+    "interface": "The VLM writes an action phase plan online, delegates motion corrections to local controllers and takes control back at critical decisions such as releasing an object; reusable language-free manipulation skills are trained on randomized synthetic scenes.",
+    "eval": "n/a",
+    "judged_by": "Not stated in the abstract",
+    "trials": "Not stated in the abstract",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "PhaseRUA decides when the VLM should intervene, which reduces VLM invocation frequency and per-invocation reasoning overhead while keeping a high task success rate; the abstract gives no figures.",
+    "caveats": "Abstract only. No numbers, benchmark, models or limitations in the abstract.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "robomurphy",
+    "name": "RoboMurphy",
+    "title": "RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps",
+    "org": "Not stated in the abstract",
+    "authors": "Zhiquan Wu et al.",
+    "date": "2026-12-30",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "critiques"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47970"
+    },
+    "arxiv": "2612.47970",
+    "models": [
+      "Five models (not named in the abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Robot-use agents operate a bimanual robot through low-level tool calls; the benchmark pairs one to four chained physical traps (too-heavy payloads, locked drawers, pinned lids, unpowered appliances) with a trap-free counterfactual.",
+    "eval": "sim",
+    "judged_by": "Not stated in the abstract",
+    "trials": "101 bimanual tabletop tasks, 202 scenes in Isaac Sim 5.1; 886 Trap and Normal episodes, four models covering all 101 tasks",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "\"Across the four full-suite models, mean Trap success drops from 64.4% on single-trap Easy tasks to 27.0%\" on four-trap Pro tasks; overall mean Trap success is 45.5%.",
+    "caveats": "Abstract only. Simulation only. Model names and the success judge are not given in the abstract.",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "thinktime-bench",
+    "name": "ThinkTime-Bench",
+    "title": "ThinkTime-Bench: How Fast Must a Robot Think?",
+    "org": "Not stated in the abstract",
+    "authors": "Junheng Liang et al.",
+    "date": "2026-12-30",
+    "kind": "benchmark",
+    "status": "preprint",
+    "section": "benchmarks",
+    "also": [
+      "fast"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48092"
+    },
+    "arxiv": "2612.48092",
+    "models": [
+      "Three open models and several closed models (not named in the abstract)"
+    ],
+    "mode": "direct-action",
+    "system1": "none",
+    "interface": "Language-model agents decide at once, reason before acting, or do both in parallel while the simulated clock runs: each model call is charged the time it would take on a given GPU.",
+    "eval": "sim",
+    "judged_by": "Benchmark score under charged thinking time",
+    "trials": "Not stated in the abstract",
+    "speed": {
+      "latency": null,
+      "cost": null
+    },
+    "summary": "Within a minute on the reference GPU, deciding at once wins: reasoning before every action keeps only 39-64% of its score and trails by 0.18-0.34 for three open models. Replaying one paused run predicts timed scores with a mean absolute error of 0.005-0.031.",
+    "caveats": "Abstract only. Simulated benchmark; hardware speed is emulated by scaling charged model-call time. Model names not in the abstract.",
+    "added": "2027-01-01"
   }
 ]
