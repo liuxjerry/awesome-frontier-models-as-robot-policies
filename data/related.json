@@ -1,11 +1,11 @@
 {
-  "_snapshot": "Stars and last push read from the GitHub API on 2027-01-01.",
+  "_snapshot": "Stars and last push read from the GitHub API on 2027-01-02.",
   "lists": [
     {
       "name": "kairunwen/Awesome-Robot-Use-Agent",
       "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
       "stars": 453,
-      "pushed": "2027-01-01",
+      "pushed": "2027-01-02",
       "angle": "The largest robot-use-agent list: papers, projects, social demos, benchmarks, searchable site."
     },
     {
@@ -47,7 +47,7 @@
       "name": "tantansir/llm-for-robot-control",
       "url": "https://github.com/tantansir/llm-for-robot-control",
       "stars": 2,
-      "pushed": "2026-12-15",
+      "pushed": "2027-01-01",
       "angle": "Survey catalog of ~220 systems organized by action interface."
     },
     {
@@ -82,7 +82,7 @@
       "name": "SajjadPSavoji/awesome-weight-space-programming",
       "url": "https://github.com/SajjadPSavoji/awesome-weight-space-programming",
       "stars": 16,
-      "pushed": "2027-01-01",
+      "pushed": "2027-01-02",
       "angle": "Not robotics-specific; its data-driven, daily-rebuilt format inspired this list."
     }
   ]
